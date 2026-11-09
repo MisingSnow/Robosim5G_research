@@ -161,9 +161,9 @@ git push research main
 env -u GH_TOKEN -u GITHUB_TOKEN \
   GH_CONFIG_DIR="$HOME/.config/gh-robosim5g-research" \
   "$HOME/.local/share/robosim5g-tools/gh" auth login \
-  --hostname github.com --git-protocol https --web
+  --hostname github.com --git-protocol https --web --scopes workflow
 ```
 
-在浏览器确认登录的是 **MisingSnow**，不把密码或 Token 写进仓库。账户配置与原始抓包归档都在仓库外，不会随 `git push` 上传。
+在浏览器确认登录的是 **MisingSnow**，不把密码或 Token 写进仓库。项目保留 `.github/workflows/ci.yml`，因此授权需要包含 `workflow`；缺少时 GitHub 会拒绝推送该文件。账户配置与原始抓包归档都在仓库外，不会随 `git push` 上传。
 
 细节：[建图使用](RoboSim5G_激光建图应用_使用与通信链路.md) · [16 线雷达](RoboSim5G_Helios16P点云转二维建图.md) · [网络监视](RoboSim5G_网络流量可视化插件_启动与代码讲解.md) · [C++ 插件教学](RoboSim5G_从零添加Gazebo网络监视插件_Cpp教学.md)
