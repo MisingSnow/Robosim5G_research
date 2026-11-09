@@ -1,0 +1,56 @@
+[INFO] [1793773909.599272260] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1793773909.603031691] [map_server]: Configuring
+[INFO] [1793773909.678171227] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1793773909.678483606] [amcl]: Configuring
+[INFO] [1793773910.161360387] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1793773910.161606231] [map_server]: Activating
+[INFO] [1793773910.332613052] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1793773910.332840581] [amcl]: Activating
+[INFO] [1793773910.498795682] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1793773911.377521514] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1793773911.378018151] [controller_server]: Configuring controller interface
+[INFO] [1793773911.380472861] [local_costmap.local_costmap]: Configuring
+[INFO] [1793773912.170706290] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1793773912.174044667] [smoother_server]: Configuring smoother server
+[INFO] [1793773912.404846950] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1793773912.405323489] [planner_server]: Configuring
+[INFO] [1793773912.405484382] [global_costmap.global_costmap]: Configuring
+[INFO] [1793773912.802460038] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1793773913.014354135] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1793773913.016849852] [behavior_server]: Configuring
+[INFO] [1793773913.140102674] [behavior_server]: Configuring spin
+[INFO] [1793773913.275844584] [behavior_server]: Configuring backup
+[INFO] [1793773913.431167550] [behavior_server]: Configuring drive_on_heading
+[INFO] [1793773913.579778505] [behavior_server]: Configuring assisted_teleop
+[INFO] [1793773913.731931742] [behavior_server]: Configuring wait
+[INFO] [1793773913.854424551] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1793773913.856755177] [bt_navigator]: Configuring
+[INFO] [1793773915.100419313] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1793773915.102191726] [waypoint_follower]: Configuring
+[INFO] [1793773915.395963048] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1793773915.396567347] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1793773915.446779563] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1793773915.454747523] [controller_server]: Activating
+[INFO] [1793773915.454937792] [local_costmap.local_costmap]: Activating
+[INFO] [1793773915.809863419] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1793773915.811389447] [smoother_server]: Activating
+[INFO] [1793773915.996929902] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1793773915.997364522] [planner_server]: Activating
+[INFO] [1793773915.997686560] [global_costmap.global_costmap]: Activating
+[INFO] [1793773915.997798691] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 6.040000 but the earliest data is at time 6.400000, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1793773916.497881568] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 6.260000 but the earliest data is at time 6.400000, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1793773918.007266644] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1793773918.170956893] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1793773918.173357592] [behavior_server]: Activating
+[INFO] [1793773918.173437392] [behavior_server]: Activating spin
+[INFO] [1793773918.173476125] [behavior_server]: Activating backup
+[INFO] [1793773918.173496674] [behavior_server]: Activating drive_on_heading
+[INFO] [1793773918.173515910] [behavior_server]: Activating assisted_teleop
+[INFO] [1793773918.173532251] [behavior_server]: Activating wait
+[INFO] [1793773918.312681378] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1793773918.313948569] [bt_navigator]: Activating
+[INFO] [1793773920.025566296] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1793773920.026914680] [waypoint_follower]: Activating
+[INFO] [1793773920.162549919] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1793773920.163357752] [velocity_smoother]: Activating
+[INFO] [1793773920.297856207] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m

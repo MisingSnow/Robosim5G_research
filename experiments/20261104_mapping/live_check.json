@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "checks": [
+    "rcc_receives_generated_map_scan_odom_and_map_tf",
+    "rcc_command_forwarded_by_ue",
+    "ue_watchdog_stops_after_rcc_silence",
+    "agv_moved_and_slam_map_changed"
+  ],
+  "drive_requested": true,
+  "initial": {
+    "map": {
+      "frame": "map",
+      "width": 131,
+      "height": 189,
+      "resolution": 0.05000000074505806,
+      "known_cells": 1515,
+      "occupied_cells": 13,
+      "sha256": "a6c377e46366c5e2e341e590543844a5ea2789cba3707acfd90a760a9a7ae2a7"
+    },
+    "odom": {
+      "x": 9.79798689341981e-13,
+      "y": -2.9179828359365403e-09
+    },
+    "map_base": {
+      "x": 9.797986893419812e-13,
+      "y": -2.9179828359365403e-09
+    },
+    "clock_ns": 120898000000
+  },
+  "watchdog_observed_zero_after_wall_s": 0.7846370279999064,
+  "motion_m": 0.34099974992540366,
+  "final": {
+    "map": {
+      "frame": "map",
+      "width": 131,
+      "height": 189,
+      "resolution": 0.05000000074505806,
+      "known_cells": 5367,
+      "occupied_cells": 62,
+      "sha256": "3fa805276e048ecde65c36f98debd4863b557cd84419a54fd82d8a97732e51da"
+    },
+    "odom": {
+      "x": 0.34099974992638343,
+      "y": -2.895534122984456e-09
+    },
+    "map_base": {
+      "x": 0.3409997499263833,
+      "y": -2.8955341198338488e-09
+    },
+    "clock_ns": 124790000000
+  },
+  "topic_counts": {
+    "map": 6,
+    "scan": 43,
+    "odom": 216,
+    "cmd": 166
+  }
+}

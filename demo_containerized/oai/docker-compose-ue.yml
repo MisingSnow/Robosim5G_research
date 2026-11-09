@@ -7,6 +7,9 @@ services:
             USE_ADDITIONAL_OPTIONS: -E --rfsim -r 106 --numerology 1 -C ${UE_CARRIER_FREQ:-3619200000} --rfsimulator.serveraddr ${IP_GNB} --log_config.global_log_options level,nocolor,time
             ROS_DOMAIN_ID: ${ROS_DOMAIN_ID}
             IGN_PARTITION: ${IGN_PARTITION}
+            ROBOT_MODEL: ${ROBOT_MODEL:-agv}
+            ROBOT_APP: ${ROBOT_APP:-navigation}
+            MAP_FILE: ${MAP_FILE:-}
         networks:
             public_net:
                 ipv4_address: ${IP_ROBOT_1}
@@ -14,6 +17,7 @@ services:
                 ipv4_address: 192.168.73.150
         volumes:
             - ${DEMO_PROJECT_PATH}/oai/conf/UE_config.yaml:/opt/oai-nr-ue/etc/nr-ue.yaml
+            - ${DEMO_PROJECT_PATH}/maps:/maps
         entrypoint:
             - /bin/bash
             - -c
@@ -49,10 +53,17 @@ services:
             - DISPLAY=${DISPLAY}
             - QT_X11_NO_MITSHM=1
             - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
+            - ROBOT_APP=${ROBOT_APP:-navigation}
+            - GPU_RUNTIME=${GPU_RUNTIME:-runc}
+            - DRI_PRIME=${DRI_PRIME:-1}
+            - NVIDIA_VISIBLE_DEVICES=all
+            - NVIDIA_DRIVER_CAPABILITIES=graphics,display,utility
         volumes:
             - /tmp/.X11-unix:/tmp/.X11-unix:rw
+            - ${DEMO_PROJECT_PATH}/maps:/maps
         stdin_open: true
         tty: true
+        runtime: ${GPU_RUNTIME:-runc}
         networks:
             public_net:
                 ipv4_address: 192.168.70.151
@@ -62,11 +73,18 @@ services:
             - |
                 source /opt/ros/humble/setup.bash
                 source /app/rviz_rcc/install/setup.bash
+                if [ "$$GPU_RUNTIME" = "nvidia" ]; then
+                    export __NV_PRIME_RENDER_OFFLOAD=1
+                    export __GLX_VENDOR_LIBRARY_NAME=nvidia
+                else
+                    export __GLX_VENDOR_LIBRARY_NAME=mesa
+                fi
                 export ROS_DISCOVERY_SERVER="192.168.70.159:11811"
                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
                 ip route add ${UE_ROUTE_SUBNET:-10.0.0.0/24} via ${UE_ROUTE_GW:-192.168.70.134} dev eth0
-                ./wait_for_nav_stack.sh
+                # Show RViz before waiting: AMCL needs the user's initial pose.
                 ros2 launch rviz_launch rviz_launch.launch.py &
+                ./wait_for_nav_stack.sh
                 tail -f /dev/null
 
 
@@ -105,6 +123,11 @@ services:
             - ROS_DISCOVERY_SERVER=192.168.70.159:11811
             - IGN_IP=192.168.73.151
             - CORE_NETWORK=${CORE_NETWORK:-oai}
+            - ROBOT_MODEL=${ROBOT_MODEL:-agv}
+            - ROBOT_APP=${ROBOT_APP:-navigation}
+            - MAP_FILE=${MAP_FILE:-}
+            - GPU_RUNTIME=${GPU_RUNTIME:-runc}
+            - DRI_PRIME=${DRI_PRIME:-1}
             - NVIDIA_VISIBLE_DEVICES=all
             - NVIDIA_DRIVER_CAPABILITIES=all
             - NAME_ROBOT_1=${NAME_ROBOT_1:-"ue_turtlebot"}
@@ -133,12 +156,13 @@ services:
                 else
                     echo "Interface order is correct (eth0 is public_net)."
                 fi
-                if [ "$GPU_RUNTIME" = "nvidia" ]; then
+                if [ "$$GPU_RUNTIME" = "nvidia" ]; then
                     echo "NVIDIA runtime detected. Enabling GPU offload..."
                     export __NV_PRIME_RENDER_OFFLOAD=1
                     export __GLX_VENDOR_LIBRARY_NAME=nvidia
                 else
-                    echo "Standard runtime detected. Proceeding without NVIDIA offload."
+                    echo "Standard runtime detected. Using Mesa GPU selection (DRI_PRIME=$$DRI_PRIME)."
+                    export __GLX_VENDOR_LIBRARY_NAME=mesa
                 fi
                 source /opt/ros/humble/setup.bash
                 source /app/gazebo_launch/install/setup.bash

@@ -1,0 +1,83 @@
+{
+  "role": "rcc",
+  "mode": "plan",
+  "duration_wall_s": 8.299228096000661,
+  "lifecycle": {
+    "map_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "amcl": {
+      "id": 3,
+      "label": "active"
+    },
+    "planner_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "controller_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "bt_navigator": {
+      "id": 3,
+      "label": "active"
+    }
+  },
+  "topics": {
+    "/clock": {
+      "count": 2168,
+      "first_wall_ns": 1793175870110388227,
+      "last_wall_ns": 1793175877241877829,
+      "first_stamp_ns": 120862000000,
+      "last_stamp_ns": 123709000000,
+      "max_wall_gap_ms": 38.130232,
+      "wall_hz": 303.86358544115
+    },
+    "/odom": {
+      "count": 142,
+      "first_wall_ns": 1793175870220012864,
+      "last_wall_ns": 1793175877232538576,
+      "first_stamp_ns": 120880000000,
+      "last_stamp_ns": 123700000000,
+      "max_wall_gap_ms": 156.939381,
+      "wall_hz": 20.106878147871523
+    },
+    "/scan": {
+      "count": 28,
+      "first_wall_ns": 1793175870303023528,
+      "last_wall_ns": 1793175877016616937,
+      "first_stamp_ns": 120900000000,
+      "last_stamp_ns": 123600000000,
+      "max_wall_gap_ms": 345.253833,
+      "wall_hz": 4.021691269507739
+    }
+  },
+  "latest": {
+    "/clock": {
+      "wall_ns": 1793175877241877829,
+      "stamp_ns": 123709000000
+    },
+    "/odom": {
+      "wall_ns": 1793175877232538576,
+      "stamp_ns": 123700000000,
+      "x": 9.79798689341981e-13,
+      "y": -2.9179828359365403e-09,
+      "yaw": 9.917919776022831e-11
+    },
+    "/scan": {
+      "wall_ns": 1793175877016616937,
+      "stamp_ns": 123600000000
+    },
+    "map_base": {
+      "wall_ns": 1793175876754389718,
+      "stamp_ns": 123500000000,
+      "x": 5.220725612181777e-16,
+      "y": -2.4242312067186575e-09,
+      "yaw": 8.240036128281218e-11
+    }
+  },
+  "action_statuses": {},
+  "ready": true,
+  "error": "'ComputePathToPose_Goal' object has no attribute 'pose'"
+}

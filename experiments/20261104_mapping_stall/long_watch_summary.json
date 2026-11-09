@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "odom": 5608,
+    "clock": 74421,
+    "map": 121,
+    "scan": 1122,
+    "slam_pose": 224
+  },
+  "last_wall_s": 235.27,
+  "last_ages_s": {
+    "odom": 0.13,
+    "map": 0.08,
+    "scan": 0.26,
+    "slam_pose": 0.59
+  },
+  "valid_rays_min": 720,
+  "known_first": 61376,
+  "known_last": 75762,
+  "max_map_age_after_startup_s": 1.97,
+  "max_scan_age_after_startup_s": 0.28
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "bash_syntax": true,
+  "python_syntax": true,
+  "documentation_links": true,
+  "git_diff_check": "run separately"
+}

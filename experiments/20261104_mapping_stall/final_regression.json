@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "checks": [
+    "rcc_receives_generated_map_scan_odom_and_map_tf",
+    "rcc_command_forwarded_by_ue",
+    "ue_watchdog_stops_after_rcc_silence",
+    "agv_moved_and_slam_map_changed",
+    "full_turn_keeps_valid_lidar_and_updates_slam_map"
+  ],
+  "drive_requested": true,
+  "turn_requested_rad": 6.283185307179586,
+  "initial": {
+    "map": {
+      "frame": "map",
+      "width": 275,
+      "height": 414,
+      "resolution": 0.05000000074505806,
+      "known_cells": 62144,
+      "occupied_cells": 897,
+      "sha256": "be623d6a01e9c85db639c5e9e12017ecfb1ba0823a30b1760b65ab14b7f9cd69"
+    },
+    "odom": {
+      "x": 9.79798689341981e-13,
+      "y": -2.9179828359365403e-09
+    },
+    "map_base": {
+      "x": 9.780509735435317e-13,
+      "y": -2.917983271018276e-09
+    },
+    "clock_ns": 49302000000
+  },
+  "watchdog_observed_zero_after_wall_s": 0.8456896099996811,
+  "motion_m": 0.3307637475389508,
+  "turn_measured_rad": 6.286495782571024,
+  "turn_scan_frames": 236,
+  "turn_scan_valid_rays_min": 720,
+  "final": {
+    "map": {
+      "frame": "map",
+      "width": 276,
+      "height": 414,
+      "resolution": 0.05000000074505806,
+      "known_cells": 75712,
+      "occupied_cells": 1671,
+      "sha256": "efb829bad9f1716e48e68477d665871e0e1b3ae0b56f317e0602d04d461b82f9"
+    },
+    "odom": {
+      "x": 0.3320972996912091,
+      "y": -0.0009182692606952596
+    },
+    "map_base": {
+      "x": 0.3219594519580333,
+      "y": -0.000552152347696679
+    },
+    "clock_ns": 76601000000
+  },
+  "topic_counts": {
+    "map": 35,
+    "scan": 277,
+    "odom": 1388,
+    "cmd": 1331
+  },
+  "scan_valid_rays_min": 720,
+  "scan_valid_rays_max": 720
+}

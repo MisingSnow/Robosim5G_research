@@ -1,0 +1,4 @@
+监视结果：/tmp/robosim5g-dn-integration-60femp5p/.network_flow/live.json
+仅后台采集；Ctrl+C 停止采集，原有仿真继续运行。
+被动监视开始，结果：/tmp/robosim5g-dn-integration-60femp5p/.network_flow/live.json
+监视已停止；业务容器保持原状。

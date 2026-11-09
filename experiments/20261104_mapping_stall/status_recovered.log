@@ -1,0 +1,21 @@
+UE application: mapping
+192.168.70.151 from 10.0.0.2 dev oaitun_ue1 table 9999 uid 0 
+    cache 
+map_load_time:
+  sec: 0
+  nanosec: 0
+resolution: 0.05000000074505806
+width: 275
+height: 414
+origin:
+  position:
+    x: -6.889665888368148
+    y: -10.34845675271455
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+---
+Lidar frames=5, valid rays min/max=720/720 of 720, latest -inf=0, +inf=0

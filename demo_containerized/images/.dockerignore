@@ -1,0 +1,14 @@
+# RCC builds from images/ to share the AGV description with the simulator.
+# Its context needs only RCC sources and the small robot resource package.
+**
+!rcc/
+!rcc/**
+!simulation/
+!simulation/gazebo_launch/
+!simulation/gazebo_launch/src/
+!simulation/gazebo_launch/src/robosim_agv_description/
+!simulation/gazebo_launch/src/robosim_agv_description/**
+**/__pycache__/
+**/build/
+**/install/
+**/log/

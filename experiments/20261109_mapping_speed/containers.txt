@@ -1,0 +1,16 @@
+NAMES              STATUS
+ue_turtlebot       Up 5 minutes (healthy)
+rcc                Up 5 minutes
+simulation         Up 5 minutes
+oai-gNB1           Up 5 minutes (healthy)
+discovery-server   Up 5 minutes
+oai-upf            Up 5 minutes (healthy)
+oai-smf            Up 5 minutes (healthy)
+oai-pcf            Up 5 minutes (healthy)
+oai-amf            Up 5 minutes (healthy)
+oai-ausf           Up 5 minutes (healthy)
+oai-udm            Up 5 minutes (healthy)
+oai-udr            Up 5 minutes (healthy)
+mysql              Up 5 minutes (healthy)
+oai-nrf            Up 5 minutes (healthy)
+oai-ext-dn         Up 5 minutes (healthy)

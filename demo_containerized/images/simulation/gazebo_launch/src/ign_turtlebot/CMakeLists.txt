@@ -11,7 +11,7 @@ find_package(ament_cmake REQUIRED)
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
 
-install(DIRECTORY launch models phine_plugins gui_plugins worlds
+install(DIRECTORY launch models urdf phine_plugins gui_plugins worlds
   DESTINATION share/${PROJECT_NAME}
 )
 

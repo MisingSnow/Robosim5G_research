@@ -1,0 +1,12 @@
+[INFO] [1793781157.439222046] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793781157.440541894] [map_saver]: Creating
+[INFO] [1793781157.440708518] [map_saver]: Configuring
+[INFO] [1793781157.451514073] [map_saver]: Saving map from 'map' topic to '/maps/warehouse_lidar_fixed_local_20261104' file
+[WARN] [1793781157.451684164] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1793781157.451732986] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[ERROR] [1793781172.457607094] [map_saver]: Failed to spin map subscription
+[INFO] [1793781172.460085715] [map_saver]: Destroying
+[ros2run]: Process exited with failure 1

@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "report_dir": "/tmp/robosim5g-map-mesh-final-check/agv-check-0b9bf5765d86",
+  "motion": {
+    "status": "passed",
+    "mode": "runtime",
+    "stages": [
+      {
+        "stage": "forward",
+        "distance_m": 0.37635,
+        "yaw_delta_rad": -0.0
+      },
+      {
+        "stage": "reverse",
+        "distance_m": -0.37605,
+        "yaw_delta_rad": 0.0
+      },
+      {
+        "stage": "left",
+        "distance_m": 0.0005,
+        "yaw_delta_rad": 0.57992
+      },
+      {
+        "stage": "right",
+        "distance_m": 0.00018,
+        "yaw_delta_rad": -0.58577
+      }
+    ],
+    "topic_counts": {
+      "odom": 808,
+      "scan": 162,
+      "imu": 1617,
+      "joints": 1129,
+      "clock": 1126
+    },
+    "laser_frame": "base_scan",
+    "imu_frame": "imu_link",
+    "checks": [
+      "forward",
+      "reverse",
+      "left",
+      "right",
+      "stop",
+      "upright",
+      "odometry",
+      "laser",
+      "imu",
+      "joint_states",
+      "clock",
+      "TF"
+    ],
+    "scope": "isolated differential-drive and ROS bridge test; not Nav2 or 5G end-to-end"
+  },
+  "navigation": {
+    "status": "passed",
+    "report_dir": "/reports/navigation",
+    "checks": [
+      "simulation_topics",
+      "nav2_lifecycle_active",
+      "amcl_initial_pose_and_map_tf",
+      "amcl_automatic_initial_pose_without_external_seed",
+      "navigate_to_pose_succeeded",
+      "ground_truth_goal_tolerance",
+      "physical_motion_and_velocity_commands"
+    ],
+    "start_pose": {
+      "x": 0.0010017161212956193,
+      "y": 0.00032930668217012493,
+      "yaw": -0.005849134018889747
+    },
+    "goal": {
+      "x": 1.5,
+      "y": 0.5,
+      "yaw": 0.3
+    },
+    "action_status": 4,
+    "final_ground_truth_pose": {
+      "x": 1.3151010241560408,
+      "y": 0.3884389768843859,
+      "yaw": 0.3783368629842019
+    },
+    "position_error_m": 0.21594789451797763,
+    "yaw_error_rad": 0.0783368629842019,
+    "position_tolerance_m": 0.35,
+    "yaw_tolerance_rad": 0.35,
+    "traveled_distance_m": 1.3740002786418002,
+    "nonzero_commands": 109,
+    "max_linear_command_mps": 0.35,
+    "max_angular_command_radps": 0.28429005182789335,
+    "actual_pose_source": "Fortress OdometryPublisher world pose, zero offsets; not AMCL estimate",
+    "final_amcl_pose": {
+      "x": 1.2181751002404306,
+      "y": 0.36155884974406666,
+      "yaw": 0.3488279007417623
+    },
+    "elapsed_wall_seconds": 11.343
+  },
+  "scope": "isolated Fortress/ROS bridge/Nav2 validation; does not exercise the 5G core or radio path",
+  "elapsed_wall_seconds": 42.894,
+  "verified_on": "2026-10-22",
+  "static": {
+    "status": "passed",
+    "mode": "static",
+    "links": 6,
+    "joints": 5,
+    "inertias_checked": 11,
+    "unique_meshes": 3,
+    "wheel_radius_m": 0.0625,
+    "wheel_separation_m": 0.5174,
+    "scope": "asset consistency; no runtime, navigation or 5G claim"
+  },
+  "images": {
+    "built_tags": [
+      "simulation:agv",
+      "ue_amr:agv",
+      "rcc:agv"
+    ],
+    "activated": true,
+    "previous_images": {
+      "simulation": "sha256:6e891d9e72837df9e925ba40bef23a9ce5b7fac925cbb1230d9903aadabcc41b",
+      "ue_amr": "sha256:6cddb8322239e29726430f877fe3c7998ad2eb2321a3354b718d2e3658023658",
+      "rcc": "sha256:141d905e2cc8f15eaf86ae45aab884efe5de54a9f902fb6c7d9092b1449ed82f"
+    },
+    "backup_tags": {
+      "simulation": "simulation:before-agv-20261022T065659Z",
+      "ue_amr": "ue_amr:before-agv-20261022T065659Z",
+      "rcc": "rcc:before-agv-20261022T065659Z"
+    }
+  },
+  "fixes": {
+    "localization": "AMCL auto-initializes at default warehouse spawn; no /initialpose publisher used in validation",
+    "geometry": "52 UINT64_MAX references in source STEP; 72 invalid faces omitted, including58 in BM KTH40 module; remaining missing surfaces require a clean export"
+  },
+  "not_verified": [
+    "default warehouse full navigation",
+    "complete 5G path",
+    "original SolidWorks geometry of damaged faces"
+  ]
+}

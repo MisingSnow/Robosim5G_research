@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "mode": "static",
+  "links": 6,
+  "joints": 5,
+  "inertias_checked": 11,
+  "unique_meshes": 3,
+  "wheel_radius_m": 0.0625,
+  "wheel_separation_m": 0.5174,
+  "scope": "asset consistency; no runtime, navigation or 5G claim"
+}

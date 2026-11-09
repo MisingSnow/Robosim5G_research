@@ -1,0 +1,12 @@
+{"event": "started", "wall_ns": 1793176122787379930, "mono_ns": 6713761449206, "role": "ue", "mode": "monitor"}
+{"event": "action_status", "wall_ns": 1793176144078417740, "mono_ns": 6735052491374, "uuid": "d0705fac24e84c45a3c1c2574e59ad5f", "status": 2, "goal_stamp_ns": 238331000000}
+{"event": "action_status", "wall_ns": 1793176158453539438, "mono_ns": 6749427607602, "uuid": "d0705fac24e84c45a3c1c2574e59ad5f", "status": 4, "goal_stamp_ns": 238331000000}
+{"event": "action_status", "wall_ns": 1793176160477720454, "mono_ns": 6751451788147, "uuid": "46f891d413f04de388fa7497b454c112", "status": 2, "goal_stamp_ns": 242919000000}
+{"event": "action_status", "wall_ns": 1793176222747772046, "mono_ns": 6813721839519, "uuid": "46f891d413f04de388fa7497b454c112", "status": 4, "goal_stamp_ns": 242919000000}
+{"event": "action_status", "wall_ns": 1793176224782921988, "mono_ns": 6815756989351, "uuid": "92a769dfb20f45f89af3f203b02012e9", "status": 2, "goal_stamp_ns": 260852000000}
+{"event": "action_status", "wall_ns": 1793176237217137845, "mono_ns": 6828191207893, "uuid": "92a769dfb20f45f89af3f203b02012e9", "status": 4, "goal_stamp_ns": 260852000000}
+{"event": "action_status", "wall_ns": 1793176239245015442, "mono_ns": 6830219084187, "uuid": "732fe25667664b43a30fe20536ef1e75", "status": 2, "goal_stamp_ns": 265242000000}
+{"event": "action_status", "wall_ns": 1793176328167056037, "mono_ns": 6919141123740, "uuid": "732fe25667664b43a30fe20536ef1e75", "status": 4, "goal_stamp_ns": 265242000000}
+{"event": "action_status", "wall_ns": 1793176330198796709, "mono_ns": 6921172864162, "uuid": "60d4e135b4f2409f90f0dcf732511021", "status": 2, "goal_stamp_ns": 292243000000}
+{"event": "action_status", "wall_ns": 1793176343519965500, "mono_ns": 6934494035267, "uuid": "60d4e135b4f2409f90f0dcf732511021", "status": 4, "goal_stamp_ns": 292243000000}
+{"event": "finished", "wall_ns": 1793176414283168778, "mono_ns": 7005257235609, "error": null}

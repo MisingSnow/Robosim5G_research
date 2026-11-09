@@ -1,0 +1,5 @@
+0:	from all lookup local
+32764:	from all to 10.0.0.2 lookup 9999
+32765:	from 10.0.0.2 lookup 9999
+32766:	from all lookup main
+32767:	from all lookup default

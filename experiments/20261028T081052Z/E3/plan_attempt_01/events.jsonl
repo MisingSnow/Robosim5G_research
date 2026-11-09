@@ -1,0 +1,2 @@
+{"event": "started", "wall_ns": 1793175869240777439, "mono_ns": 6460214847036, "role": "rcc", "mode": "plan"}
+{"event": "finished", "wall_ns": 1793175877285739690, "mono_ns": 6468259812213, "error": "'ComputePathToPose_Goal' object has no attribute 'pose'"}

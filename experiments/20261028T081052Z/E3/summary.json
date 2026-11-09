@@ -1,0 +1,381 @@
+{
+  "status": "completed_with_supplemental_navigation_timeout",
+  "formal_goal_count": 5,
+  "communication_pass_count": 5,
+  "navigation_success_count": 5,
+  "formal_start_wall_ns": 1793176144064107621,
+  "formal_end_wall_ns": 1793176343522210343,
+  "formal_duration_wall_s": 199.458102722,
+  "goals": [
+    {
+      "index": 1,
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176144064107621,
+      "start_pose": {
+        "wall_ns": 1793176143146198636,
+        "stamp_ns": 238000000000,
+        "x": 5.220725612181777e-16,
+        "y": -2.4242312067186575e-09,
+        "yaw": 8.240036128281218e-11
+      },
+      "accepted": true,
+      "feedback_count": 1438,
+      "result_received": true,
+      "uuid": "d0705fac24e84c45a3c1c2574e59ad5f",
+      "ack_wall_ns": 1793176144086772016,
+      "status": 4,
+      "result_wall_ns": 1793176158464574119,
+      "duration_wall_s": 14.400466498,
+      "end_pose": {
+        "wall_ns": 1793176159164885906,
+        "stamp_ns": 242480000000,
+        "x": 0.9615594365732134,
+        "y": -0.010599682514809475,
+        "yaw": -0.04078072884682482
+      },
+      "position_error_m": 0.23867604730407735,
+      "ue_status_sequence": [
+        2,
+        4
+      ],
+      "ue_uuid_matched": true,
+      "max_recoveries": 0,
+      "yaw_error_rad": 0.04078072884682482,
+      "communication_passed": true,
+      "navigation_passed": true
+    },
+    {
+      "index": 2,
+      "target": {
+        "label": "B",
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176160470168681,
+      "start_pose": {
+        "wall_ns": 1793176159164885906,
+        "stamp_ns": 242480000000,
+        "x": 0.9615594365732134,
+        "y": -0.010599682514809475,
+        "yaw": -0.04078072884682482
+      },
+      "accepted": true,
+      "feedback_count": 6217,
+      "result_received": true,
+      "uuid": "46f891d413f04de388fa7497b454c112",
+      "ack_wall_ns": 1793176160497695756,
+      "status": 4,
+      "result_wall_ns": 1793176222761329104,
+      "duration_wall_s": 62.291160423,
+      "end_pose": {
+        "wall_ns": 1793176223712245139,
+        "stamp_ns": 260500000000,
+        "x": 0.1302886251438562,
+        "y": -0.03900397278724524,
+        "yaw": 0.20970424671008156
+      },
+      "position_error_m": 0.13600160195771388,
+      "ue_status_sequence": [
+        2,
+        4
+      ],
+      "ue_uuid_matched": true,
+      "max_recoveries": 0,
+      "yaw_error_rad": 0.20970424671008156,
+      "communication_passed": true,
+      "navigation_passed": true
+    },
+    {
+      "index": 3,
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176224769767429,
+      "start_pose": {
+        "wall_ns": 1793176223712245139,
+        "stamp_ns": 260500000000,
+        "x": 0.1302886251438562,
+        "y": -0.03900397278724524,
+        "yaw": 0.20970424671008156
+      },
+      "accepted": true,
+      "feedback_count": 1243,
+      "result_received": true,
+      "uuid": "92a769dfb20f45f89af3f203b02012e9",
+      "ack_wall_ns": 1793176224796224767,
+      "status": 4,
+      "result_wall_ns": 1793176237220305239,
+      "duration_wall_s": 12.45053781,
+      "end_pose": {
+        "wall_ns": 1793176238444721002,
+        "stamp_ns": 265000000000,
+        "x": 0.970440326415932,
+        "y": -0.027057890799311132,
+        "yaw": 0.014501252355420019
+      },
+      "position_error_m": 0.23114881178697688,
+      "ue_status_sequence": [
+        2,
+        4
+      ],
+      "ue_uuid_matched": true,
+      "max_recoveries": 0,
+      "yaw_error_rad": 0.014501252355420019,
+      "communication_passed": true,
+      "navigation_passed": true
+    },
+    {
+      "index": 4,
+      "target": {
+        "label": "B",
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176239223975481,
+      "start_pose": {
+        "wall_ns": 1793176238444721002,
+        "stamp_ns": 265000000000,
+        "x": 0.970440326415932,
+        "y": -0.027057890799311132,
+        "yaw": 0.014501252355420019
+      },
+      "accepted": true,
+      "feedback_count": 8886,
+      "result_received": true,
+      "uuid": "732fe25667664b43a30fe20536ef1e75",
+      "ack_wall_ns": 1793176239252520386,
+      "status": 4,
+      "result_wall_ns": 1793176328183133088,
+      "duration_wall_s": 88.959157607,
+      "end_pose": {
+        "wall_ns": 1793176329515968756,
+        "stamp_ns": 292000000000,
+        "x": 0.20463020799760478,
+        "y": -0.05846958651502156,
+        "yaw": 0.23751263848124624
+      },
+      "position_error_m": 0.21281967618709646,
+      "ue_status_sequence": [
+        2,
+        4
+      ],
+      "ue_uuid_matched": true,
+      "max_recoveries": 1,
+      "yaw_error_rad": 0.23751263848124624,
+      "communication_passed": true,
+      "navigation_passed": true
+    },
+    {
+      "index": 5,
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176330191350356,
+      "start_pose": {
+        "wall_ns": 1793176329515968756,
+        "stamp_ns": 292000000000,
+        "x": 0.20463020799760478,
+        "y": -0.05846958651502156,
+        "yaw": 0.23751263848124624
+      },
+      "accepted": true,
+      "feedback_count": 1326,
+      "result_received": true,
+      "uuid": "60d4e135b4f2409f90f0dcf732511021",
+      "ack_wall_ns": 1793176330211067511,
+      "status": 4,
+      "result_wall_ns": 1793176343522210343,
+      "duration_wall_s": 13.330859987,
+      "end_pose": {
+        "wall_ns": 1793176345233994442,
+        "stamp_ns": 296480000000,
+        "x": 0.9606967666393373,
+        "y": -0.009303211872620926,
+        "yaw": 0.011422489902148638
+      },
+      "position_error_m": 0.2394840020711501,
+      "ue_status_sequence": [
+        2,
+        4
+      ],
+      "ue_uuid_matched": true,
+      "max_recoveries": 0,
+      "yaw_error_rad": 0.011422489902148638,
+      "communication_passed": true,
+      "navigation_passed": true
+    }
+  ],
+  "sensor_and_tf_observations": {
+    "ue": {
+      "/scan": {
+        "count": 576,
+        "unique_source_stamps": 576,
+        "wall_hz": 2.8892347720334253,
+        "max_wall_gap_ms": 602.598094,
+        "source_span_s": 57.5,
+        "wall_span_s": 199.014633759
+      },
+      "/odom": {
+        "count": 2882,
+        "unique_source_stamps": 2882,
+        "wall_hz": 14.447572822336785,
+        "max_wall_gap_ms": 213.149571,
+        "source_span_s": 57.62,
+        "wall_span_s": 199.410657792
+      },
+      "/tf_map_base": {
+        "count": 115,
+        "unique_source_stamps": 115,
+        "wall_hz": 0.5779149807738874,
+        "max_wall_gap_ms": 2320.051254,
+        "source_span_s": 57.0,
+        "wall_span_s": 197.26084942
+      },
+      "/clock": {
+        "count": 55210,
+        "unique_source_stamps": 55210,
+        "wall_hz": 276.80224544347175,
+        "max_wall_gap_ms": 65.068847,
+        "source_span_s": 57.633,
+        "wall_span_s": 199.452861777
+      }
+    },
+    "rcc": {
+      "/scan": {
+        "count": 576,
+        "unique_source_stamps": 576,
+        "wall_hz": 2.889166595662458,
+        "max_wall_gap_ms": 578.24824,
+        "source_span_s": 57.5,
+        "wall_span_s": 199.019329956
+      },
+      "/odom": {
+        "count": 2883,
+        "unique_source_stamps": 2883,
+        "wall_hz": 14.449944491423933,
+        "max_wall_gap_ms": 217.780144,
+        "source_span_s": 57.64,
+        "wall_span_s": 199.447132943
+      },
+      "/tf_map_base": {
+        "count": 115,
+        "unique_source_stamps": 115,
+        "wall_hz": 0.5779604740689714,
+        "max_wall_gap_ms": 2339.3712,
+        "source_span_s": 57.0,
+        "wall_span_s": 197.245322327
+      },
+      "/clock": {
+        "count": 44242,
+        "unique_source_stamps": 44242,
+        "wall_hz": 221.81793813695725,
+        "max_wall_gap_ms": 75.880147,
+        "source_span_s": 57.636,
+        "wall_span_s": 199.447350253
+      }
+    }
+  },
+  "notes": [
+    "Feedback counts are callbacks, not unique network packets.",
+    "Sensor counts are subscriber observations, not publisher sends or IP loss rates.",
+    "Goal durations are wall-clock navigation times, not network RTT.",
+    "Map-frame end errors use latest observed localized TF after settling, not a precision survey.",
+    "Supplemental demo is excluded from the five formal goals.",
+    "5G path reference is prior E2 plus current saved DDS/routes; E3 does not add a GTP audit."
+  ],
+  "formal_protocol_status": "passed",
+  "supplemental_demo_goals": [
+    {
+      "index": 1,
+      "target": {
+        "label": "B_demo_only",
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "sent_wall_ns": 1793176569768555927,
+      "start_pose": {
+        "wall_ns": 1793176569470970854,
+        "stamp_ns": 387000000000,
+        "x": 0.9683235147975091,
+        "y": -0.009216090630650903,
+        "yaw": 0.011422489902209494
+      },
+      "accepted": true,
+      "feedback_count": 17952,
+      "result_received": true,
+      "uuid": "12ca52df182347eeb5e552e9545f4232",
+      "ack_wall_ns": 1793176569814932671,
+      "cancel_acknowledged": true,
+      "timed_out": true,
+      "status": 5,
+      "result_wall_ns": 1793176749860669736,
+      "duration_wall_s": 180.092113809,
+      "end_pose": {
+        "wall_ns": 1793176751387271837,
+        "stamp_ns": 441000000000,
+        "x": 0.23965011208028908,
+        "y": 0.04074773733765891,
+        "yaw": -2.3202215498705168
+      },
+      "position_error_m": 0.2430896014193819,
+      "max_recoveries": 5
+    }
+  ],
+  "all_navigation_attempts": {
+    "count": 6,
+    "succeeded": 5,
+    "canceled": 1
+  },
+  "source_files": [
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/ue/summary.json",
+      "sha256": "c7f5ca4e6094f23975c5240d969523aa2b2185c0662740fa2e197077ffdd427f"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/ue/topics.csv",
+      "sha256": "7106033a47162d8029f90e5ca68bb7600773478e9328d91ffbd7d9fbe3f199f1"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/ue/events.jsonl",
+      "sha256": "7e311f07803867a2d4a351c762eb9c0d37ac2dc7a747271810a5ce6f7de92c0b"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/rcc/summary.json",
+      "sha256": "d72809f68553d766651c6f9a7345b0dbfff59aa21fd93858e4e686d2b9bd0bea"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/rcc/topics.csv",
+      "sha256": "58e79fff69c2234722bfb493fa1356b1d151dce19ed47f29f55c8ce212876023"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/rcc/events.jsonl",
+      "sha256": "cb2d0aae7a6c8bb8e35540ff273503b820e01817845d19ef6923952503934303"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/rcc/goals.json",
+      "sha256": "0374f436f1665a036460d739199bc2212c28b6d50087cb8608a596fd4625a3d9"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/demo_rcc/goals.json",
+      "sha256": "debc15c592fcc2ca83a5770fc243984f19c230e826fd21b3dbd5927c816f7582"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261028T081052Z/E3/demo_rcc/events.jsonl",
+      "sha256": "e88fb43d489469b04111887cb6f112b8e25d6336675a0391e63ac73eaa38aaf4"
+    }
+  ]
+}

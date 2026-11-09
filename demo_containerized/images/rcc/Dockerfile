@@ -8,9 +8,10 @@ ENV ROS_DISTRO=humble
 RUN apt-get update && apt-get install -y curl gnupg2 lsb-release
 
 # Fix GPG key issue
-RUN curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
+RUN curl -fsSL --retry 5 --retry-delay 2 --retry-all-errors \
+        https://mirrors.tuna.tsinghua.edu.cn/rosdistro/ros.key \
     | gpg --dearmor -o /usr/share/keyrings/ros-archive-keyring.gpg && \
-    echo "deb [signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(lsb_release -cs) main" \
+    echo "deb [signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] https://mirrors.tuna.tsinghua.edu.cn/ros2/ubuntu $(lsb_release -cs) main" \
     > /etc/apt/sources.list.d/ros2.list
         # Install colcon
 RUN apt-get update && \
@@ -31,13 +32,15 @@ RUN apt-get update && \
 
 
 WORKDIR /app   
-COPY rviz_rcc rviz_rcc
-COPY dds.xml dds.xml
+# Build from demo_containerized/images so the CAD resources have one source.
+COPY rcc/rviz_rcc rviz_rcc
+COPY simulation/gazebo_launch/src/robosim_agv_description rviz_rcc/src/robosim_agv_description
+COPY rcc/dds.xml dds.xml
 RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
     cd /app/rviz_rcc && \
     colcon build"
 
-COPY wait_for_nav_stack.sh wait_for_nav_stack.sh
+COPY rcc/wait_for_nav_stack.sh wait_for_nav_stack.sh
 RUN chmod +x /app/wait_for_nav_stack.sh
 # Source the ROS setup file
 RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
@@ -45,4 +48,3 @@ RUN echo "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp" >> ~/.bashrc
 RUN echo "export ROS_DISCOVERY_SERVER="192.168.70.159:11811"" >> ~/.bashrc
 RUN echo "source /app/rviz_rcc/install/setup.bash" >> ~/.bashrc
 RUN echo "export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml" >> ~/.bashrc
-

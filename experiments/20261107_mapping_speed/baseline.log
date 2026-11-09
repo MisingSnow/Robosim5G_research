@@ -1,0 +1,58 @@
+{
+  "wall_seconds": 20.00016943400078,
+  "clock_sample_wall_seconds": 19.364325872000336,
+  "sim_seconds": 3.872000000000014,
+  "real_time_factor": 0.1999553212228625,
+  "counts": {
+    "requested": 613,
+    "forwarded": 388,
+    "clock": 2947,
+    "map": 11,
+    "odom": 194,
+    "scan": 38
+  },
+  "latest": {
+    "requested": {
+      "linear_x": 0.2,
+      "angular_z": 0.0
+    },
+    "forwarded": {
+      "linear_x": 0.2,
+      "angular_z": 0.0
+    },
+    "odom": {
+      "linear_x": 0.19999999497723533,
+      "angular_z": 2.1316282072803006e-12
+    }
+  },
+  "final_data_age_wall_s": {
+    "requested": 0.010684494000088307,
+    "forwarded": 0.021665516000211937,
+    "clock": 0.0003340189996379195,
+    "map": 0.27156070199998794,
+    "odom": 0.020640754999476485,
+    "scan": 0.3839704689999053
+  },
+  "max_interarrival_gap_wall_s": {
+    "requested": 0.09996182899885753,
+    "clock": 0.1263414589993772,
+    "forwarded": 0.10716237800079398,
+    "odom": 0.28070474399828527,
+    "scan": 1.0372044930008997,
+    "map": 2.16760653700112
+  },
+  "scan_valid_bins_min": 430,
+  "scan_valid_bins_max": 442,
+  "map_known_cells_first": 67050,
+  "map_known_cells_last": 67428,
+  "odom_linear_abs_max": 0.20000006677007381,
+  "odom_angular_abs_max": 0.4618837556336075,
+  "first_pose": {
+    "x": -3.034484376635979,
+    "y": -0.9405752695100634
+  },
+  "last_pose": {
+    "x": -3.2846739846642157,
+    "y": -0.43434303151557524
+  }
+}

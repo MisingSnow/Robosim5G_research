@@ -1,0 +1,16 @@
+NAMES              IMAGE                                     STATUS
+ue_turtlebot       ue_amr                                    Up 7 minutes (healthy)
+rcc                rcc                                       Up 7 minutes
+simulation         simulation                                Up 7 minutes
+oai-gNB1           oaisoftwarealliance/oai-gnb:2026.w04      Up 7 minutes (healthy)
+discovery-server   dds_discovery_server                      Up 7 minutes
+oai-upf            oaisoftwarealliance/oai-upf:develop       Up 7 minutes (healthy)
+oai-smf            oaisoftwarealliance/oai-smf:develop       Up 7 minutes (healthy)
+oai-pcf            oaisoftwarealliance/oai-pcf:develop       Up 7 minutes (healthy)
+oai-amf            oaisoftwarealliance/oai-amf:develop       Up 7 minutes (healthy)
+oai-ausf           oaisoftwarealliance/oai-ausf:develop      Up 7 minutes (healthy)
+oai-udm            oaisoftwarealliance/oai-udm:develop       Up 7 minutes (healthy)
+oai-udr            oaisoftwarealliance/oai-udr:develop       Up 7 minutes (healthy)
+mysql              mysql:8.0                                 Up 7 minutes (healthy)
+oai-nrf            oaisoftwarealliance/oai-nrf:develop       Up 7 minutes (healthy)
+oai-ext-dn         oaisoftwarealliance/trf-gen-cn5g:latest   Up 7 minutes (healthy)

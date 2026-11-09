@@ -1,0 +1,79 @@
+Docker 28.5.1
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from simulation.Dockerfile
+#1 transferring dockerfile: 370B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/simulation:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/simulation:latest
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 186.93kB 0.0s done
+#5 DONE 0.1s
+
+#6 [2/6] COPY gazebo_launch /app/gazebo_launch
+#6 DONE 0.6s
+
+#7 [3/6] COPY nav_stack /app/nav_stack
+#7 DONE 0.1s
+
+#8 [4/6] COPY dds.xml /app/dds.xml
+#8 DONE 0.0s
+
+#9 [5/6] COPY images /app/images
+#9 DONE 0.1s
+
+#10 [6/6] RUN /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/gazebo_launch/build /app/gazebo_launch/install /app/gazebo_launch/log && cd /app/gazebo_launch && colcon build"
+#10 4.206 Starting >>> robosim_agv_description
+#10 7.147 Finished <<< robosim_agv_description [2.94s]
+#10 7.149 Starting >>> ign_turtlebot
+#10 10.21 Finished <<< ign_turtlebot [3.06s]
+#10 10.28 
+#10 10.28 Summary: 2 packages finished [7.23s]
+#10 DONE 10.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.3s done
+#11 writing image sha256:bdfe54d028d3c8772a75ad71e3f351a3ed9c839a9c15e7bbf17812eefc4d82ae done
+#11 naming to docker.io/library/simulation:agv done
+#11 DONE 0.3s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from ue_amr.Dockerfile
+#1 transferring dockerfile: 541B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ue_amr:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 61.13kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/ue_amr:latest
+#5 DONE 0.1s
+
+#6 [2/7] COPY nav_stack /app/robot_logic
+#6 DONE 0.1s
+
+#7 [3/7] COPY dds.xml /app/dds.xml
+#7 DONE 0.0s
+
+#8 [4/7] COPY wait_for_ue_connected.sh /app/wait_for_ue_connected.sh
+#8 DONE 0.0s
+
+#9 [5/7] RUN /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/robot_logic/build /app/robot_logic/install /app/robot_logic/log && cd /app/robot_logic && colcon build"
+#9 3.994 Starting >>> pointcloud_to_laserscan

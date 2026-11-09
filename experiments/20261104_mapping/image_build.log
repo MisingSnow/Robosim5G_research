@@ -1,0 +1,155 @@
+Docker 28.5.1
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from simulation.Dockerfile
+#1 transferring dockerfile: 370B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/simulation:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/simulation:latest
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 75.85kB 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] COPY gazebo_launch /app/gazebo_launch
+#6 DONE 0.2s
+
+#7 [3/6] COPY nav_stack /app/nav_stack
+#7 DONE 0.0s
+
+#8 [4/6] COPY dds.xml /app/dds.xml
+#8 DONE 0.0s
+
+#9 [5/6] COPY images /app/images
+#9 DONE 0.0s
+
+#10 [6/6] RUN /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/gazebo_launch/build /app/gazebo_launch/install /app/gazebo_launch/log && cd /app/gazebo_launch && colcon build"
+#10 1.233 Starting >>> robosim_agv_description
+#10 2.107 Finished <<< robosim_agv_description [0.87s]
+#10 2.107 Starting >>> ign_turtlebot
+#10 2.870 Finished <<< ign_turtlebot [0.76s]
+#10 2.889 
+#10 2.889 Summary: 2 packages finished [1.94s]
+#10 DONE 3.0s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 writing image sha256:5761ef7e6abcfa3fe71cea46e820181ef863b8a88752f908cd163c38b17be0a8 done
+#11 naming to docker.io/library/simulation:agv done
+#11 DONE 0.1s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from ue_amr.Dockerfile
+#1 transferring dockerfile: 423B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ue_amr:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 25.42kB done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/ue_amr:latest
+#5 DONE 0.0s
+
+#6 [2/6] COPY nav_stack /app/robot_logic
+#6 DONE 0.0s
+
+#7 [3/6] COPY dds.xml /app/dds.xml
+#7 DONE 0.0s
+
+#8 [4/6] COPY wait_for_ue_connected.sh /app/wait_for_ue_connected.sh
+#8 DONE 0.0s
+
+#9 [5/6] RUN /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/robot_logic/build /app/robot_logic/install /app/robot_logic/log && cd /app/robot_logic && colcon build"
+#9 1.034 Starting >>> ign_turtlebot
+#9 1.934 Finished <<< ign_turtlebot [0.90s]
+#9 1.953 
+#9 1.953 Summary: 1 package finished [1.27s]
+#9 DONE 2.0s
+
+#10 [6/6] RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 writing image sha256:089c2eaec88dd4fefcc60c81e97c0799d1b492f439ad42019e2bab7d50ae2847 done
+#11 naming to docker.io/library/ue_amr:agv done
+#11 DONE 0.0s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from rcc.Dockerfile
+#1 transferring dockerfile: 438B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/rcc:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 438B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 12.98kB done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/rcc:latest
+#5 DONE 0.0s
+
+#6 [2/6] COPY rcc/rviz_rcc /app/rviz_rcc
+#6 DONE 0.0s
+
+#7 [3/6] COPY simulation/gazebo_launch/src/robosim_agv_description /app/rviz_rcc/src/robosim_agv_description
+#7 DONE 0.0s
+
+#8 [4/6] COPY rcc/dds.xml /app/dds.xml
+#8 DONE 0.0s
+
+#9 [5/6] COPY rcc/wait_for_nav_stack.sh /app/wait_for_nav_stack.sh
+#9 DONE 0.0s
+
+#10 [6/6] RUN /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/rviz_rcc/build /app/rviz_rcc/install /app/rviz_rcc/log && cd /app/rviz_rcc && colcon build"
+#10 1.015 Starting >>> robosim_agv_description
+#10 1.869 Finished <<< robosim_agv_description [0.85s]
+#10 1.869 Starting >>> rviz_launch
+#10 2.487 Finished <<< rviz_launch [0.62s]
+#10 2.506 
+#10 2.506 Summary: 2 packages finished [1.81s]
+#10 DONE 2.6s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 writing image sha256:440f3e3fdb595fe3e84f8366d3e4848a8b64e4da25660295d6965dcdd6dbd06b done
+#11 naming to docker.io/library/rcc:agv done
+#11 DONE 0.1s
+{
+  "built_tags": [
+    "simulation:agv",
+    "ue_amr:agv",
+    "rcc:agv"
+  ],
+  "activated": true,
+  "previous_images": {
+    "simulation": "sha256:51f96427484971168ce473bfea399326206472ebfec83182d89c7e4a690046ed",
+    "ue_amr": "sha256:a74eae45e1262a9a27297ebbe27a8d30c85888f99a7969720bc1db936bb48c02",
+    "rcc": "sha256:5ede3fb532e18d0ee696885f028c0ab2c5260e74e8e79124837c2d7bc6306567"
+  },
+  "backup_tags": {
+    "simulation": "simulation:before-agv-20261104T055858Z",
+    "ue_amr": "ue_amr:before-agv-20261104T055858Z",
+    "rcc": "rcc:before-agv-20261104T055858Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "mode": "runtime",
+  "stages": [
+    {
+      "stage": "forward",
+      "distance_m": 0.28711,
+      "yaw_delta_rad": -0.0
+    },
+    {
+      "stage": "reverse",
+      "distance_m": -0.28831,
+      "yaw_delta_rad": 0.0
+    },
+    {
+      "stage": "left",
+      "distance_m": -0.00086,
+      "yaw_delta_rad": 0.44112
+    },
+    {
+      "stage": "right",
+      "distance_m": 0.0002,
+      "yaw_delta_rad": -0.42605
+    }
+  ],
+  "topic_counts": {
+    "odom": 618,
+    "scan": 124,
+    "imu": 1238,
+    "joints": 1351,
+    "clock": 1822
+  },
+  "laser_frame": "base_scan",
+  "imu_frame": "imu_link",
+  "checks": [
+    "forward",
+    "reverse",
+    "left",
+    "right",
+    "stop",
+    "upright",
+    "odometry",
+    "laser",
+    "imu",
+    "joint_states",
+    "clock",
+    "TF"
+  ],
+  "scope": "isolated differential-drive and ROS bridge test; not Nav2 or 5G end-to-end",
+  "report_dir": "/reports/mask_smoke",
+  "gazebo_version": "6.18.0"
+}

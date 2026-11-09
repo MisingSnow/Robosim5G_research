@@ -1,0 +1,232 @@
+{
+  "records": [
+    {
+      "round": "R01",
+      "run_id": "20261027T055240Z_E2_R01",
+      "pcap_records": 18860,
+      "up_sample": 0,
+      "up_echo": 0,
+      "down_sample": 0,
+      "down_echo": 0,
+      "coverage_basis": "packet_timestamps",
+      "target_start_ns": 1793088170674511200,
+      "target_stop_ns": 1793088292674511200,
+      "captured": null,
+      "received_by_filter": null,
+      "dropped_by_kernel": null,
+      "raw_tcpdump_log": null,
+      "public_audit": {
+        "file": "ue_public.pcap",
+        "bytes": 5741173,
+        "errors": [],
+        "stats": {
+          "packets": 18860
+        },
+        "first_packet_wall_ns": 1793088086728116000,
+        "last_packet_wall_ns": 1793088306703935000,
+        "covers_formal_window_and_tail": true,
+        "matches": {
+          "up_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "up_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          }
+        },
+        "examples": [],
+        "linktype": 1,
+        "snaplen": 262144,
+        "sha256": "c0510cec28bf31fd1234017fe4af4ba03e0bc4676dd8f2c5da0b1306a3c7ec2b",
+        "packet_timestamps_cover_formal_window_and_tail": true,
+        "coverage_basis": "packet_timestamps",
+        "ip_pairs": []
+      },
+      "coverage_start_ns": 1793088086728116000,
+      "coverage_stop_ns": 1793088306703935000
+    },
+    {
+      "round": "R02",
+      "run_id": "20261027T055240Z_E2_R02_runef56877c1b",
+      "pcap_records": 0,
+      "up_sample": 0,
+      "up_echo": 0,
+      "down_sample": 0,
+      "down_echo": 0,
+      "coverage_basis": "capture_lifecycle",
+      "target_start_ns": 1793091529435361900,
+      "target_stop_ns": 1793091651435361900,
+      "captured": 0,
+      "received_by_filter": 5,
+      "dropped_by_kernel": 0,
+      "raw_tcpdump_log": "tcpdump: listening on eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n0 packets captured\n5 packets received by filter\n0 packets dropped by kernel\n",
+      "public_audit": {
+        "file": "ue_public.pcap",
+        "bytes": 24,
+        "errors": [],
+        "stats": {},
+        "first_packet_wall_ns": null,
+        "last_packet_wall_ns": null,
+        "covers_formal_window_and_tail": true,
+        "matches": {
+          "up_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "up_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          }
+        },
+        "examples": [],
+        "linktype": 1,
+        "snaplen": 262144,
+        "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+        "packet_timestamps_cover_formal_window_and_tail": false,
+        "coverage_basis": "capture_lifecycle",
+        "capture_lifecycle": {
+          "started_wall_ns": 1793091498755951051,
+          "stopped_wall_ns": 1793091652882004545,
+          "returncode": 0,
+          "source": "capture_timing.json"
+        },
+        "ip_pairs": []
+      },
+      "coverage_start_ns": 1793091498755951051,
+      "coverage_stop_ns": 1793091652882004545
+    },
+    {
+      "round": "R03",
+      "run_id": "20261027T055240Z_E2_R03_runef56877c1b",
+      "pcap_records": 0,
+      "up_sample": 0,
+      "up_echo": 0,
+      "down_sample": 0,
+      "down_echo": 0,
+      "coverage_basis": "capture_lifecycle",
+      "target_start_ns": 1793091685272014000,
+      "target_stop_ns": 1793091807272014000,
+      "captured": 0,
+      "received_by_filter": 9,
+      "dropped_by_kernel": 0,
+      "raw_tcpdump_log": "tcpdump: listening on eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n0 packets captured\n9 packets received by filter\n0 packets dropped by kernel\n",
+      "public_audit": {
+        "file": "ue_public.pcap",
+        "bytes": 24,
+        "errors": [],
+        "stats": {},
+        "first_packet_wall_ns": null,
+        "last_packet_wall_ns": null,
+        "covers_formal_window_and_tail": true,
+        "matches": {
+          "up_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "up_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_sample": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          },
+          "down_echo": {
+            "packet_occurrences": 0,
+            "unique_sequence_count": 0,
+            "unique_sample_key_count": 0
+          }
+        },
+        "examples": [],
+        "linktype": 1,
+        "snaplen": 262144,
+        "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+        "packet_timestamps_cover_formal_window_and_tail": false,
+        "coverage_basis": "capture_lifecycle",
+        "capture_lifecycle": {
+          "started_wall_ns": 1793091654843502837,
+          "stopped_wall_ns": 1793091808906668607,
+          "returncode": 0,
+          "source": "capture_timing.json"
+        },
+        "ip_pairs": []
+      },
+      "coverage_start_ns": 1793091654843502837,
+      "coverage_stop_ns": 1793091808906668607
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/path_evidence.json",
+      "sha256": "88ba5950e8be4f362ff5febd57ca5eb5aa3f9c293f951301ce80c594dd482374"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/ue_public.pcap",
+      "sha256": "c0510cec28bf31fd1234017fe4af4ba03e0bc4676dd8f2c5da0b1306a3c7ec2b"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/path_evidence.json",
+      "sha256": "156a66185c1934ace6955cf5ead2ff694b470042c9e226d36090574fca9b0d1e"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/ue_public.pcap",
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/capture_timing.json",
+      "sha256": "eb831af2f02b999212b5a65378ef6444339fee4b55e09b08257dfbf16a329cb8"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/ue_public.tcpdump.log",
+      "sha256": "c48b4acf4fa73590d837efbbdcc83181b270b9d85515745fcd2eb5dbbeb21122"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/path_evidence.json",
+      "sha256": "46c8f1b5baa0ff911af149f7987a08a5d357d413f918e152f2e3e2da5dea6389"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/ue_public.pcap",
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/capture_timing.json",
+      "sha256": "478ce4f0a4e705d6a4724e60d63513203f538ec71acdb65046202f8dad50cb75"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/ue_public.tcpdump.log",
+      "sha256": "17e910f3e67db3c15e93047b6b2f2770aa0eacea55008fafa1b8fb867628c968"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/capture_docker_events_ef56877c1b.jsonl",
+      "sha256": "2afe9543b9d5e7c954aee66140b1827d6e626b59525f2c30785263415e624e9e"
+    }
+  ]
+}

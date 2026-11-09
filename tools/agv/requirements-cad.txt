@@ -1,0 +1,2 @@
+# Optional offline CAD preparation only; ROS/Gazebo runtime does not import this.
+cadquery-ocp==8.0.1.1.0

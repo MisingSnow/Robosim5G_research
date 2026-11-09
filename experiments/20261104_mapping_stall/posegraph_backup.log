@@ -1,0 +1,6 @@
+waiting for service to become available...
+requester: making request: slam_toolbox.srv.SerializePoseGraph_Request(filename='/maps/stall_before_20261104')
+
+response:
+slam_toolbox.srv.SerializePoseGraph_Response(result=0)
+

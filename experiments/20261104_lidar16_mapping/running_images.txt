@@ -1,0 +1,3 @@
+/simulation image=sha256:3bbf059a7a164138b6502d8f36f58dfec3fca14dfe61b171a6c6c15dbba8ed74 app=ROBOT_APP=mapping running=true
+/ue_turtlebot image=sha256:5779884e0e7a2df2b4976bf8e2bc001e988b06c67812ccd48899058f57f765ad app=ROBOT_APP=mapping running=true
+/rcc image=sha256:d1e3cb8fb055bf08d50dfa930a9ae3625485f6062d113c025cefae2753d22729 app=ROBOT_APP=mapping running=true

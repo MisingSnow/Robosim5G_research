@@ -1,0 +1,17 @@
+[INFO] [1793782766.586458583] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793782766.587268780] [map_saver]: Creating
+[INFO] [1793782766.587400348] [map_saver]: Configuring
+[INFO] [1793782766.594078363] [map_saver]: Saving map from 'map' topic to '/maps/before_lidar16_20261104' file
+[WARN] [1793782766.594181938] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1793782766.594216183] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1793782767.555681588] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1793782767.557771005] [map_io]: Received a 276 X 414 map @ 0.05 m/pix
+[INFO] [1793782767.624920504] [map_io]: Writing map occupancy data to /maps/before_lidar16_20261104.pgm
+[INFO] [1793782767.629559547] [map_io]: Writing map metadata to /maps/before_lidar16_20261104.yaml
+[INFO] [1793782767.630091800] [map_io]: Map saved
+[INFO] [1793782767.630129000] [map_saver]: Map saved successfully
+[INFO] [1793782767.632269374] [map_saver]: Destroying
+Saved navigation map: /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/before_lidar16_20261104.yaml and /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/before_lidar16_20261104.pgm

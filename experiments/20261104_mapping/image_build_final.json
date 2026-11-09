@@ -1,0 +1,18 @@
+{
+  "built_tags": [
+    "simulation:agv",
+    "ue_amr:agv",
+    "rcc:agv"
+  ],
+  "activated": true,
+  "previous_images": {
+    "simulation": "sha256:5761ef7e6abcfa3fe71cea46e820181ef863b8a88752f908cd163c38b17be0a8",
+    "ue_amr": "sha256:f1f8de63548f5166748e0b45dc039b23c54f8182f3ab6bde91b44aed13e88383",
+    "rcc": "sha256:440f3e3fdb595fe3e84f8366d3e4848a8b64e4da25660295d6965dcdd6dbd06b"
+  },
+  "backup_tags": {
+    "simulation": "simulation:before-agv-20261104T062754Z",
+    "ue_amr": "ue_amr:before-agv-20261104T062754Z",
+    "rcc": "rcc:before-agv-20261104T062754Z"
+  }
+}

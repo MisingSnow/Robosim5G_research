@@ -1,0 +1,7 @@
+[INFO] [1793780550.749872230] [robot_state_publisher]: got segment base_footprint
+[INFO] [1793780550.750501766] [robot_state_publisher]: got segment base_link
+[INFO] [1793780550.750576517] [robot_state_publisher]: got segment base_scan
+[INFO] [1793780550.750589231] [robot_state_publisher]: got segment imu_link
+[INFO] [1793780550.750598619] [robot_state_publisher]: got segment wheel_left_link
+[INFO] [1793780550.750633424] [robot_state_publisher]: got segment wheel_right_link
+[INFO] [1793780572.850130062] [rclcpp]: signal_handler(SIGINT/SIGTERM)

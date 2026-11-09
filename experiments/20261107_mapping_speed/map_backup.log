@@ -1,0 +1,17 @@
+[INFO] [1794024572.657321938] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794024572.659336063] [map_saver]: Creating
+[INFO] [1794024572.659706952] [map_saver]: Configuring
+[INFO] [1794024572.670716709] [map_saver]: Saving map from 'map' topic to '/maps/before_speed_20261107' file
+[WARN] [1794024572.670812950] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1794024572.670837687] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1794024573.955447632] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1794024573.957098803] [map_io]: Received a 275 X 413 map @ 0.05 m/pix
+[INFO] [1794024574.050005506] [map_io]: Writing map occupancy data to /maps/before_speed_20261107.pgm
+[INFO] [1794024574.057455564] [map_io]: Writing map metadata to /maps/before_speed_20261107.yaml
+[INFO] [1794024574.059295612] [map_io]: Map saved
+[INFO] [1794024574.059369421] [map_saver]: Map saved successfully
+[INFO] [1794024574.067562289] [map_saver]: Destroying
+Saved navigation map: /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/before_speed_20261107.yaml and /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/before_speed_20261107.pgm

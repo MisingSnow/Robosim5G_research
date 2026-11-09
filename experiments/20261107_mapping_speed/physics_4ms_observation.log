@@ -1,0 +1,18 @@
+{
+  "wall_seconds": 20.0482689140008,
+  "clock_sample_wall_seconds": 0.0,
+  "sim_seconds": 0.0,
+  "real_time_factor": null,
+  "counts": {},
+  "latest": {},
+  "final_data_age_wall_s": {},
+  "max_interarrival_gap_wall_s": {},
+  "scan_valid_bins_min": null,
+  "scan_valid_bins_max": null,
+  "map_known_cells_first": null,
+  "map_known_cells_last": null,
+  "odom_linear_abs_max": null,
+  "odom_angular_abs_max": null,
+  "first_pose": null,
+  "last_pose": null
+}

@@ -23,9 +23,10 @@ RUN apt-get update && apt-get install -y \
     && curl -fsSL https://get.docker.com -o get-docker.sh \
     && sh get-docker.sh
 # Fix GPG key issue
-RUN curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
+RUN curl -fsSL --retry 5 --retry-delay 2 --retry-all-errors \
+        https://mirrors.tuna.tsinghua.edu.cn/rosdistro/ros.key \
     | gpg --dearmor -o /usr/share/keyrings/ros-archive-keyring.gpg && \
-    echo "deb [signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(lsb_release -cs) main" \
+    echo "deb [signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] https://mirrors.tuna.tsinghua.edu.cn/ros2/ubuntu $(lsb_release -cs) main" \
     > /etc/apt/sources.list.d/ros2.list
         # Install colcon
 RUN apt-get update && \

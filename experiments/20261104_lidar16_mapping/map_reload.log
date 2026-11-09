@@ -1,0 +1,27 @@
+[INFO] [1793784717.594653025] [saved_map_server]: 
+	saved_map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793784717.595185762] [saved_map_server]: Creating
+[INFO] [1793784717.750513558] [saved_map_server]: Configuring
+[INFO] [1793784717.750688970] [map_io]: Loading yaml file: /maps/helios16p_20261104.yaml
+[INFO] [1793784717.753332615] [map_io]: resolution: 0.05
+[INFO] [1793784717.753688858] [map_io]: origin[0]: -6.88
+[INFO] [1793784717.753850764] [map_io]: origin[1]: -8.16
+[INFO] [1793784717.753987332] [map_io]: origin[2]: 0
+[INFO] [1793784717.754023460] [map_io]: free_thresh: 0.196
+[INFO] [1793784717.754032938] [map_io]: occupied_thresh: 0.65
+[INFO] [1793784717.754044870] [map_io]: mode: trinary
+[INFO] [1793784717.754055180] [map_io]: negate: 0
+[INFO] [1793784717.754544885] [map_io]: Loading image_file: /maps/helios16p_20261104.pgm
+[INFO] [1793784717.768405334] [map_io]: Read map /maps/helios16p_20261104.pgm: 275 X 326 map @ 0.05 m/cell
+[INFO] [1793784717.796250346] [saved_map_server]: Activating
+[INFO] [1793784717.799279420] [saved_map_server]: Creating bond (saved_map_server) to lifecycle manager.
+{"status": "passed", "yaml": "/maps/helios16p_20261104.yaml", "frame": "map", "width": 275, "height": 326, "resolution": 0.05000000074505806, "known_cells": 39554, "occupied_cells": 1084, "unknown_cells": 50096, "lifecycle": "active"}
+[INFO] [1793784717.848521350] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1793784717.848980859] [saved_map_server]: Running Nav2 LifecycleNode rcl preshutdown (saved_map_server)
+[INFO] [1793784717.850531759] [saved_map_server]: Deactivating
+[INFO] [1793784717.850640324] [saved_map_server]: Destroying bond (saved_map_server) to lifecycle manager.
+[INFO] [1793784717.861827903] [saved_map_server]: Cleaning up
+[INFO] [1793784717.862165971] [saved_map_server]: Destroying bond (saved_map_server) to lifecycle manager.
+[INFO] [1793784717.865623033] [saved_map_server]: Destroying

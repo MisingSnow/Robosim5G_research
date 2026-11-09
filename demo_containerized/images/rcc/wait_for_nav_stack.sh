@@ -1,17 +1,50 @@
 #!/bin/bash
 
-echo "Starting conservative readiness check..."
+export PYTHONUNBUFFERED=1
+READY_TIMEOUT=${NAV2_READY_TIMEOUT:-120}
+if ! [[ "$READY_TIMEOUT" =~ ^[1-9][0-9]*$ ]]; then
+  READY_TIMEOUT=120
+fi
+READY_DEADLINE=$((SECONDS + READY_TIMEOUT))
+
+# Keep RViz available for diagnostics and setting the initial pose.
+check_deadline() {
+  if (( SECONDS >= READY_DEADLINE )); then
+    echo "[WARN] Application readiness timeout. RViz remains open for diagnostics."
+    exit 0
+  fi
+}
+
+echo "Starting bounded readiness check (${READY_TIMEOUT}s plus one probe)..."
+
+if [[ "${ROBOT_APP:-navigation}" == mapping ]]; then
+  echo "Mapping mode: waiting for a live SLAM map; AMCL/Nav2 are intentionally not started."
+  until timeout 10 ros2 topic echo /map nav_msgs/msg/OccupancyGrid --once --field info \
+      --qos-reliability reliable --qos-durability transient_local >/dev/null 2>&1; do
+    check_deadline
+    sleep 2
+  done
+  until timeout 10 ros2 run tf2_ros tf2_echo map base_footprint 2>/dev/null | grep -q "Rotation"; do
+    check_deadline
+    sleep 2
+  done
+  echo "MAPPING READY: RCC received /map and map -> base_footprint. Use ./mapping.sh teleop to explore."
+  exec "$@"
+  exit 0
+fi
 
 # 1. Wait for Lifecycle Manager
-until ros2 service call /lifecycle_manager_navigation/is_active std_srvs/srv/Trigger {} 2>/dev/null | grep -q "success=True"; do
+until timeout 10 ros2 service call /lifecycle_manager_navigation/is_active std_srvs/srv/Trigger {} 2>/dev/null | grep -q "success=True"; do
+  check_deadline
   echo "Waiting for Nav2 Lifecycle Manager..."
   sleep 2
 done
 
 # 2. Wait for Global Costmap to start streaming
-# We use 'ros2 topic hz' with a 1-message limit to see if it's alive
+# Explicit type and --once avoid an indefinitely running frequency monitor.
 echo "Nav2 Active. Waiting for Global Costmap to publish..."
-until ros2 topic hz /global_costmap/costmap 2>/dev/null | grep -q "average rate"; do
+until timeout 10 ros2 topic echo /global_costmap/costmap nav_msgs/msg/OccupancyGrid --no-daemon --once --field header >/dev/null 2>&1; do
+  check_deadline
   echo "Costmap not streaming yet..."
   sleep 2
 done
@@ -19,7 +52,8 @@ done
 # 3. Wait for Local Costmap to start streaming
 # The controller server needs this to be ready
 echo "Global Costmap detected. Waiting for Local Costmap to publish..."
-until ros2 topic hz /local_costmap/costmap 2>/dev/null | grep -q "average rate"; do
+until timeout 10 ros2 topic echo /local_costmap/costmap nav_msgs/msg/OccupancyGrid --no-daemon --once --field header >/dev/null 2>&1; do
+  check_deadline
   echo "Local costmap not streaming yet..."
   sleep 2
 done
@@ -27,7 +61,8 @@ done
 # 4. Check if Transform Tree (TF) is valid
 # This ensures AMCL/Localization has actually linked the robot to the map.
 echo "Local Costmap detected. Waiting for Map -> Base Link transform..."
-until ros2 run tf2_ros tf2_echo map base_link 2>/dev/null | grep -q "Rotation"; do
+until timeout 10 ros2 run tf2_ros tf2_echo map base_link 2>/dev/null | grep -q "Rotation"; do
+  check_deadline
   echo "Localization not settled..."
   sleep 2
 done
@@ -35,7 +70,8 @@ done
 # 5. Wait for the Navigate to Pose action server to be available
 # This ensures the behavior tree and controller server are ready to accept goals
 echo "Localization ready. Waiting for Navigate to Pose action server..."
-until ros2 action list 2>/dev/null | grep -q "/navigate_to_pose"; do
+until timeout 10 ros2 action list --no-daemon 2>/dev/null | grep -q "^/navigate_to_pose$"; do
+  check_deadline
   echo "Navigate to Pose action server not available yet..."
   sleep 2
 done

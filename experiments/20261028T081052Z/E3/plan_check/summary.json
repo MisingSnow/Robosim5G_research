@@ -1,0 +1,96 @@
+{
+  "role": "rcc",
+  "mode": "plan",
+  "duration_wall_s": 8.367051856000217,
+  "lifecycle": {
+    "map_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "amcl": {
+      "id": 3,
+      "label": "active"
+    },
+    "planner_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "controller_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "bt_navigator": {
+      "id": 3,
+      "label": "active"
+    }
+  },
+  "topics": {
+    "/clock": {
+      "count": 2076,
+      "first_wall_ns": 1793175988843115809,
+      "last_wall_ns": 1793175996098425289,
+      "first_stamp_ns": 173314000000,
+      "last_stamp_ns": 176111000000,
+      "max_wall_gap_ms": 57.636199,
+      "wall_hz": 285.99744858850596
+    },
+    "/odom": {
+      "count": 140,
+      "first_wall_ns": 1793175988874994551,
+      "last_wall_ns": 1793175996057345134,
+      "first_stamp_ns": 173320000000,
+      "last_stamp_ns": 176100000000,
+      "max_wall_gap_ms": 144.727089,
+      "wall_hz": 19.352995707143695
+    },
+    "/scan": {
+      "count": 28,
+      "first_wall_ns": 1793175989194228913,
+      "last_wall_ns": 1793175996096470332,
+      "first_stamp_ns": 173400000000,
+      "last_stamp_ns": 176100000000,
+      "max_wall_gap_ms": 376.143369,
+      "wall_hz": 3.9117727649566585
+    },
+    "/plan": {
+      "count": 2,
+      "first_wall_ns": 1793175996049050040,
+      "last_wall_ns": 1793175996102359990,
+      "first_stamp_ns": 176095000000,
+      "last_stamp_ns": 176109000000,
+      "max_wall_gap_ms": 53.30995,
+      "wall_hz": 18.758224308970462
+    }
+  },
+  "latest": {
+    "/clock": {
+      "wall_ns": 1793175996098425289,
+      "stamp_ns": 176111000000
+    },
+    "/odom": {
+      "wall_ns": 1793175996057345134,
+      "stamp_ns": 176100000000,
+      "x": 9.79798689341981e-13,
+      "y": -2.9179828359365403e-09,
+      "yaw": 9.917919776022831e-11
+    },
+    "/scan": {
+      "wall_ns": 1793175996096470332,
+      "stamp_ns": 176100000000
+    },
+    "map_base": {
+      "wall_ns": 1793175995687506004,
+      "stamp_ns": 175980000000,
+      "x": 5.220725612181777e-16,
+      "y": -2.4242312067186575e-09,
+      "yaw": 8.240036128281218e-11
+    },
+    "/plan": {
+      "wall_ns": 1793175996102359990,
+      "stamp_ns": 176109000000
+    }
+  },
+  "action_statuses": {},
+  "ready": true,
+  "error": null
+}

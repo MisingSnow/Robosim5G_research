@@ -1,0 +1,1347 @@
+485.346303 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 10600/0
+    UL harq: 28653/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+485.857106 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 10666/0
+    UL harq: 28879/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+486.406927 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 10739/0
+    UL harq: 29121/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+486.931526 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 10806/0
+    UL harq: 29344/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+487.462627 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 10867/0
+    UL harq: 29569/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+487.977338 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 10934/0
+    UL harq: 29790/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+488.499109 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 11006/0
+    UL harq: 30028/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+489.025604 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 11074/0
+    UL harq: 30252/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+489.537811 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 11142/0
+    UL harq: 30492/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+490.071312 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 11202/0
+    UL harq: 30718/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+490.600991 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 11273/0
+    UL harq: 30957/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+491.133618 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 11338/0
+    UL harq: 31183/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+491.677891 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 11401/0
+    UL harq: 31417/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+492.239440 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 11464/0
+    UL harq: 31651/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+492.771551 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 11534/0
+    UL harq: 31906/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+493.301548 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 11595/0
+    UL harq: 32141/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+493.820958 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 11660/0
+    UL harq: 32360/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+494.355242 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 11730/0
+    UL harq: 32616/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+494.881844 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 11792/0
+    UL harq: 32842/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+495.425177 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 11860/0
+    UL harq: 33067/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+495.948976 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 11925/0
+    UL harq: 33290/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+496.474774 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 11997/0
+    UL harq: 33537/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+497.008466 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 12064/0
+    UL harq: 33768/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+497.529812 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 12127/0
+    UL harq: 33998/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+498.061233 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 12193/0
+    UL harq: 34231/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+498.615752 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 12270/0
+    UL harq: 34494/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+499.150809 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 12336/0
+    UL harq: 34715/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.2)
+499.679737 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 12411/0
+    UL harq: 34946/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+500.200585 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 12472/0
+    UL harq: 35174/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+500.782333 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 12543/0
+    UL harq: 35414/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+501.325185 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 12603/0
+    UL harq: 35629/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+501.853677 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 12661/0
+    UL harq: 35809/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.3, nb symbols 6.1)
+502.422069 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 12740/0
+    UL harq: 36034/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.2, nb symbols 6.1)
+502.911127 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 12807/0
+    UL harq: 36226/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.2, nb symbols 6.1)
+503.426479 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 12870/0
+    UL harq: 36419/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.2, nb symbols 6.1)
+503.929397 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 12940/0
+    UL harq: 36607/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.1, nb symbols 6.1)
+504.445521 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 13009/0
+    UL harq: 36817/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.1, nb symbols 6.1)
+504.970211 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 13074/0
+    UL harq: 37011/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.1, nb symbols 6.1)
+505.480923 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 13138/0
+    UL harq: 37215/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.0, nb symbols 6.1)
+506.006253 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 13210/0
+    UL harq: 37408/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.9, nb symbols 6.1)
+506.543851 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 13280/0
+    UL harq: 37628/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 52.0, nb symbols 6.1)
+507.057282 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 13355/0
+    UL harq: 37831/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.9, nb symbols 6.1)
+507.549043 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 13418/0
+    UL harq: 38019/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.9, nb symbols 6.1)
+508.055264 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 13484/0
+    UL harq: 38214/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.8, nb symbols 6.1)
+508.582390 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 13565/0
+    UL harq: 38434/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.8, nb symbols 6.1)
+509.099101 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 13632/0
+    UL harq: 38633/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.8, nb symbols 6.1)
+509.611726 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 13692/0
+    UL harq: 38819/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.7, nb symbols 6.1)
+510.117599 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 13756/0
+    UL harq: 39010/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.7, nb symbols 6.1)
+510.648913 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 13838/0
+    UL harq: 39224/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.7, nb symbols 6.1)
+511.162397 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 13906/0
+    UL harq: 39428/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.7, nb symbols 6.1)
+511.685689 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 13981/0
+    UL harq: 39625/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.6, nb symbols 6.1)
+512.201483 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 14043/0
+    UL harq: 39820/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.6, nb symbols 6.1)
+512.749233 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 14116/0
+    UL harq: 40038/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.6, nb symbols 6.1)
+513.260933 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 14183/0
+    UL harq: 40226/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+513.782753 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 14254/0
+    UL harq: 40415/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+514.275399 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 14320/0
+    UL harq: 40602/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+514.788956 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 14390/0
+    UL harq: 40805/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+515.308794 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 14462/0
+    UL harq: 41005/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+515.812181 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 14530/0
+    UL harq: 41193/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+516.372769 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 14605/0
+    UL harq: 41403/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+516.909990 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 14676/0
+    UL harq: 41598/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+517.466731 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 14744/0
+    UL harq: 41791/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+518.016648 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 14812/0
+    UL harq: 41973/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+518.545108 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 14878/0
+    UL harq: 42186/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+519.046332 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 14943/0
+    UL harq: 42377/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+519.558220 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 15017/0
+    UL harq: 42581/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+520.057835 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 15087/0
+    UL harq: 42775/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+520.577877 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 15163/0
+    UL harq: 42981/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+521.077310 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 15233/0
+    UL harq: 43176/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+521.580293 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 15299/0
+    UL harq: 43379/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+522.093505 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 15366/0
+    UL harq: 43570/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+522.672351 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 15442/0
+    UL harq: 43784/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+523.257616 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 15510/0
+    UL harq: 43977/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+523.812557 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 15582/0
+    UL harq: 44171/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+524.414867 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 15647/0
+    UL harq: 44377/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+524.964632 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 15727/0
+    UL harq: 44575/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+525.564978 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 15872/0
+    UL harq: 44818/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+526.147035 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 16000/0
+    UL harq: 45036/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+526.753389 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 16137/0
+    UL harq: 45305/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+527.314871 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 16258/0
+    UL harq: 45523/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+527.853029 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 16339/0
+    UL harq: 45718/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+528.429189 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 16434/0
+    UL harq: 45968/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+528.974221 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 16515/0
+    UL harq: 46174/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+529.509028 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 16586/0
+    UL harq: 46375/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+530.062237 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 16655/0
+    UL harq: 46584/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+530.627732 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 16747/0
+    UL harq: 46832/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+531.186312 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 16827/0
+    UL harq: 47040/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+531.726135 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 16905/0
+    UL harq: 47242/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+532.295778 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 16986/0
+    UL harq: 47429/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+532.886100 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 17087/0
+    UL harq: 47682/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+533.428712 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 17162/0
+    UL harq: 47886/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+533.960341 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 17233/0
+    UL harq: 48089/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+534.524613 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 17324/0
+    UL harq: 48319/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+535.060567 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 17396/0
+    UL harq: 48523/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+535.621673 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 17479/0
+    UL harq: 48717/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+536.170442 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 17551/0
+    UL harq: 48927/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+536.754682 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 17654/0
+    UL harq: 49177/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+537.287543 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 17728/0
+    UL harq: 49379/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+537.825455 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 17807/0
+    UL harq: 49581/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+538.380594 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 17895/0
+    UL harq: 49818/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+538.927379 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 17977/0
+    UL harq: 50029/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+539.447397 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 18052/0
+    UL harq: 50231/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+539.997033 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 18129/0
+    UL harq: 50439/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+540.576355 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 18236/0
+    UL harq: 50688/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+541.113496 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 18314/0
+    UL harq: 50895/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+541.643554 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 18392/0
+    UL harq: 51091/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+542.184725 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 18467/0
+    UL harq: 51295/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+542.775044 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 18566/0
+    UL harq: 51549/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+543.322613 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 18644/0
+    UL harq: 51748/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+543.849116 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 18720/0
+    UL harq: 51939/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+544.431552 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 18824/0
+    UL harq: 52204/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+544.968073 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 18906/0
+    UL harq: 52398/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+545.503560 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 18983/0
+    UL harq: 52605/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+546.036374 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 19062/0
+    UL harq: 52806/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+546.589969 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 19149/0
+    UL harq: 53059/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+547.130728 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 19228/0
+    UL harq: 53263/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+547.654829 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 19311/0
+    UL harq: 53467/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+548.199126 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 19385/0
+    UL harq: 53668/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+548.759864 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 19485/0
+    UL harq: 53914/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+549.302331 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 19563/0
+    UL harq: 54117/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+549.831173 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 19645/0
+    UL harq: 54317/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+550.368736 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 19727/0
+    UL harq: 54540/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+550.912494 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 19814/0
+    UL harq: 54767/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+551.450671 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 19887/0
+    UL harq: 54974/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+552.028319 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 19974/0
+    UL harq: 55177/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+552.613125 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 20075/0
+    UL harq: 55443/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+553.175282 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 20150/0
+    UL harq: 55641/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+553.711267 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 20223/0
+    UL harq: 55851/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+554.231646 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 20301/0
+    UL harq: 56051/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+554.810072 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 20403/0
+    UL harq: 56310/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+555.339935 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 20478/0
+    UL harq: 56502/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+555.885280 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 20555/0
+    UL harq: 56701/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+556.444538 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 20653/0
+    UL harq: 56955/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+557.012151 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 20761/0
+    UL harq: 57157/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+557.533622 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 20827/0
+    UL harq: 57333/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+558.054108 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 20897/0
+    UL harq: 57519/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+558.572872 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 20966/0
+    UL harq: 57725/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+559.085821 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 21025/0
+    UL harq: 57916/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.5, nb symbols 6.1)
+559.596964 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 21088/0
+    UL harq: 58097/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+560.125154 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 21153/0
+    UL harq: 58278/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+560.693375 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 21219/0
+    UL harq: 58477/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+561.211780 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 21282/0
+    UL harq: 58655/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+561.720661 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 21348/0
+    UL harq: 58845/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.4, nb symbols 6.1)
+562.231209 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 21412/0
+    UL harq: 59022/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+562.758486 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 21484/0
+    UL harq: 59224/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+563.308490 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 21551/0
+    UL harq: 59406/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+563.818831 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 21607/0
+    UL harq: 59573/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+564.328659 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 21676/0
+    UL harq: 59754/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+564.862190 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 21740/0
+    UL harq: 59950/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.3, nb symbols 6.1)
+565.375258 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 21807/0
+    UL harq: 60131/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+565.885338 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 21874/0
+    UL harq: 60307/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+566.415303 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 21947/0
+    UL harq: 60519/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+566.909696 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 22008/0
+    UL harq: 60694/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+567.434619 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 22070/0
+    UL harq: 60871/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+567.951074 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 22136/0
+    UL harq: 61056/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+568.473289 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 22203/0
+    UL harq: 61247/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.2, nb symbols 6.1)
+568.972407 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 22265/0
+    UL harq: 61427/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+569.493141 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 22332/0
+    UL harq: 61613/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+569.990755 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 22395/0
+    UL harq: 61790/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+570.517827 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 22467/0
+    UL harq: 61996/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+571.029117 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 22532/0
+    UL harq: 62183/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.1, nb symbols 6.1)
+571.532574 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 22601/0
+    UL harq: 62362/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+572.049347 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 22669/0
+    UL harq: 62531/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+572.570874 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 22731/0
+    UL harq: 62729/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+573.089877 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 22793/0
+    UL harq: 62910/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+573.630878 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 22855/0
+    UL harq: 63088/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+574.147966 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 22922/0
+    UL harq: 63271/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+574.664675 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 22994/0
+    UL harq: 63482/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 51.0, nb symbols 6.1)
+575.177102 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 23058/0
+    UL harq: 63660/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+575.698464 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 23121/0
+    UL harq: 63842/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+576.221396 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 23187/0
+    UL harq: 64025/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+576.738867 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 23258/0
+    UL harq: 64230/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+577.245821 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 23321/0
+    UL harq: 64412/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+577.756441 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 23382/0
+    UL harq: 64588/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.9, nb symbols 6.1)
+578.263202 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 23443/0
+    UL harq: 64775/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.1)
+578.794883 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 23510/0
+    UL harq: 64991/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.1)
+579.299415 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 23572/0
+    UL harq: 65172/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.0)
+579.820543 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 23645/0
+    UL harq: 65363/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.0)
+580.332219 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 23713/0
+    UL harq: 65544/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.0)
+580.854492 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 23782/0
+    UL harq: 65751/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.8, nb symbols 6.0)
+581.369968 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 23840/0
+    UL harq: 65934/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+581.875184 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 23904/0
+    UL harq: 66121/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+582.410111 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 23973/0
+    UL harq: 66320/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+582.915835 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 24036/0
+    UL harq: 66495/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+583.469270 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 24100/0
+    UL harq: 66678/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+584.017868 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 24166/0
+    UL harq: 66864/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+584.542298 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 24238/0
+    UL harq: 67060/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+585.046098 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 24302/0
+    UL harq: 67234/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.7, nb symbols 6.0)
+585.552688 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 24364/0
+    UL harq: 67408/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+586.058656 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 24426/0
+    UL harq: 67599/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+586.598846 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 24507/0
+    UL harq: 67824/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+587.105533 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 24574/0
+    UL harq: 68022/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+587.609777 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 24642/0
+    UL harq: 68217/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+588.121649 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 24710/0
+    UL harq: 68410/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+588.639433 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 24786/0
+    UL harq: 68629/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.6, nb symbols 6.0)
+589.157997 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 24854/0
+    UL harq: 68824/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+589.663311 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 24919/0
+    UL harq: 69026/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+590.168655 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 24983/0
+    UL harq: 69209/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+590.683151 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 25059/0
+    UL harq: 69426/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+591.186613 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 25126/0
+    UL harq: 69611/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+591.692803 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 25201/0
+    UL harq: 69815/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.5, nb symbols 6.0)
+592.227012 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 25270/0
+    UL harq: 70014/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+592.809424 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 25343/0
+    UL harq: 70229/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+593.356499 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 25414/0
+    UL harq: 70421/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+593.935098 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 25481/0
+    UL harq: 70613/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+594.471353 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 25556/0
+    UL harq: 70828/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+594.966843 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 25622/0
+    UL harq: 71026/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+595.455692 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 25691/0
+    UL harq: 71222/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+595.965595 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 25762/0
+    UL harq: 71419/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+596.475675 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 25832/0
+    UL harq: 71633/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.4, nb symbols 6.0)
+596.995699 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 25896/0
+    UL harq: 71825/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+597.501633 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 25965/0
+    UL harq: 72008/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+598.031108 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 26040/0
+    UL harq: 72218/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+598.545840 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 26112/0
+    UL harq: 72437/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+599.047180 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 26180/0
+    UL harq: 72638/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+599.554440 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 26248/0
+    UL harq: 72833/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.3, nb symbols 6.0)
+600.045022 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 26314/0
+    UL harq: 73029/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+600.575013 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 26388/0
+    UL harq: 73238/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+601.092640 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 26451/0
+    UL harq: 73440/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+601.619644 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 26526/0
+    UL harq: 73636/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+602.118619 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 26592/0
+    UL harq: 73830/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+602.650972 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 26672/0
+    UL harq: 74054/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+603.172620 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 26742/0
+    UL harq: 74248/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.2, nb symbols 6.0)
+603.712303 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 26809/0
+    UL harq: 74444/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+604.240704 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 26876/0
+    UL harq: 74642/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+604.757425 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 26951/0
+    UL harq: 74859/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+605.279893 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 27020/0
+    UL harq: 75063/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+605.788114 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 27089/0
+    UL harq: 75258/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+606.292219 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 27154/0
+    UL harq: 75447/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+606.813086 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 27224/0
+    UL harq: 75670/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+607.322254 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 27292/0
+    UL harq: 75857/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.1, nb symbols 6.0)
+607.822989 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 27359/0
+    UL harq: 76055/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+608.332695 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 27429/0
+    UL harq: 76251/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+608.848322 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 27496/0
+    UL harq: 76467/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+609.369625 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 27569/0
+    UL harq: 76669/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+609.873179 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 27642/0
+    UL harq: 76863/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+610.378412 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 27712/0
+    UL harq: 77069/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+610.911968 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 27786/0
+    UL harq: 77282/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+611.406251 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 27854/0
+    UL harq: 77472/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 50.0, nb symbols 6.0)
+611.912146 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 27922/0
+    UL harq: 77673/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+612.435508 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 27995/0
+    UL harq: 77891/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+612.960364 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 28067/0
+    UL harq: 78093/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+613.478396 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 28136/0
+    UL harq: 78291/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+614.022904 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 28206/0
+    UL harq: 78486/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+614.554489 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 28276/0
+    UL harq: 78693/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+615.078242 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 28341/0
+    UL harq: 78893/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+615.580915 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 28411/0
+    UL harq: 79083/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+616.102102 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 28483/0
+    UL harq: 79289/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+616.617403 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 28557/0
+    UL harq: 79507/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+617.123719 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 28625/0
+    UL harq: 79702/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+617.640405 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 28687/0
+    UL harq: 79894/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+618.142321 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 28755/0
+    UL harq: 80080/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+618.658243 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 28825/0
+    UL harq: 80290/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+619.172467 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 28901/0
+    UL harq: 80479/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+619.678776 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 28970/0
+    UL harq: 80672/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+620.188093 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 29038/0
+    UL harq: 80867/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+620.719967 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 29113/0
+    UL harq: 81083/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+621.247153 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 29181/0
+    UL harq: 81285/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+621.757142 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 29253/0
+    UL harq: 81481/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+622.274593 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 29326/0
+    UL harq: 81680/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+622.788998 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 29398/0
+    UL harq: 81894/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+623.315703 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 29465/0
+    UL harq: 82089/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+623.864618 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 29531/0
+    UL harq: 82278/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+624.435414 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 29595/0
+    UL harq: 82476/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+624.961245 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 29662/0
+    UL harq: 82674/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+625.491468 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 29734/0
+    UL harq: 82875/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+626.005664 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 29804/0
+    UL harq: 83081/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+626.548429 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 29877/0
+    UL harq: 83296/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+627.052763 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 29948/0
+    UL harq: 83494/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+627.548478 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 30022/0
+    UL harq: 83689/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+628.070990 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 30088/0
+    UL harq: 83876/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+628.609817 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 30168/0
+    UL harq: 84095/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+629.135196 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 30238/0
+    UL harq: 84296/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+629.645505 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 30304/0
+    UL harq: 84489/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+630.166168 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 30371/0
+    UL harq: 84687/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+630.687152 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 30445/0
+    UL harq: 84906/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+631.200622 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 30509/0
+    UL harq: 85104/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+631.704789 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 30579/0
+    UL harq: 85295/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+632.197406 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 30649/0
+    UL harq: 85491/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+632.743405 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 30719/0
+    UL harq: 85708/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+633.262209 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 30783/0
+    UL harq: 85909/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+633.773690 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 30849/0
+    UL harq: 86104/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+634.317544 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 30917/0
+    UL harq: 86300/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+634.858931 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 30990/0
+    UL harq: 86511/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+635.376324 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 31053/0
+    UL harq: 86702/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+635.892421 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 31123/0
+    UL harq: 86885/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+636.395682 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 31188/0
+    UL harq: 87083/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+636.916390 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 31259/0
+    UL harq: 87291/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+637.408396 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 31331/0
+    UL harq: 87485/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+637.916127 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 31398/0
+    UL harq: 87684/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+638.495120 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 31476/0
+    UL harq: 87896/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+639.021213 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 31539/0
+    UL harq: 88085/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+639.587640 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 31603/0
+    UL harq: 88283/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+640.089606 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 31658/0
+    UL harq: 88446/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+640.625822 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 31735/0
+    UL harq: 88696/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+641.165735 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 31805/0
+    UL harq: 88927/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+641.694163 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 31866/0
+    UL harq: 89140/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+642.218139 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 31937/0
+    UL harq: 89377/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+642.763195 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 32007/0
+    UL harq: 89615/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+643.290886 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 32068/0
+    UL harq: 89847/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+643.845285 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 32128/0
+    UL harq: 90071/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.4, nb symbols 6.0)
+644.389354 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 32190/0
+    UL harq: 90286/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+644.970546 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 32266/0
+    UL harq: 90547/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+645.508753 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 32335/0
+    UL harq: 90769/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+646.047180 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 32403/0
+    UL harq: 90997/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+646.592319 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 32471/0
+    UL harq: 91234/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+647.120345 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 32544/0
+    UL harq: 91462/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+647.642234 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 32608/0
+    UL harq: 91687/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+648.192317 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 32677/0
+    UL harq: 91913/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+648.732572 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 32749/0
+    UL harq: 92152/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+649.262030 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 32824/0
+    UL harq: 92374/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+649.794984 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 32888/0
+    UL harq: 92602/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+650.317515 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 32957/0
+    UL harq: 92830/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+650.847889 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 33023/0
+    UL harq: 93070/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+651.373041 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 33088/0
+    UL harq: 93286/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+651.913958 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 33160/0
+    UL harq: 93515/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+652.447512 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 33227/0
+    UL harq: 93757/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+652.977924 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 33297/0
+    UL harq: 93985/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+653.498963 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 33363/0
+    UL harq: 94209/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+654.057829 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 33425/0
+    UL harq: 94435/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+654.645121 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 33501/0
+    UL harq: 94685/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+655.213496 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 33570/0
+    UL harq: 94903/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+655.791783 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 33635/0
+    UL harq: 95121/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+656.369587 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 33702/0
+    UL harq: 95325/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+656.933250 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 33794/0
+    UL harq: 95582/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+657.510490 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 33897/0
+    UL harq: 95810/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+658.042457 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 33963/0
+    UL harq: 96053/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+658.618487 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 34036/0
+    UL harq: 96295/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+659.168584 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 34108/0
+    UL harq: 96526/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+659.719508 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 34174/0
+    UL harq: 96772/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+660.275210 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 34240/0
+    UL harq: 96999/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+660.842315 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 34309/0
+    UL harq: 97243/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+661.375195 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 34370/0
+    UL harq: 97462/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+661.909800 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 34439/0
+    UL harq: 97691/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+662.471065 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 34513/0
+    UL harq: 97934/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+663.012503 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 34577/0
+    UL harq: 98161/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+663.549996 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 34642/0
+    UL harq: 98387/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+664.095946 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 34704/0
+    UL harq: 98614/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+664.656890 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 34781/0
+    UL harq: 98864/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+665.203163 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 34848/0
+    UL harq: 99079/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+665.757409 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 34912/0
+    UL harq: 99312/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+666.286832 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 34983/0
+    UL harq: 99542/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+666.852268 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 35058/0
+    UL harq: 99795/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+667.377831 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 35127/0
+    UL harq: 100016/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+667.908610 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 35194/0
+    UL harq: 100251/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+668.454168 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 35263/0
+    UL harq: 100490/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+669.011658 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 35328/0
+    UL harq: 100713/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+669.558701 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 35396/0
+    UL harq: 100929/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+670.104747 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 35461/0
+    UL harq: 101152/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+670.647962 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 35536/0
+    UL harq: 101395/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+671.197061 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 35605/0
+    UL harq: 101627/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+671.737420 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 35677/0
+    UL harq: 101854/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+672.267905 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 35745/0
+    UL harq: 102071/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+672.812896 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 35816/0
+    UL harq: 102334/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+673.367639 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 35884/0
+    UL harq: 102558/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+673.894306 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 35949/0
+    UL harq: 102782/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+674.443521 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 36012/0
+    UL harq: 103027/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+674.987187 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 36075/0
+    UL harq: 103245/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+675.510368 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 36141/0
+    UL harq: 103475/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+676.036938 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 36203/0
+    UL harq: 103713/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+676.595227 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 36278/0
+    UL harq: 103962/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+677.127075 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 36345/0
+    UL harq: 104188/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+677.665479 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 36413/0
+    UL harq: 104412/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+678.191549 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 36482/0
+    UL harq: 104644/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+678.733633 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 36555/0
+    UL harq: 104894/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+679.272880 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 36625/0
+    UL harq: 105121/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+679.792647 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 36695/0
+    UL harq: 105352/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+680.317285 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 36755/0
+    UL harq: 105586/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+680.860716 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 36829/0
+    UL harq: 105828/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+681.401409 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 36895/0
+    UL harq: 106061/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+681.919079 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 36965/0
+    UL harq: 106296/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+682.478218 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 37036/0
+    UL harq: 106541/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+682.993481 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 37104/0
+    UL harq: 106776/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+683.543612 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 37166/0
+    UL harq: 107009/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+684.108266 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 37226/0
+    UL harq: 107228/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+684.667211 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 37290/0
+    UL harq: 107454/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+685.231063 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 37356/0
+    UL harq: 107626/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+685.790141 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 37423/0
+    UL harq: 107812/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+686.370610 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 37488/0
+    UL harq: 108002/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+686.934457 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 37559/0
+    UL harq: 108206/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+687.508061 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 37651/0
+    UL harq: 108424/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+688.077086 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 37771/0
+    UL harq: 108623/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+688.634975 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 37883/0
+    UL harq: 108833/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+689.220367 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 38038/0
+    UL harq: 109068/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+689.730676 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 38105/0
+    UL harq: 109263/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.9, nb symbols 6.0)
+690.290664 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 38172/0
+    UL harq: 109466/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+690.813798 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 38243/0
+    UL harq: 109671/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+691.313580 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 38312/0
+    UL harq: 109864/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+691.830651 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 38377/0
+    UL harq: 110059/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+692.352441 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 38448/0
+    UL harq: 110262/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+692.894295 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 38515/0
+    UL harq: 110475/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+693.419864 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 38579/0
+    UL harq: 110668/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+693.938088 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 38640/0
+    UL harq: 110851/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+694.492642 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 38714/0
+    UL harq: 111068/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+695.013044 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 38778/0
+    UL harq: 111261/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+695.572723 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 38843/0
+    UL harq: 111445/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+696.106447 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 38912/0
+    UL harq: 111648/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+696.667246 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 38995/0
+    UL harq: 111876/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+697.238994 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 39069/0
+    UL harq: 112070/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.8, nb symbols 6.0)
+697.760690 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 39135/0
+    UL harq: 112256/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+698.269375 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 39209/0
+    UL harq: 112453/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+698.803339 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 39281/0
+    UL harq: 112656/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+699.307534 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 39346/0
+    UL harq: 112850/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+699.845719 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 39413/0
+    UL harq: 113050/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+700.409464 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 39492/0
+    UL harq: 113244/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+700.997957 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 39574/0
+    UL harq: 113471/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+701.545702 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 39639/0
+    UL harq: 113665/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+702.112960 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 39716/0
+    UL harq: 113873/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+702.721229 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 39800/0
+    UL harq: 114098/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+703.284548 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 39876/0
+    UL harq: 114305/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+703.836288 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 39948/0
+    UL harq: 114505/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+704.405329 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 40015/0
+    UL harq: 114706/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+704.964205 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 40092/0
+    UL harq: 114922/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+705.547601 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 40166/0
+    UL harq: 115121/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+706.093310 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 40234/0
+    UL harq: 115312/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+706.670334 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 40310/0
+    UL harq: 115525/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.7, nb symbols 6.0)
+707.204814 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 40378/0
+    UL harq: 115726/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+707.744975 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 40447/0
+    UL harq: 115922/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+708.290036 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 40512/0
+    UL harq: 116114/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+708.858804 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 40590/0
+    UL harq: 116337/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+709.407914 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 40658/0
+    UL harq: 116536/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+709.946309 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 40733/0
+    UL harq: 116729/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+710.516257 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 40804/0
+    UL harq: 116947/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+711.057418 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 40874/0
+    UL harq: 117141/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+711.582181 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 40950/0
+    UL harq: 117346/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+712.130355 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 41021/0
+    UL harq: 117549/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+712.694444 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 41097/0
+    UL harq: 117769/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+713.234859 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 41161/0
+    UL harq: 117964/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+713.768722 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 41229/0
+    UL harq: 118161/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+714.303091 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 41300/0
+    UL harq: 118350/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+714.871650 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 41371/0
+    UL harq: 118565/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+715.402337 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 41447/0
+    UL harq: 118763/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+715.974415 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 41513/0
+    UL harq: 118956/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+716.529716 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 41589/0
+    UL harq: 119158/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.6, nb symbols 6.0)
+717.094326 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 41658/0
+    UL harq: 119362/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+717.618758 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 41730/0
+    UL harq: 119545/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+718.175907 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 41801/0
+    UL harq: 119745/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+718.730588 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 41874/0
+    UL harq: 119954/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+719.266781 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 41935/0
+    UL harq: 120152/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+719.804991 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 42003/0
+    UL harq: 120349/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+720.372668 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 42075/0
+    UL harq: 120552/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+720.918124 [NR_MAC] I UE 0 RNTI 378b stats sfn: 640.8, cumulated bad DCI 0
+    DL harq: 42152/0
+    UL harq: 120772/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+721.475201 [NR_MAC] I UE 0 RNTI 378b stats sfn: 768.8, cumulated bad DCI 0
+    DL harq: 42229/0
+    UL harq: 120974/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+722.015557 [NR_MAC] I UE 0 RNTI 378b stats sfn: 896.8, cumulated bad DCI 0
+    DL harq: 42300/0
+    UL harq: 121168/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+722.574153 [NR_MAC] I UE 0 RNTI 378b stats sfn: 0.8, cumulated bad DCI 0
+    DL harq: 42379/0
+    UL harq: 121386/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+723.096682 [NR_MAC] I UE 0 RNTI 378b stats sfn: 128.8, cumulated bad DCI 0
+    DL harq: 42442/0
+    UL harq: 121590/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+723.630396 [NR_MAC] I UE 0 RNTI 378b stats sfn: 256.8, cumulated bad DCI 0
+    DL harq: 42512/0
+    UL harq: 121791/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+724.176215 [NR_MAC] I UE 0 RNTI 378b stats sfn: 384.8, cumulated bad DCI 0
+    DL harq: 42577/0
+    UL harq: 121983/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)
+724.756210 [NR_MAC] I UE 0 RNTI 378b stats sfn: 512.8, cumulated bad DCI 0
+    DL harq: 42653/0
+    UL harq: 122186/0 avg code rate 0.9, avg bit/symbol 6.0, avg per TB: (nb RBs 49.5, nb symbols 6.0)

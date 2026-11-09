@@ -1,0 +1,93 @@
+正在使用 simulation 容器已有的 Qt5 / Gazebo 依赖编译插件……
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Looking for ignition-gui6 -- found version 6.9.0
+-- Searching for dependencies of ignition-gui6
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 9.0.0
+-- Looking for ignition-math6 -- found version 6.17.0
+-- Searching for dependencies of ignition-math6
+-- Looking for ignition-common4 -- found version 4.9.0
+-- Searching for dependencies of ignition-common4
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Found DL: TRUE  
+-- Checking for module 'uuid'
+--   Found uuid, version 2.37.2
+-- Found UUID: TRUE  
+-- Searching for <ignition-common4> component [profiler]
+-- Looking for ignition-common4-profiler -- found version 4.9.0
+-- Searching for dependencies of ignition-common4-profiler
+-- Looking for ignition-plugin1 -- found version 1.4.0
+-- Searching for dependencies of ignition-plugin1
+-- Searching for <ignition-plugin1> component [loader]
+-- Looking for ignition-plugin1-loader -- found version 1.4.0
+-- Searching for dependencies of ignition-plugin1-loader
+-- Searching for <ignition-plugin1> component [register]
+-- Looking for ignition-plugin1-register -- found version 1.4.0
+-- Searching for dependencies of ignition-plugin1-register
+-- Looking for ignition-transport11 -- found version 11.4.2
+-- Searching for dependencies of ignition-transport11
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.4
+-- Found ZeroMQ: TRUE (Required is at least version "4") 
+-- Looking for ignition-utils1 -- found version 1.5.1
+-- Searching for dependencies of ignition-utils1
+-- Searching for <ignition-utils1> component [cli]
+-- Looking for ignition-utils1-cli -- found version 1.5.1
+-- Searching for dependencies of ignition-utils1-cli
+-- Looking for ignition-msgs8 -- found version 8.7.1
+-- Searching for dependencies of ignition-msgs8
+-- Looking for ignition-math6 -- found version 6.17.0
+-- Looking for ignition-rendering6 -- found version 6.6.4
+-- Searching for dependencies of ignition-rendering6
+-- Looking for ignition-math6 -- found version 6.17.0
+-- Searching for dependencies of ignition-math6
+-- Searching for <ignition-math6> component [eigen3]
+-- Looking for ignition-math6-eigen3 -- found version 6.17.0
+-- Searching for dependencies of ignition-math6-eigen3
+-- Looking for ignition-common4 -- found version 4.9.0
+-- Searching for dependencies of ignition-common4
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common4> component [graphics]
+-- Looking for ignition-common4-graphics -- found version 4.9.0
+-- Searching for dependencies of ignition-common4-graphics
+-- Looking for ignition-math6 -- found version 6.17.0
+-- Looking for ignition-utils1 -- found version 1.5.1
+-- Searching for <ignition-common4> component [events]
+-- Looking for ignition-common4-events -- found version 4.9.0
+-- Searching for dependencies of ignition-common4-events
+-- Looking for ignition-math6 -- found version 6.17.0
+-- Looking for ignition-plugin1 -- found version 1.4.0
+-- Searching for dependencies of ignition-plugin1
+-- Searching for <ignition-plugin1> component [all]
+-- Looking for all libraries of ignition-plugin1 -- found version 1.4.0
+-- Looking for ignition-plugin1 -- found version 1.4.0
+-- Looking for ignition-msgs8 -- found version 8.7.1
+-- Looking for ignition-plugin1 -- found version 1.4.0
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /opt/robosim5g_network_flow/build
+[ 16%] Automatic MOC for target NetworkFlowPlugin
+[ 16%] Built target NetworkFlowPlugin_autogen
+[ 33%] Generating qrc_NetworkFlowPlugin.cpp
+[ 66%] Building CXX object CMakeFiles/NetworkFlowPlugin.dir/NetworkFlowPlugin_autogen/mocs_compilation.cpp.o
+[ 66%] Building CXX object CMakeFiles/NetworkFlowPlugin.dir/opt/robosim5g_network_flow/source/phine-plugins/src/phine_plugins/src/NetworkFlowPlugin.cc.o
+[ 83%] Building CXX object CMakeFiles/NetworkFlowPlugin.dir/qrc_NetworkFlowPlugin.cpp.o
+[100%] Linking CXX shared library libNetworkFlowPlugin.so
+[100%] Built target NetworkFlowPlugin
+插件编译完成：/home/bing6866/work/bing_work/robosim5g/phine-plugins/network_flow/build/libNetworkFlowPlugin.so
+监视结果：/tmp/robosim-flow-config-oai/.network_flow/live.json
+已部署 Gazebo 内嵌入口，GUI 配置：/root/.ignition/gazebo/6/gui.config
+首次安装且 Gazebo 已打开时，Ctrl+O 加载该完整配置（重建已保存 GUI 布局，仿真服务器继续运行）。
+点击“网络监视”按钮展开/收起；下次按默认 GUI 配置启动 Gazebo 时自动加载按钮。
+收起面板不会停止采集；在本终端按 Ctrl+C 停止采集，原有仿真继续运行。
+被动监视开始，结果：/tmp/robosim-flow-config-oai/.network_flow/live.json
+监视已停止；业务容器保持原状。

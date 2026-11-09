@@ -1,0 +1,417 @@
+header {
+  stamp {
+    sec: 857
+    nsec: 784000000
+  }
+}
+pose {
+  name: "gNB1"
+  id: 8
+  position {
+    x: -6.8
+    y: 1
+    z: 7
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "agv"
+  id: 14
+  position {
+    x: 1.3354482051516225
+    y: -4.592862776932173
+    z: 0.034224094066905242
+  }
+  orientation {
+    x: -2.8992534705192804e-08
+    y: -5.2218034079841057e-08
+    z: 0.86919056340730183
+    w: -0.49447726386932467
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_all_in_one"
+  id: 38
+  position {
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfF_01_001"
+  id: 39
+  position {
+    x: -5.795143
+    y: -0.956635
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_WallB_01_001"
+  id: 44
+  position {
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfE_01_001"
+  id: 49
+  position {
+    x: 4.73156
+    y: 0.57943
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfE_01_002"
+  id: 54
+  position {
+    x: 4.73156
+    y: -4.827049
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfE_01_003"
+  id: 59
+  position {
+    x: 4.73156
+    y: -8.6651
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfD_01_001"
+  id: 64
+  position {
+    x: 4.73156
+    y: -1.242668
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfD_01_002"
+  id: 69
+  position {
+    x: 4.73156
+    y: -3.038551
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ShelfD_01_003"
+  id: 74
+  position {
+    x: 4.73156
+    y: -6.750542
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_Lamp_01_005"
+  id: 79
+  position {
+    z: -4
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_GroundB_01_001"
+  id: 84
+  position {
+    z: -0.090092
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_Bucket_01_020"
+  id: 89
+  position {
+    x: 0.433449
+    y: 9.631706
+  }
+  orientation {
+    z: -0.70440213919058392
+    w: 0.70980111742919172
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_Bucket_01_021"
+  id: 94
+  position {
+    x: -1.8321
+    y: -6.3752
+  }
+  orientation {
+    z: -0.70440213919058392
+    w: 0.70980111742919172
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_Bucket_01_022"
+  id: 99
+  position {
+    x: 0.433449
+    y: 8.59
+  }
+  orientation {
+    z: -0.70440213919058392
+    w: 0.70980111742919172
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringA_01_016"
+  id: 104
+  position {
+    x: 5.708138
+    y: 8.616844
+    z: -0.017477
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringA_01_017"
+  id: 109
+  position {
+    x: 3.408638
+    y: 8.616844
+    z: -0.017477
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringA_01_018"
+  id: 114
+  position {
+    x: -1.491287
+    y: 5.222435
+    z: -0.017477
+  }
+  orientation {
+    z: -0.71147324486127983
+    w: 0.70271318604859068
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_027"
+  id: 119
+  position {
+    x: 3.324959
+    y: 3.822449
+    z: -0.012064
+  }
+  orientation {
+    z: 0.70465407419583947
+    w: 0.7095510099486888
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_028"
+  id: 124
+  position {
+    x: 5.54171
+    y: 3.816475
+    z: -0.015663
+  }
+  orientation {
+    z: -0.7114753529976362
+    w: 0.702711051625694
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_029"
+  id: 129
+  position {
+    x: 5.384239
+    y: 6.137154
+  }
+  orientation {
+    z: 0.9999911645788031
+    w: -0.0042036608246881647
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_030"
+  id: 134
+  position {
+    x: 3.236
+    y: 6.137154
+  }
+  orientation {
+    z: 0.9999911645788031
+    w: -0.0042036608246881647
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_031"
+  id: 139
+  position {
+    x: -1.573677
+    y: 2.301994
+    z: -0.015663
+  }
+  orientation {
+    z: 0.99999117654009528
+    w: -0.0042008144396137245
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringC_01_032"
+  id: 144
+  position {
+    x: -1.2196
+    y: 9.407
+    z: -0.015663
+  }
+  orientation {
+    z: 0.70465407419583947
+    w: 0.7095510099486888
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_ClutteringD_01_005"
+  id: 149
+  position {
+    x: -1.634682
+    y: -7.811813
+    z: -0.319559
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_TrashCanC_01_002"
+  id: 154
+  position {
+    x: -1.592441
+    y: 7.71542
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "aws_robomaker_warehouse_PalletJackB_01_001"
+  id: 159
+  position {
+    x: -0.276098
+    y: -9.481944
+    z: 0.023266
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "phine_cell"
+  id: 9
+  position {
+    z: 0.15
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "base_footprint"
+  id: 15
+  position {
+    x: 4.4408920985006262e-16
+    y: -8.8817841970012523e-16
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "base_link"
+  id: 16
+  position {
+    z: 0.0625
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "wheel_left_link"
+  id: 23
+  position {
+    x: 2.811160828564141e-07
+    y: 0.25870000011251504
+    z: 0.0625000000000003
+  }
+  orientation {
+    x: 3.7448136241957641e-07
+    y: 0.68907592701371523
+    z: -3.9383552608018846e-07
+    w: 0.72468915185056637
+  }
+}
+pose {
+  name: "wheel_right_link"
+  id: 26
+  position {
+    x: -2.8125055528960274e-07
+    y: -0.25869999988717884
+    z: 0.062499999999999556
+  }
+  orientation {
+    x: -4.6125627395365854e-07
+    y: -0.84874876712917657
+    z: 2.8737669052758541e-07
+    w: -0.52879630321741811
+  }
+}
+pose {
+  name: "base_scan"
+  id: 29
+  position {
+    x: 0.30300000000000038
+    y: -8.8817841970012523e-16
+    z: 0.2524
+  }
+  orientation {
+    w: 1
+  }
+}
+pose {
+  name: "imu_link"
+  id: 31
+  position {
+    y: -8.8817841970012523e-16
+    z: 0.16250000000000006
+  }
+  orientation {
+    w: 1
+  }
+}
+

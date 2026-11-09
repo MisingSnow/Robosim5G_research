@@ -1,0 +1,60 @@
+{
+  "schema_version": "1",
+  "status": "collected",
+  "evidence_complete": true,
+  "common": {
+    "run_id": "20261027T055240Z_E2_R01",
+    "domain_id": "10",
+    "start_wall_ns": 1793088170674511200,
+    "duration_ns": 120000000000,
+    "rate_hz": 10.0,
+    "padding_bytes": 256
+  },
+  "receive_tail_seconds": 2.0,
+  "recovery_reference_wall_ns": null,
+  "directions": {
+    "up": {
+      "sent_samples": 1187,
+      "received_unique_samples": 1187,
+      "receive_ratio": 1.0,
+      "missing_sample_count": 0,
+      "duplicate_receive_events": 0,
+      "maximum_receive_gap_ms": 128.46202,
+      "rtt_count": 1187,
+      "rtt_ms": {
+        "p50": 14.678097,
+        "p95": 23.476039,
+        "max": 46.884373
+      },
+      "recovery_ms": null,
+      "first_fresh_recovery_seq": null
+    },
+    "down": {
+      "sent_samples": 1186,
+      "received_unique_samples": 1186,
+      "receive_ratio": 1.0,
+      "missing_sample_count": 0,
+      "duplicate_receive_events": 0,
+      "maximum_receive_gap_ms": 122.064688,
+      "rtt_count": 1186,
+      "rtt_ms": {
+        "p50": 14.007942499999999,
+        "p95": 22.9207085,
+        "max": 51.165825
+      },
+      "recovery_ms": null,
+      "first_fresh_recovery_seq": null
+    }
+  },
+  "events": [],
+  "errors": [],
+  "interpretation": [
+    "Application sample delivery is not IP packet loss; QoS is best_effort/volatile/keep_last:10.",
+    "Receive ratios use unique samples matched to actual sends in the shared formal window.",
+    "RTT uses the originating process monotonic clock and includes both ROS directions and echo handling.",
+    "Maximum receive gap includes both formal-window boundaries and is not excess delay above the send period.",
+    "Recovery counts only samples generated after the last gnb_start_request; old queued samples do not count.",
+    "Wall-clock gap/recovery assumes both containers share a stable host clock; do not mix simulated ROS time.",
+    "No metric or status here proves a 5G route; correlate with TUN/GTP captures and controlled interruption."
+  ]
+}

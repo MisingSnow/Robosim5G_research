@@ -111,8 +111,16 @@ target_link_libraries(UePowerPlugin
 )
 
 # Install the plugins
+qt5_add_resources(NETWORK_FLOW_QRC src/NetworkFlowPlugin.qrc)
+add_library(NetworkFlowPlugin SHARED
+  src/NetworkFlowPlugin.cc src/NetworkFlowPlugin.hh ${NETWORK_FLOW_QRC})
+set_target_properties(NetworkFlowPlugin PROPERTIES AUTOMOC ON CXX_STANDARD 17)
+target_link_libraries(NetworkFlowPlugin PRIVATE
+  ignition-gui${IGN_GUI_VER}::ignition-gui${IGN_GUI_VER}
+  ignition-plugin${IGN_PLUGIN_VER}::register Qt5::Core Qt5::Quick)
+
 install(TARGETS
-UE_plugin gNB_plugin NetworkMonitor gNBPowerPlugin UePowerPlugin
+UE_plugin gNB_plugin NetworkMonitor gNBPowerPlugin UePowerPlugin NetworkFlowPlugin
   DESTINATION lib/${PROJECT_NAME})
 
 ament_package()

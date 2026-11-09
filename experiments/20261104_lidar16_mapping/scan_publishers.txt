@@ -1,0 +1,37 @@
+{
+  "topic": "/scan",
+  "received_scan_frames": 5,
+  "publishers": [
+    {
+      "node": "pointcloud_to_laserscan",
+      "namespace": "/",
+      "type": "sensor_msgs/msg/LaserScan",
+      "gid": [
+        1,
+        15,
+        203,
+        7,
+        65,
+        0,
+        229,
+        205,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

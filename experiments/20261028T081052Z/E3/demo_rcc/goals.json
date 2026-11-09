@@ -1,0 +1,37 @@
+[
+  {
+    "index": 1,
+    "target": {
+      "label": "B_demo_only",
+      "x": 0.0,
+      "y": 0.0,
+      "yaw": 0.0
+    },
+    "sent_wall_ns": 1793176569768555927,
+    "start_pose": {
+      "wall_ns": 1793176569470970854,
+      "stamp_ns": 387000000000,
+      "x": 0.9683235147975091,
+      "y": -0.009216090630650903,
+      "yaw": 0.011422489902209494
+    },
+    "accepted": true,
+    "feedback_count": 17952,
+    "result_received": true,
+    "uuid": "12ca52df182347eeb5e552e9545f4232",
+    "ack_wall_ns": 1793176569814932671,
+    "cancel_acknowledged": true,
+    "timed_out": true,
+    "status": 5,
+    "result_wall_ns": 1793176749860669736,
+    "duration_wall_s": 180.092113809,
+    "end_pose": {
+      "wall_ns": 1793176751387271837,
+      "stamp_ns": 441000000000,
+      "x": 0.23965011208028908,
+      "y": 0.04074773733765891,
+      "yaw": -2.3202215498705168
+    },
+    "position_error_m": 0.2430896014193819
+  }
+]

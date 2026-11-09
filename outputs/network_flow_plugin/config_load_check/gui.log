@@ -1,0 +1,6 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[1;31m[GUI] [Err] [WorldControl.cc:145] [0m[1;31mMust specify a <service> for world control requests, or set [0m[1;31mthe MainWindow's [worldNames] property.[0m[1;31m[0m
+[1;31m[GUI] [Err] [WorldStats.cc:133] [0m[1;31mMust specify a <topic> to subscribe to world statistics, or [0m[1;31mset the MainWindow's [worldNames] property.[0m[1;31m[0m
+PASS: complete GUI config loaded through default plugin paths: /root/.ignition/gazebo/6/gui.config
+[1;31m[GUI] [Err] [GzSceneManager.cc:260] [0m[1;31mInternal error: no GuiRunner found.[0m[1;31m[0m
+PASS: one MainWindow; expand/collapse; scroll; snapshot refresh while hidden

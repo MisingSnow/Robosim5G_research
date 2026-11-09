@@ -1,0 +1,118 @@
+{
+  "role": "ue",
+  "mode": "monitor",
+  "duration_wall_s": 291.70935507500053,
+  "lifecycle": {
+    "map_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "amcl": {
+      "id": 3,
+      "label": "active"
+    },
+    "planner_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "controller_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "bt_navigator": {
+      "id": 3,
+      "label": "active"
+    }
+  },
+  "topics": {
+    "/clock": {
+      "count": 87178,
+      "first_wall_ns": 1793176123593180524,
+      "last_wall_ns": 1793176414282872649,
+      "first_stamp_ns": 231170000000,
+      "last_stamp_ns": 323416000000,
+      "max_wall_gap_ms": 65.068847,
+      "wall_hz": 299.8971149018688
+    },
+    "/odom": {
+      "count": 4612,
+      "first_wall_ns": 1793176123625351887,
+      "last_wall_ns": 1793176414218492541,
+      "first_stamp_ns": 231180000000,
+      "last_stamp_ns": 323400000000,
+      "max_wall_gap_ms": 213.149571,
+      "wall_hz": 15.867545908422423
+    },
+    "/scan": {
+      "count": 923,
+      "first_wall_ns": 1793176123718012651,
+      "last_wall_ns": 1793176414241927128,
+      "first_stamp_ns": 231200000000,
+      "last_stamp_ns": 323400000000,
+      "max_wall_gap_ms": 602.598094,
+      "wall_hz": 3.173576955479829
+    },
+    "/plan": {
+      "count": 188,
+      "first_wall_ns": 1793176144094806508,
+      "last_wall_ns": 1793176342550757186,
+      "first_stamp_ns": 238333000000,
+      "last_stamp_ns": 295684000000,
+      "max_wall_gap_ms": 3009.479985,
+      "wall_hz": 0.9422745922263245
+    },
+    "/amcl_pose": {
+      "count": 80,
+      "first_wall_ns": 1793176149357592548,
+      "last_wall_ns": 1793176341272021397,
+      "first_stamp_ns": 239800000000,
+      "last_stamp_ns": 295300000000,
+      "max_wall_gap_ms": 8970.027061,
+      "wall_hz": 0.4116417951156654
+    }
+  },
+  "latest": {
+    "/clock": {
+      "wall_ns": 1793176414282872649,
+      "stamp_ns": 323416000000
+    },
+    "/odom": {
+      "wall_ns": 1793176414218492541,
+      "stamp_ns": 323400000000,
+      "x": 1.0754847374466028,
+      "y": 0.009707455749712782,
+      "yaw": -0.11680004610424807
+    },
+    "/scan": {
+      "wall_ns": 1793176414241927128,
+      "stamp_ns": 323400000000
+    },
+    "map_base": {
+      "wall_ns": 1793176413194592091,
+      "stamp_ns": 322980000000,
+      "x": 0.9683235147975091,
+      "y": -0.009216090630650903,
+      "yaw": 0.011422489902209494
+    },
+    "/plan": {
+      "wall_ns": 1793176342550757186,
+      "stamp_ns": 295684000000
+    },
+    "/amcl_pose": {
+      "wall_ns": 1793176341272021397,
+      "stamp_ns": 295300000000,
+      "x": 0.7437501124380751,
+      "y": -0.013552237403037395,
+      "yaw": 0.0341997698431988
+    }
+  },
+  "action_statuses": {
+    "d0705fac24e84c45a3c1c2574e59ad5f": 4,
+    "46f891d413f04de388fa7497b454c112": 4,
+    "92a769dfb20f45f89af3f203b02012e9": 4,
+    "732fe25667664b43a30fe20536ef1e75": 4,
+    "60d4e135b4f2409f90f0dcf732511021": 4
+  },
+  "ready": true,
+  "error": null
+}

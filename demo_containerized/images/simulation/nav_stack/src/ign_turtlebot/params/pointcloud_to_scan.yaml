@@ -1,0 +1,19 @@
+# Height limits are relative to base_scan (the lidar optical origin), in metres.
+# Real vehicle converter launch was not supplied. These are tested simulation
+# defaults, with the 0.6..8 m application range recovered from realAGV_file.
+pointcloud_to_laserscan:
+  ros__parameters:
+    use_sim_time: true
+    target_frame: base_scan
+    transform_tolerance: 0.10
+    queue_size: 4
+    min_height: -0.15
+    max_height: 0.35
+    angle_min: -3.141592653589793
+    angle_max: 3.141592653589793
+    angle_increment: 0.008726646259971648  # 0.5 degrees, 720 output bins
+    scan_time: 0.10
+    range_min: 0.60
+    range_max: 8.0
+    use_inf: true
+    inf_epsilon: 1.0

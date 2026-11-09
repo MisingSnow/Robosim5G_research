@@ -1,0 +1,7 @@
+﻿round,direction,csv_sent,tun_matched,gtpu_inner_matched,csv_received,public_direct_rtps
+R01,up,1187,1187,1187,1187,0
+R01,down,1186,1186,1186,1186,0
+R02,up,1184,1184,1184,1184,0
+R02,down,1184,1184,1184,1184,0
+R03,up,1188,1188,1188,1188,0
+R03,down,1186,1186,1186,1186,0

@@ -1,0 +1,6113 @@
+{
+  "role": "rcc",
+  "counts": {
+    "odom": 5608,
+    "clock": 74421,
+    "map": 121,
+    "scan": 1122,
+    "slam_pose": 224
+  },
+  "history": [
+    {
+      "wall_s": 0.02,
+      "counts": {},
+      "ages": {},
+      "latest": {},
+      "tf": {
+        "odom_base_footprint": {
+          "error": "\"odom\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "map_base_footprint": {
+          "error": "\"map\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "map_odom": {
+          "error": "\"map\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "base_footprint_base_scan": {
+          "error": "\"base_footprint\" passed to lookupTransform argument target_frame does not exist. "
+        }
+      },
+      "scan_tf": {
+        "available": 0,
+        "samples": 0
+      }
+    },
+    {
+      "wall_s": 5.05,
+      "counts": {
+        "odom": 77,
+        "clock": 1124,
+        "map": 4,
+        "scan": 15,
+        "slam_pose": 3
+      },
+      "ages": {
+        "odom": 0.1,
+        "map": 0.04,
+        "scan": 0.31,
+        "slam_pose": 0.26
+      },
+      "latest": {
+        "odom": {
+          "stamp": 50.38,
+          "x": 0.0847,
+          "y": -0.0,
+          "yaw": 0.0,
+          "vx": 0.10000000000000286,
+          "wz": 4.788406582171694e-13
+        },
+        "clock": 50.383,
+        "map": {
+          "stamp": 50.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9002,
+            "y": -10.3614,
+            "yaw": 0.0
+          },
+          "known": 61376,
+          "occupied": 958,
+          "hash": "34e49ad2ce3e899cc07d5b697acaf9d2d5846eff3f6b50c20e0923993e9b07f2"
+        },
+        "scan": {
+          "stamp": 50.3,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.843558311462402
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.336923599243164
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.4108247756958
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.696797847747803
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.280611038208008
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.492590427398682
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.9170732498168945
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.247247695922852
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 50.3,
+          "x": 0.0668,
+          "y": -0.0011,
+          "yaw": 0.0035
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 50.38,
+          "x": 0.0847,
+          "y": -0.0,
+          "yaw": 0.0
+        },
+        "map_base_footprint": {
+          "stamp": 50.38,
+          "x": 0.0747,
+          "y": -0.0,
+          "yaw": 0.0
+        },
+        "map_odom": {
+          "stamp": 50.8,
+          "x": -0.01,
+          "y": -0.0013,
+          "yaw": 0.0035
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 10.05,
+      "counts": {
+        "odom": 170,
+        "clock": 2546,
+        "map": 6,
+        "scan": 34,
+        "slam_pose": 6
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.06,
+        "scan": 0.09,
+        "slam_pose": 1.26
+      },
+      "latest": {
+        "odom": {
+          "stamp": 52.24,
+          "x": 0.2707,
+          "y": -0.0,
+          "yaw": 0.0,
+          "vx": 0.09999999999998899,
+          "wz": -8.167513341015019e-13
+        },
+        "clock": 52.252,
+        "map": {
+          "stamp": 51.8,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9002,
+            "y": -10.3614,
+            "yaw": 0.0
+          },
+          "known": 67434,
+          "occupied": 1183,
+          "hash": "b4708ecb8421d19d4fc2f847df2553d19c3a3b3e25418b163cef3f1bea6a067d"
+        },
+        "scan": {
+          "stamp": 52.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.015862464904785
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.343493461608887
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.392788887023926
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.550327777862549
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.135948181152344
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.569029808044434
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 3.4168684482574463
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.427854061126709
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 51.8,
+          "x": 0.2167,
+          "y": 0.0003,
+          "yaw": 0.0
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 52.24,
+          "x": 0.2707,
+          "y": -0.0,
+          "yaw": 0.0
+        },
+        "map_base_footprint": {
+          "stamp": 52.24,
+          "x": 0.2608,
+          "y": -0.0006,
+          "yaw": 0.0035
+        },
+        "map_odom": {
+          "stamp": 52.7,
+          "x": -0.01,
+          "y": 0.0003,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 15.05,
+      "counts": {
+        "odom": 270,
+        "clock": 4027,
+        "map": 9,
+        "scan": 54,
+        "slam_pose": 10
+      },
+      "ages": {
+        "odom": 0.1,
+        "map": 0.03,
+        "scan": 0.19,
+        "slam_pose": 1.02
+      },
+      "latest": {
+        "odom": {
+          "stamp": 54.24,
+          "x": 0.3313,
+          "y": -0.0,
+          "yaw": 0.2521,
+          "vx": -2.7515596136437764e-08,
+          "wz": 0.2771315339487046
+        },
+        "clock": 54.253,
+        "map": {
+          "stamp": 54.2,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9002,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 71561,
+          "occupied": 1367,
+          "hash": "53b2e5ae13073f7dd51d50ddb9cf7eabf709535cf530556e5a0033308835f0b8"
+        },
+        "scan": {
+          "stamp": 54.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.136015892028809
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.401824951171875
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.796401977539062
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.306817054748535
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.889859676361084
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.056692123413086
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.2758467197418213
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.512276649475098
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 53.8,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 0.1301
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 54.24,
+          "x": 0.3313,
+          "y": -0.0,
+          "yaw": 0.2521
+        },
+        "map_base_footprint": {
+          "stamp": 54.24,
+          "x": 0.3213,
+          "y": -0.0007,
+          "yaw": 0.2555
+        },
+        "map_odom": {
+          "stamp": 54.7,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 20.06,
+      "counts": {
+        "odom": 370,
+        "clock": 5507,
+        "map": 11,
+        "scan": 74,
+        "slam_pose": 14
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.06,
+        "scan": 0.12,
+        "slam_pose": 0.97
+      },
+      "latest": {
+        "odom": {
+          "stamp": 56.24,
+          "x": 0.3313,
+          "y": 0.0,
+          "yaw": 0.8063,
+          "vx": 5.535239274468664e-10,
+          "wz": 0.27713095187209547
+        },
+        "clock": 56.254,
+        "map": {
+          "stamp": 55.8,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9002,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 73103,
+          "occupied": 1467,
+          "hash": "cdaee676c2770973ed6d0785d273f8626e4e61c91fc4483bb0aa1d8e4908f001"
+        },
+        "scan": {
+          "stamp": 56.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.553007125854492
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.60830307006836
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.578740119934082
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.099689483642578
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.763192653656006
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 3.2706727981567383
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.9027695655822754
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.082113265991211
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 55.8,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 0.6844
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 56.24,
+          "x": 0.3313,
+          "y": 0.0,
+          "yaw": 0.8063
+        },
+        "map_base_footprint": {
+          "stamp": 56.24,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 0.8063
+        },
+        "map_odom": {
+          "stamp": 56.7,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": -0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 25.06,
+      "counts": {
+        "odom": 478,
+        "clock": 7053,
+        "map": 14,
+        "scan": 96,
+        "slam_pose": 19
+      },
+      "ages": {
+        "odom": 0.11,
+        "map": 0.03,
+        "scan": 0.0,
+        "slam_pose": 0.26
+      },
+      "latest": {
+        "odom": {
+          "stamp": 58.4,
+          "x": 0.3313,
+          "y": 0.0,
+          "yaw": 1.4049,
+          "vx": -1.0518127724930381e-08,
+          "wz": 0.2771315921563655
+        },
+        "clock": 58.407,
+        "map": {
+          "stamp": 58.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9045,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 73993,
+          "occupied": 1524,
+          "hash": "4575438f1b0aec5a10e9ddd76d460adb5c90580cf9f69a70dca6ce0c78d5e31e"
+        },
+        "scan": {
+          "stamp": 58.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.720455169677734
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.296753883361816
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.493769645690918
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.163686752319336
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.431302547454834
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 1.8543061017990112
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.347782135009766
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.711562156677246
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 58.3,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 1.3772
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 58.4,
+          "x": 0.3313,
+          "y": 0.0,
+          "yaw": 1.4049
+        },
+        "map_base_footprint": {
+          "stamp": 58.4,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 1.4049
+        },
+        "map_odom": {
+          "stamp": 58.9,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 30.06,
+      "counts": {
+        "odom": 585,
+        "clock": 8608,
+        "map": 16,
+        "scan": 117,
+        "slam_pose": 23
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.03,
+        "scan": 0.08,
+        "slam_pose": 0.49
+      },
+      "latest": {
+        "odom": {
+          "stamp": 60.54,
+          "x": 0.3313,
+          "y": -0.0,
+          "yaw": 1.998,
+          "vx": -0.00012691905779307314,
+          "wz": 0.277584683499299
+        },
+        "clock": 60.546,
+        "map": {
+          "stamp": 60.0,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9045,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 74315,
+          "occupied": 1551,
+          "hash": "fbdca31e4b60ca03381cc360246ae7481642a7913af072a88302b3ea19d97777"
+        },
+        "scan": {
+          "stamp": 60.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.49248218536377
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.736457824707031
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.342042446136475
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.856931209564209
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 1.7078858613967896
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.159416675567627
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.729732513427734
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.627477645874023
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 60.3,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 1.9315
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 60.54,
+          "x": 0.3313,
+          "y": -0.0,
+          "yaw": 1.998
+        },
+        "map_base_footprint": {
+          "stamp": 60.54,
+          "x": 0.3212,
+          "y": 0.0004,
+          "yaw": 1.998
+        },
+        "map_odom": {
+          "stamp": 61.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 35.06,
+      "counts": {
+        "odom": 694,
+        "clock": 10142,
+        "map": 19,
+        "scan": 139,
+        "slam_pose": 27
+      },
+      "ages": {
+        "odom": 0.14,
+        "map": 0.04,
+        "scan": 0.15,
+        "slam_pose": 0.93
+      },
+      "latest": {
+        "odom": {
+          "stamp": 62.72,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": 2.6042,
+          "vx": -5.265068644771855e-08,
+          "wz": 0.2771312720142305
+        },
+        "clock": 62.736,
+        "map": {
+          "stamp": 62.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 74662,
+          "occupied": 1541,
+          "hash": "0d04eccd2d18d775d92681f6c6c5dbeccda287b21d2dab58d0968a8c31bb9e6b"
+        },
+        "scan": {
+          "stamp": 62.7,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.851623058319092
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.715939044952393
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.982585430145264
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 1.7210806608200073
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.978039741516113
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.548839569091797
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.495010375976562
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.570313453674316
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 62.3,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": 2.4878
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 62.72,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": 2.6042
+        },
+        "map_base_footprint": {
+          "stamp": 62.72,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": 2.6042
+        },
+        "map_odom": {
+          "stamp": 63.2,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 40.06,
+      "counts": {
+        "odom": 803,
+        "clock": 11721,
+        "map": 21,
+        "scan": 160,
+        "slam_pose": 32
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.03,
+        "scan": 0.22,
+        "slam_pose": 0.17
+      },
+      "latest": {
+        "odom": {
+          "stamp": 64.9,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -3.0749,
+          "vx": 6.3448009658167845e-09,
+          "wz": 0.27713162126019597
+        },
+        "clock": 64.909,
+        "map": {
+          "stamp": 64.4,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 74935,
+          "occupied": 1557,
+          "hash": "a9e7d803ca744b80c216a83ef5850a2c26945f82b7e88a9e3f19352705b173a8"
+        },
+        "scan": {
+          "stamp": 64.8,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.214449882507324
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.756155967712402
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 1.8472810983657837
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.915590286254883
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.59314489364624
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.32084846496582
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.529088973999023
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.083644866943359
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 64.8,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -3.1026
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 64.9,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -3.0749
+        },
+        "map_base_footprint": {
+          "stamp": 64.9,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -3.0749
+        },
+        "map_odom": {
+          "stamp": 65.3,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 45.07,
+      "counts": {
+        "odom": 905,
+        "clock": 13153,
+        "map": 24,
+        "scan": 181,
+        "slam_pose": 36
+      },
+      "ages": {
+        "odom": 0.0,
+        "map": 0.04,
+        "scan": 0.17,
+        "slam_pose": 0.33
+      },
+      "latest": {
+        "odom": {
+          "stamp": 66.94,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -2.5095,
+          "vx": 3.977595470237331e-08,
+          "wz": 0.27713115559890866
+        },
+        "clock": 66.937,
+        "map": {
+          "stamp": 66.9,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75286,
+          "occupied": 1593,
+          "hash": "f7db4b652d0cd8d3f74c67cd93d57c2ad86930e23bd51b398ccf9a83548c5097"
+        },
+        "scan": {
+          "stamp": 66.9,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.864057540893555
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.5162482261657715
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.76175856590271
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.135918140411377
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.34665298461914
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.243208885192871
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.3910932540893555
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.792056083679199
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 66.8,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -2.5483
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 66.94,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -2.5095
+        },
+        "map_base_footprint": {
+          "stamp": 66.94,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -2.5095
+        },
+        "map_odom": {
+          "stamp": 67.4,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 50.07,
+      "counts": {
+        "odom": 1016,
+        "clock": 14713,
+        "map": 26,
+        "scan": 203,
+        "slam_pose": 40
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.07,
+        "scan": 0.15,
+        "slam_pose": 0.7
+      },
+      "latest": {
+        "odom": {
+          "stamp": 69.16,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -1.8943,
+          "vx": -4.2789855762701194e-08,
+          "wz": 0.2771314757410437
+        },
+        "clock": 69.17,
+        "map": {
+          "stamp": 68.6,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75485,
+          "occupied": 1612,
+          "hash": "97f98d2d5d53da775f60a2a992ff488c3b7e834ed0098a817ebdfe0404381564"
+        },
+        "scan": {
+          "stamp": 69.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.419302940368652
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.3469560146331787
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.230354309082031
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.340156555175781
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.065657615661621
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.172041893005371
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.694873332977295
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.831338882446289
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 68.8,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -1.9941
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 69.16,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -1.8943
+        },
+        "map_base_footprint": {
+          "stamp": 69.16,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -1.8943
+        },
+        "map_odom": {
+          "stamp": 69.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 55.07,
+      "counts": {
+        "odom": 1126,
+        "clock": 16259,
+        "map": 29,
+        "scan": 225,
+        "slam_pose": 44
+      },
+      "ages": {
+        "odom": 0.14,
+        "map": 0.04,
+        "scan": 0.25,
+        "slam_pose": 1.26
+      },
+      "latest": {
+        "odom": {
+          "stamp": 71.36,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -1.2846,
+          "vx": 3.2942858682107937e-08,
+          "wz": 0.2771315339487046
+        },
+        "clock": 71.379,
+        "map": {
+          "stamp": 71.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75629,
+          "occupied": 1633,
+          "hash": "884cfb88ad711a2c220b807cc938e2ef619ec3cddefd97c937a7be603b688801"
+        },
+        "scan": {
+          "stamp": 71.3,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.417313814163208
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.410360336303711
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 9.060754776000977
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.037893295288086
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.766345977783203
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.486523628234863
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.230165004730225
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.417141914367676
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 70.8,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -1.4398
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 71.36,
+          "x": 0.3316,
+          "y": -0.0005,
+          "yaw": -1.2846
+        },
+        "map_base_footprint": {
+          "stamp": 71.36,
+          "x": 0.3215,
+          "y": -0.0001,
+          "yaw": -1.2846
+        },
+        "map_odom": {
+          "stamp": 71.8,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 60.08,
+      "counts": {
+        "odom": 1236,
+        "clock": 17801,
+        "map": 31,
+        "scan": 247,
+        "slam_pose": 49
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.03,
+        "scan": 0.14,
+        "slam_pose": 0.51
+      },
+      "latest": {
+        "odom": {
+          "stamp": 73.56,
+          "x": 0.3319,
+          "y": -0.0009,
+          "yaw": -0.6729,
+          "vx": -2.8815738968900958e-08,
+          "wz": 0.2771310682874173
+        },
+        "clock": 73.572,
+        "map": {
+          "stamp": 73.0,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75644,
+          "occupied": 1645,
+          "hash": "550d521a30707ed1cfdf0259e27c3edeff3364015a0cd6b68931f29f32f74b06"
+        },
+        "scan": {
+          "stamp": 73.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.450007915496826
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.257184982299805
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.139570236206055
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.236581802368164
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.377352714538574
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.870543956756592
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.432777404785156
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.687359094619751
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 73.3,
+          "x": 0.3218,
+          "y": -0.0006,
+          "yaw": -0.7449
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 73.56,
+          "x": 0.3319,
+          "y": -0.0009,
+          "yaw": -0.6729
+        },
+        "map_base_footprint": {
+          "stamp": 73.56,
+          "x": 0.3218,
+          "y": -0.0006,
+          "yaw": -0.6729
+        },
+        "map_odom": {
+          "stamp": 74.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 65.1,
+      "counts": {
+        "odom": 1338,
+        "clock": 19285,
+        "map": 34,
+        "scan": 268,
+        "slam_pose": 53
+      },
+      "ages": {
+        "odom": 0.14,
+        "map": 0.04,
+        "scan": 0.1,
+        "slam_pose": 0.76
+      },
+      "latest": {
+        "odom": {
+          "stamp": 75.6,
+          "x": 0.3319,
+          "y": -0.0009,
+          "yaw": -0.1075,
+          "vx": 2.5051444522899123e-09,
+          "wz": 0.27713162126019597
+        },
+        "clock": 75.611,
+        "map": {
+          "stamp": 75.5,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75692,
+          "occupied": 1662,
+          "hash": "575978dc1cfaa1b9aead23052aa4f4f2d2101edc5f0f2b36ae6508d8d8d07fc9"
+        },
+        "scan": {
+          "stamp": 75.6,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.815132141113281
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.0973482131958
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.3484525680542
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.748635768890381
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.232630252838135
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.293928146362305
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 4.611583232879639
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.778611660003662
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 75.3,
+          "x": 0.3218,
+          "y": -0.0006,
+          "yaw": -0.1907
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 75.6,
+          "x": 0.3319,
+          "y": -0.0009,
+          "yaw": -0.1075
+        },
+        "map_base_footprint": {
+          "stamp": 75.6,
+          "x": 0.3218,
+          "y": -0.0006,
+          "yaw": -0.1075
+        },
+        "map_odom": {
+          "stamp": 76.1,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 70.11,
+      "counts": {
+        "odom": 1452,
+        "clock": 20839,
+        "map": 36,
+        "scan": 290,
+        "slam_pose": 58
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.07,
+        "scan": 0.19,
+        "slam_pose": 0.15
+      },
+      "latest": {
+        "odom": {
+          "stamp": 77.88,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 77.89,
+        "map": {
+          "stamp": 77.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75717,
+          "occupied": 1676,
+          "hash": "8c9d848d0eb2e2ec677a9566e1d6e11b0b5c3ebac6e985c897a2368493217c5c"
+        },
+        "scan": {
+          "stamp": 77.8,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352601051330566
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.361815452575684
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.26027774810791
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.321972370147705
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.679866790771484
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.1641693115234375
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8924765586853027
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505740165710449
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 77.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 77.88,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 77.88,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 78.3,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 75.11,
+      "counts": {
+        "odom": 1574,
+        "clock": 22365,
+        "map": 39,
+        "scan": 315,
+        "slam_pose": 63
+      },
+      "ages": {
+        "odom": 0.04,
+        "map": 0.07,
+        "scan": 0.12,
+        "slam_pose": 0.0
+      },
+      "latest": {
+        "odom": {
+          "stamp": 80.32,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 80.331,
+        "map": {
+          "stamp": 80.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75724,
+          "occupied": 1675,
+          "hash": "cb43f8541d5cf22b1720eddd7c3c3a71a0b4005cf5b1fda637f92fa6aa07e287"
+        },
+        "scan": {
+          "stamp": 80.3,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.354446411132812
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.363176345825195
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.248442649841309
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.326241493225098
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.686422824859619
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.182705402374268
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.876035690307617
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.5073933601379395
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 80.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 80.32,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 80.32,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 80.8,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 80.11,
+      "counts": {
+        "odom": 1703,
+        "clock": 23996,
+        "map": 41,
+        "scan": 341,
+        "slam_pose": 68
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.04,
+        "scan": 0.0,
+        "slam_pose": 0.15
+      },
+      "latest": {
+        "odom": {
+          "stamp": 82.9,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 82.909,
+        "map": {
+          "stamp": 82.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75729,
+          "occupied": 1681,
+          "hash": "51825b07f47c86b166a293f3a8581f3738f65956e3d2482b8c8ab6623ddb7bcb"
+        },
+        "scan": {
+          "stamp": 82.9,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.354476928710938
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.361658096313477
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.247489929199219
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.324168682098389
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.6774983406066895
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.183604717254639
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.89174485206604
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.503668308258057
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 82.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 82.9,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 82.9,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 83.4,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 85.11,
+      "counts": {
+        "odom": 1815,
+        "clock": 25489,
+        "map": 44,
+        "scan": 363,
+        "slam_pose": 72
+      },
+      "ages": {
+        "odom": 0.1,
+        "map": 0.05,
+        "scan": 0.16,
+        "slam_pose": 1.07
+      },
+      "latest": {
+        "odom": {
+          "stamp": 85.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 85.145,
+        "map": {
+          "stamp": 85.1,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75736,
+          "occupied": 1691,
+          "hash": "308ffcb5ed62948a6e532248ace64913f741ca1a0eceb5037debd79dcbf29a3e"
+        },
+        "scan": {
+          "stamp": 85.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352766990661621
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.361892700195312
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.249750137329102
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325080871582031
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.669366836547852
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.172138214111328
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.887726306915283
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.506363391876221
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 84.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 85.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 85.14,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 85.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 90.11,
+      "counts": {
+        "odom": 1925,
+        "clock": 27019,
+        "map": 46,
+        "scan": 385,
+        "slam_pose": 77
+      },
+      "ages": {
+        "odom": 0.01,
+        "map": 1.04,
+        "scan": 0.09,
+        "slam_pose": 0.05
+      },
+      "latest": {
+        "odom": {
+          "stamp": 87.34,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 87.348,
+        "map": {
+          "stamp": 86.9,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75737,
+          "occupied": 1694,
+          "hash": "133b91870b98233cadd79b51220bdcb19fafa1d0166bfdf340e320e0f40ba6d9"
+        },
+        "scan": {
+          "stamp": 87.3,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.34903335571289
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.36182689666748
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.255309104919434
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325195789337158
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.687180995941162
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.175450325012207
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8815248012542725
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505563735961914
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 87.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 87.34,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 87.34,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 87.8,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 95.12,
+      "counts": {
+        "odom": 2053,
+        "clock": 28579,
+        "map": 49,
+        "scan": 410,
+        "slam_pose": 81
+      },
+      "ages": {
+        "odom": 0.1,
+        "map": 0.05,
+        "scan": 0.28,
+        "slam_pose": 1.13
+      },
+      "latest": {
+        "odom": {
+          "stamp": 89.9,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 89.904,
+        "map": {
+          "stamp": 89.8,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75743,
+          "occupied": 1695,
+          "hash": "4270ad6abc2ab0819fd8f1d863884b9a8dd2d1e85edd475cae039a068f9ad1cd"
+        },
+        "scan": {
+          "stamp": 89.8,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352813720703125
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.358908653259277
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.257501602172852
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.31907320022583
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.676445960998535
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.181213855743408
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.886542558670044
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507579326629639
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 89.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 89.9,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 89.9,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 90.3,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 100.12,
+      "counts": {
+        "odom": 2188,
+        "clock": 30230,
+        "map": 51,
+        "scan": 437,
+        "slam_pose": 87
+      },
+      "ages": {
+        "odom": 0.0,
+        "map": 1.06,
+        "scan": 0.16,
+        "slam_pose": 0.51
+      },
+      "latest": {
+        "odom": {
+          "stamp": 92.6,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 92.599,
+        "map": {
+          "stamp": 92.0,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75744,
+          "occupied": 1692,
+          "hash": "bda7e58a1d7ab1ea8ddf7f0d76df473d34db8eaa94ea278877815599f5f3a656"
+        },
+        "scan": {
+          "stamp": 92.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.350536346435547
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.363556861877441
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.258443832397461
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325640678405762
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.686162948608398
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.172730445861816
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8810269832611084
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507077693939209
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 92.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 92.6,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 92.6,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 93.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 105.12,
+      "counts": {
+        "odom": 2315,
+        "clock": 31812,
+        "map": 54,
+        "scan": 463,
+        "slam_pose": 92
+      },
+      "ages": {
+        "odom": 0.01,
+        "map": 0.08,
+        "scan": 0.17,
+        "slam_pose": 0.68
+      },
+      "latest": {
+        "odom": {
+          "stamp": 95.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 95.138,
+        "map": {
+          "stamp": 95.1,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75746,
+          "occupied": 1686,
+          "hash": "a479e81350741089950449202eb39577ec885df0bc80f4f1153f70d5bbea66c1"
+        },
+        "scan": {
+          "stamp": 95.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.3519926071167
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.359720230102539
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.256030082702637
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.32324743270874
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.683907985687256
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.177565574645996
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.881528854370117
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.50767707824707
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 94.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 95.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 95.14,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 95.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 110.14,
+      "counts": {
+        "odom": 2445,
+        "clock": 33496,
+        "map": 56,
+        "scan": 489,
+        "slam_pose": 97
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.06,
+        "scan": 0.09,
+        "slam_pose": 0.74
+      },
+      "latest": {
+        "odom": {
+          "stamp": 97.74,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 97.757,
+        "map": {
+          "stamp": 97.1,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75747,
+          "occupied": 1685,
+          "hash": "306043fcad42133035e5a2ed7e3c914185b50e9077d0f95d0095b4ce5130b042"
+        },
+        "scan": {
+          "stamp": 97.7,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352031707763672
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.36326789855957
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.266763687133789
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.329563140869141
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.675809383392334
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.180039405822754
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8823230266571045
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.50369930267334
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 97.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 97.74,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 97.74,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 98.2,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 115.19,
+      "counts": {
+        "odom": 2564,
+        "clock": 35080,
+        "map": 59,
+        "scan": 513,
+        "slam_pose": 102
+      },
+      "ages": {
+        "odom": 0.14,
+        "map": 0.05,
+        "scan": 0.16,
+        "slam_pose": 0.8
+      },
+      "latest": {
+        "odom": {
+          "stamp": 100.12,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 100.137,
+        "map": {
+          "stamp": 100.1,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75750,
+          "occupied": 1687,
+          "hash": "8cf444a901a5dcc50dd52dc1b11e43320ac04e3c3605f539cf7b6c34dbc6eb32"
+        },
+        "scan": {
+          "stamp": 100.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.3470458984375
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.363360404968262
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.261706352233887
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.321780681610107
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.679883003234863
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.172547340393066
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8774197101593018
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.508012771606445
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 99.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 100.12,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 100.12,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 100.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 120.19,
+      "counts": {
+        "odom": 2664,
+        "clock": 36503,
+        "map": 61,
+        "scan": 533,
+        "slam_pose": 106
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.1,
+        "scan": 0.05,
+        "slam_pose": 0.63
+      },
+      "latest": {
+        "odom": {
+          "stamp": 102.12,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 102.132,
+        "map": {
+          "stamp": 101.6,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75750,
+          "occupied": 1686,
+          "hash": "e13c40d2838c456bf413ee1c318074a42c4a25007540f81e99b22e738eeea87c"
+        },
+        "scan": {
+          "stamp": 102.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.348654747009277
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.359716415405273
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.249342918395996
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.32731294631958
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.687887668609619
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.169257640838623
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8754537105560303
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505533218383789
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 101.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 102.12,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 102.12,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 102.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 125.19,
+      "counts": {
+        "odom": 2772,
+        "clock": 38000,
+        "map": 64,
+        "scan": 554,
+        "slam_pose": 110
+      },
+      "ages": {
+        "odom": 0.04,
+        "map": 0.09,
+        "scan": 0.24,
+        "slam_pose": 1.05
+      },
+      "latest": {
+        "odom": {
+          "stamp": 104.28,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 104.285,
+        "map": {
+          "stamp": 104.2,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75751,
+          "occupied": 1684,
+          "hash": "679ef1d0fb86e582b8bc314fedd8fac742c3c7a0653e3f908eb1d56366a28df1"
+        },
+        "scan": {
+          "stamp": 104.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.348072052001953
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.357575416564941
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253326416015625
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325189113616943
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.688812255859375
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.176019668579102
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8772761821746826
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507250785827637
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 103.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 104.28,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 104.28,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 104.7,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 130.19,
+      "counts": {
+        "odom": 2882,
+        "clock": 39550,
+        "map": 66,
+        "scan": 576,
+        "slam_pose": 115
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.06,
+        "scan": 0.15,
+        "slam_pose": 0.31
+      },
+      "latest": {
+        "odom": {
+          "stamp": 106.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 106.495,
+        "map": {
+          "stamp": 106.0,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75751,
+          "occupied": 1682,
+          "hash": "f2e8346f5469f225abdab570f21c35c9d1166af46c70cff7e8a71092a525b3da"
+        },
+        "scan": {
+          "stamp": 106.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352127075195312
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.359756469726562
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253079414367676
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.319182872772217
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.680695533752441
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.174472808837891
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8908281326293945
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.5045366287231445
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 106.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 106.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 106.48,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 106.9,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 135.19,
+      "counts": {
+        "odom": 2997,
+        "clock": 41085,
+        "map": 69,
+        "scan": 599,
+        "slam_pose": 119
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 0.09,
+        "scan": 0.26,
+        "slam_pose": 0.98
+      },
+      "latest": {
+        "odom": {
+          "stamp": 108.78,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 108.795,
+        "map": {
+          "stamp": 108.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75752,
+          "occupied": 1683,
+          "hash": "202d6cb6014d637f71bd9f4b7f1c659c3e83920e07f5b0ae5b29af4ae9cd1cee"
+        },
+        "scan": {
+          "stamp": 108.7,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.348284721374512
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.35946273803711
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.25777530670166
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325918674468994
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.6875739097595215
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.175293445587158
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8881514072418213
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505162239074707
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 108.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 108.78,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 108.78,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 109.2,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 140.19,
+      "counts": {
+        "odom": 3115,
+        "clock": 42628,
+        "map": 71,
+        "scan": 623,
+        "slam_pose": 124
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.04,
+        "scan": 0.07,
+        "slam_pose": 0.74
+      },
+      "latest": {
+        "odom": {
+          "stamp": 111.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 111.151,
+        "map": {
+          "stamp": 110.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75753,
+          "occupied": 1682,
+          "hash": "efd70c8fa9593e14482803940533c1513eb49d211bed79c85e244d9ce57d354a"
+        },
+        "scan": {
+          "stamp": 111.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.348268508911133
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.36113452911377
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.255528450012207
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.3225884437561035
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.682082653045654
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.175185680389404
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.884432077407837
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507442474365234
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 110.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 111.14,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 111.14,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 111.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 145.19,
+      "counts": {
+        "odom": 3233,
+        "clock": 44167,
+        "map": 74,
+        "scan": 646,
+        "slam_pose": 129
+      },
+      "ages": {
+        "odom": 0.01,
+        "map": 0.06,
+        "scan": 0.24,
+        "slam_pose": 0.4
+      },
+      "latest": {
+        "odom": {
+          "stamp": 113.5,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 113.499,
+        "map": {
+          "stamp": 113.4,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75753,
+          "occupied": 1681,
+          "hash": "a2ddd283b093ccb6de46f132f606bf44f9cdf8cb725b81fe6f4b29d04261d1a8"
+        },
+        "scan": {
+          "stamp": 113.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.34912395477295
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.364930152893066
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.245564460754395
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.323570251464844
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.680254936218262
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.171688079833984
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8813703060150146
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.504311561584473
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 113.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 113.5,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 113.5,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 113.9,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 150.19,
+      "counts": {
+        "odom": 3354,
+        "clock": 45740,
+        "map": 76,
+        "scan": 671,
+        "slam_pose": 134
+      },
+      "ages": {
+        "odom": 0.04,
+        "map": 1.05,
+        "scan": 0.06,
+        "slam_pose": 0.26
+      },
+      "latest": {
+        "odom": {
+          "stamp": 115.92,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 115.936,
+        "map": {
+          "stamp": 115.4,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75753,
+          "occupied": 1678,
+          "hash": "5dbadb0cd26bf4841802217d6a7a6833eea6e5690483b2c1d66dcbf20faec8fe"
+        },
+        "scan": {
+          "stamp": 115.9,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.343644142150879
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.362190246582031
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.25247859954834
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.32903528213501
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.680973529815674
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.170089244842529
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8925089836120605
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505127906799316
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 115.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 115.92,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 115.92,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 116.4,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 155.19,
+      "counts": {
+        "odom": 3477,
+        "clock": 47353,
+        "map": 79,
+        "scan": 695,
+        "slam_pose": 138
+      },
+      "ages": {
+        "odom": 0.01,
+        "map": 0.05,
+        "scan": 0.24,
+        "slam_pose": 1.1
+      },
+      "latest": {
+        "odom": {
+          "stamp": 118.38,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 118.382,
+        "map": {
+          "stamp": 118.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75755,
+          "occupied": 1677,
+          "hash": "aa997a1542a26e2a86afa6d39ebe965188f5933369f8116936e2c6a6016473c1"
+        },
+        "scan": {
+          "stamp": 118.3,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.350132942199707
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.36157512664795
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.254631996154785
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325306415557861
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.67629337310791
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.1694207191467285
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8817262649536133
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.503326892852783
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 117.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 118.36,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 118.36,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 118.8,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 160.19,
+      "counts": {
+        "odom": 3599,
+        "clock": 48934,
+        "map": 81,
+        "scan": 720,
+        "slam_pose": 144
+      },
+      "ages": {
+        "odom": 0.0,
+        "map": 1.04,
+        "scan": 0.02,
+        "slam_pose": 0.0
+      },
+      "latest": {
+        "odom": {
+          "stamp": 120.82,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 120.817,
+        "map": {
+          "stamp": 120.2,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75756,
+          "occupied": 1679,
+          "hash": "191417ab6393aa7835d0098e917baccf83b9d273ba5bd34161b5955ed49a2b68"
+        },
+        "scan": {
+          "stamp": 120.8,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.3433837890625
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.361689567565918
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.256397247314453
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.330770492553711
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.676866054534912
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.1727519035339355
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8813626766204834
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.504539966583252
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 120.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 120.8,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 120.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 121.3,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 165.2,
+      "counts": {
+        "odom": 3729,
+        "clock": 50512,
+        "map": 84,
+        "scan": 746,
+        "slam_pose": 149
+      },
+      "ages": {
+        "odom": 0.09,
+        "map": 0.06,
+        "scan": 0.15,
+        "slam_pose": 0.02
+      },
+      "latest": {
+        "odom": {
+          "stamp": 123.42,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 123.439,
+        "map": {
+          "stamp": 123.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75758,
+          "occupied": 1681,
+          "hash": "0ea4c2b75f46ded843a4992f82e2f0e82051b838c5c40f8eeb634d14e7d2af48"
+        },
+        "scan": {
+          "stamp": 123.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.362586975097656
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.359931945800781
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.256742477416992
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.327561855316162
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.668272018432617
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.165990352630615
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8796398639678955
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.503924369812012
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 123.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 123.42,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 123.42,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 123.9,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 170.2,
+      "counts": {
+        "odom": 3861,
+        "clock": 52183,
+        "map": 86,
+        "scan": 772,
+        "slam_pose": 154
+      },
+      "ages": {
+        "odom": 0.04,
+        "map": 1.09,
+        "scan": 0.14,
+        "slam_pose": 0.46
+      },
+      "latest": {
+        "odom": {
+          "stamp": 126.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 126.077,
+        "map": {
+          "stamp": 125.5,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75758,
+          "occupied": 1679,
+          "hash": "0a188fd97ed8ff4de75e112eee15141d9dfc22e591aabbb940349e962f6a6fc2"
+        },
+        "scan": {
+          "stamp": 126.0,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.35300064086914
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.358098983764648
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.255009651184082
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.319393157958984
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.683212757110596
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.17730712890625
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8849823474884033
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507235050201416
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 125.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 126.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 126.06,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 126.5,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 175.21,
+      "counts": {
+        "odom": 3986,
+        "clock": 53788,
+        "map": 89,
+        "scan": 797,
+        "slam_pose": 159
+      },
+      "ages": {
+        "odom": 0.12,
+        "map": 0.03,
+        "scan": 0.25,
+        "slam_pose": 0.62
+      },
+      "latest": {
+        "odom": {
+          "stamp": 128.56,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 128.578,
+        "map": {
+          "stamp": 128.5,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75758,
+          "occupied": 1676,
+          "hash": "9831b80d6a134d1c2caf6465e10f116670704c195012740e872aabeb1401b7f2"
+        },
+        "scan": {
+          "stamp": 128.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.352320671081543
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.362428665161133
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.260441780090332
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.329835414886475
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.6806535720825195
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.166448593139648
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.880746364593506
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.507271766662598
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 128.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 128.56,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 128.56,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 129.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 180.21,
+      "counts": {
+        "odom": 4111,
+        "clock": 55415,
+        "map": 91,
+        "scan": 822,
+        "slam_pose": 164
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.05,
+        "scan": 0.1,
+        "slam_pose": 0.42
+      },
+      "latest": {
+        "odom": {
+          "stamp": 131.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 131.063,
+        "map": {
+          "stamp": 130.4,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1677,
+          "hash": "bf7db7cac653306ff4c9295410347ba2a6367a56fa9107e2ad9a3390f3d4bd1e"
+        },
+        "scan": {
+          "stamp": 131.0,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.351712226867676
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.360764503479004
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.258037567138672
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.319648742675781
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.681622505187988
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.158791542053223
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.879781484603882
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505485534667969
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 130.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 131.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 131.06,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 131.5,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 185.21,
+      "counts": {
+        "odom": 4240,
+        "clock": 57003,
+        "map": 94,
+        "scan": 848,
+        "slam_pose": 169
+      },
+      "ages": {
+        "odom": 0.09,
+        "map": 0.05,
+        "scan": 0.16,
+        "slam_pose": 0.63
+      },
+      "latest": {
+        "odom": {
+          "stamp": 133.64,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 133.645,
+        "map": {
+          "stamp": 133.6,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1678,
+          "hash": "bf8bde33e8db99bd5dbfed2f738e5dcc8ad1ff6072fad025eba489f8177e9f19"
+        },
+        "scan": {
+          "stamp": 133.6,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.351456642150879
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.358510971069336
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.256098747253418
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.3264617919921875
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.675199031829834
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.170743942260742
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.882357358932495
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.503934860229492
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 133.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 133.64,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 133.64,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 134.1,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 190.21,
+      "counts": {
+        "odom": 4367,
+        "clock": 58636,
+        "map": 96,
+        "scan": 873,
+        "slam_pose": 174
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.04,
+        "scan": 0.14,
+        "slam_pose": 0.66
+      },
+      "latest": {
+        "odom": {
+          "stamp": 136.18,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 136.189,
+        "map": {
+          "stamp": 135.6,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1677,
+          "hash": "bf1805f6fef125fe475a4944e51b498d10c93a5fd5c03cc5fc0abc752e67de25"
+        },
+        "scan": {
+          "stamp": 136.1,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.345803260803223
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.35811996459961
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.248817443847656
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.323384761810303
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.668361663818359
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.182671070098877
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8804550170898438
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505746841430664
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 135.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 136.18,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 136.18,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 136.6,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 195.22,
+      "counts": {
+        "odom": 4487,
+        "clock": 60166,
+        "map": 99,
+        "scan": 897,
+        "slam_pose": 179
+      },
+      "ages": {
+        "odom": 0.1,
+        "map": 0.06,
+        "scan": 0.25,
+        "slam_pose": 0.61
+      },
+      "latest": {
+        "odom": {
+          "stamp": 138.58,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 138.595,
+        "map": {
+          "stamp": 138.5,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1675,
+          "hash": "a6bb5e02f1071e0558be3395d1004bb3d6390ee26edbaeb1429545685a8b2910"
+        },
+        "scan": {
+          "stamp": 138.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.350927352905273
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.362642288208008
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253673553466797
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.3218560218811035
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.686273574829102
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.175338268280029
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.877992630004883
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.502721786499023
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 138.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 138.58,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 138.58,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 139.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 200.22,
+      "counts": {
+        "odom": 4621,
+        "clock": 61796,
+        "map": 101,
+        "scan": 924,
+        "slam_pose": 184
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.06,
+        "scan": 0.11,
+        "slam_pose": 0.81
+      },
+      "latest": {
+        "odom": {
+          "stamp": 141.26,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 141.277,
+        "map": {
+          "stamp": 140.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1672,
+          "hash": "66afb464934c6521002eb1d2dc1fefc9ed58591ed164016e8773c88b9df8b782"
+        },
+        "scan": {
+          "stamp": 141.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.349275588989258
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.361175537109375
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253600120544434
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.327799320220947
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.680629730224609
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.1838202476501465
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8807926177978516
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.506932735443115
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 140.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 141.26,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 141.26,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 141.7,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 205.22,
+      "counts": {
+        "odom": 4746,
+        "clock": 63389,
+        "map": 104,
+        "scan": 949,
+        "slam_pose": 189
+      },
+      "ages": {
+        "odom": 0.13,
+        "map": 0.06,
+        "scan": 0.22,
+        "slam_pose": 0.88
+      },
+      "latest": {
+        "odom": {
+          "stamp": 143.76,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 143.774,
+        "map": {
+          "stamp": 143.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1671,
+          "hash": "669f5dcb407a2db302439fbad149626e49acabafd5e1f4fd8694b3d4ddbf31f7"
+        },
+        "scan": {
+          "stamp": 143.7,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.351737976074219
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.36196231842041
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.260498046875
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.320239543914795
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.684213161468506
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.17198371887207
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8841030597686768
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505292892456055
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 143.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 143.76,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 143.76,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 144.2,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 210.22,
+      "counts": {
+        "odom": 4872,
+        "clock": 65039,
+        "map": 106,
+        "scan": 974,
+        "slam_pose": 194
+      },
+      "ages": {
+        "odom": 0.01,
+        "map": 0.99,
+        "scan": 0.13,
+        "slam_pose": 0.83
+      },
+      "latest": {
+        "odom": {
+          "stamp": 146.28,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 146.281,
+        "map": {
+          "stamp": 145.7,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75759,
+          "occupied": 1671,
+          "hash": "669f5dcb407a2db302439fbad149626e49acabafd5e1f4fd8694b3d4ddbf31f7"
+        },
+        "scan": {
+          "stamp": 146.2,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.349039077758789
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.362927436828613
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.257874488830566
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.330468654632568
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.67876672744751
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.176633834838867
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.880164861679077
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.50343656539917
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 145.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 146.28,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 146.28,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 146.7,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 215.22,
+      "counts": {
+        "odom": 4982,
+        "clock": 66571,
+        "map": 108,
+        "scan": 996,
+        "slam_pose": 199
+      },
+      "ages": {
+        "odom": 0.03,
+        "map": 1.97,
+        "scan": 0.18,
+        "slam_pose": 0.46
+      },
+      "latest": {
+        "odom": {
+          "stamp": 148.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 148.494,
+        "map": {
+          "stamp": 147.6,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75760,
+          "occupied": 1671,
+          "hash": "40b4de693c0237e2dcb13686cd838198ab69962ff1649f8e8e5dfa0f36c1ebd3"
+        },
+        "scan": {
+          "stamp": 148.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.350729942321777
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.363916397094727
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253562927246094
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.329370498657227
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.6863603591918945
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.180832386016846
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.890322208404541
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.506343841552734
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 148.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 148.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 148.48,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 148.9,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 220.23,
+      "counts": {
+        "odom": 5107,
+        "clock": 68155,
+        "map": 111,
+        "scan": 1021,
+        "slam_pose": 204
+      },
+      "ages": {
+        "odom": 0.0,
+        "map": 1.02,
+        "scan": 0.12,
+        "slam_pose": 0.25
+      },
+      "latest": {
+        "odom": {
+          "stamp": 150.98,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 150.98,
+        "map": {
+          "stamp": 150.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75760,
+          "occupied": 1669,
+          "hash": "b9be921d78c6feec29209c488a286bddf440c8a0cfaab2226ab7241fa17ec397"
+        },
+        "scan": {
+          "stamp": 150.9,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.35256290435791
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.35968017578125
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.253730773925781
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.325749397277832
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.681461811065674
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.169295787811279
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.88759446144104
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.502475738525391
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 150.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 150.96,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 150.96,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 151.4,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 225.26,
+      "counts": {
+        "odom": 5232,
+        "clock": 69700,
+        "map": 114,
+        "scan": 1046,
+        "slam_pose": 208
+      },
+      "ages": {
+        "odom": 0.09,
+        "map": 0.04,
+        "scan": 0.25,
+        "slam_pose": 1.37
+      },
+      "latest": {
+        "odom": {
+          "stamp": 153.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 153.484,
+        "map": {
+          "stamp": 153.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75761,
+          "occupied": 1673,
+          "hash": "92bb09d54b73c67654b5125f075f0aeabd169ebc3ff1da7119e1799f3719070f"
+        },
+        "scan": {
+          "stamp": 153.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.349891662597656
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.364487648010254
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.252472877502441
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.323409080505371
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.686488628387451
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.17441463470459
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.880784749984741
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.504865646362305
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 152.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 153.48,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 153.48,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 153.8,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 230.26,
+      "counts": {
+        "odom": 5361,
+        "clock": 71291,
+        "map": 116,
+        "scan": 1072,
+        "slam_pose": 214
+      },
+      "ages": {
+        "odom": 0.02,
+        "map": 1.01,
+        "scan": 0.1,
+        "slam_pose": 0.42
+      },
+      "latest": {
+        "odom": {
+          "stamp": 156.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 156.075,
+        "map": {
+          "stamp": 155.3,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75761,
+          "occupied": 1673,
+          "hash": "92bb09d54b73c67654b5125f075f0aeabd169ebc3ff1da7119e1799f3719070f"
+        },
+        "scan": {
+          "stamp": 156.0,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.354177474975586
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.364068031311035
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.259387969970703
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.323240756988525
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.680165767669678
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.167491912841797
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8807201385498047
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.5063300132751465
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 155.8,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 156.06,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 156.06,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 156.5,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 235.27,
+      "counts": {
+        "odom": 5487,
+        "clock": 72878,
+        "map": 119,
+        "scan": 1097,
+        "slam_pose": 219
+      },
+      "ages": {
+        "odom": 0.13,
+        "map": 0.08,
+        "scan": 0.26,
+        "slam_pose": 0.59
+      },
+      "latest": {
+        "odom": {
+          "stamp": 158.58,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "clock": 158.594,
+        "map": {
+          "stamp": 158.5,
+          "w": 276,
+          "h": 414,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": -6.9092,
+            "y": -10.3638,
+            "yaw": 0.0
+          },
+          "known": 75762,
+          "occupied": 1673,
+          "hash": "f97edeb9c0cf797ba62951bfda786b5cf31ee4609e404a931cccf221ae12db7d"
+        },
+        "scan": {
+          "stamp": 158.5,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 720,
+          "sectors": [
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 8.348339080810547
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.358938217163086
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 10.25754165649414
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.3264288902282715
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 5.677590847015381
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 6.177257061004639
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 2.8866665363311768
+            },
+            {
+              "valid": 90,
+              "near": 0,
+              "median": 7.505521774291992
+            }
+          ]
+        },
+        "slam_pose": {
+          "stamp": 158.3,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 158.58,
+          "x": 0.3321,
+          "y": -0.0009,
+          "yaw": 0.1013
+        },
+        "map_base_footprint": {
+          "stamp": 158.58,
+          "x": 0.322,
+          "y": -0.0006,
+          "yaw": 0.1013
+        },
+        "map_odom": {
+          "stamp": 159.0,
+          "x": -0.0101,
+          "y": 0.0004,
+          "yaw": 0.0
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    }
+  ],
+  "authorities": {
+    "base_footprint": {
+      "observed": {
+        "parent": "odom",
+        "stamp": 161.0
+      }
+    },
+    "odom": {
+      "observed": {
+        "parent": "map",
+        "stamp": 161.5
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+ue_turtlebot	Up 19 minutes (healthy)	ue_amr
+rcc	Up 19 minutes	rcc
+simulation	Up 19 minutes	simulation
+oai-gNB1	Up 19 minutes (healthy)	oaisoftwarealliance/oai-gnb:2026.w04
+discovery-server	Up 19 minutes	dds_discovery_server
+oai-upf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-upf:develop
+oai-smf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-smf:develop
+oai-pcf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-pcf:develop
+oai-amf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-amf:develop
+oai-ausf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-ausf:develop
+oai-udm	Up 19 minutes (healthy)	oaisoftwarealliance/oai-udm:develop
+oai-udr	Up 19 minutes (healthy)	oaisoftwarealliance/oai-udr:develop
+mysql	Up 19 minutes (healthy)	mysql:8.0
+oai-nrf	Up 19 minutes (healthy)	oaisoftwarealliance/oai-nrf:develop
+oai-ext-dn	Up 19 minutes (healthy)	oaisoftwarealliance/trf-gen-cn5g:latest

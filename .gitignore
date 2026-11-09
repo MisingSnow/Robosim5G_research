@@ -62,3 +62,16 @@ demo/images/ue_amr/nav_stack
 core_network_setup/open5gs/db_data/*
 core_network_setup/open5gs/db_data/*
 demo_containerized/open5gs_setup/db_data/*
+
+# Local runtime/cache and credentials; keep source, models and experiment reports.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Raw captures are archived separately; see experiments/raw_capture_manifest.json.
+*.pcap
+*.pcapng

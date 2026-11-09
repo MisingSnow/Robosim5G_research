@@ -1,0 +1,412 @@
+{
+  "role": "rcc",
+  "counts": {
+    "clock": 6610,
+    "map": 11,
+    "odom": 492,
+    "scan": 98
+  },
+  "history": [
+    {
+      "wall_s": 0.02,
+      "counts": {},
+      "ages": {},
+      "latest": {},
+      "tf": {
+        "odom_base_footprint": {
+          "error": "\"odom\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "map_base_footprint": {
+          "error": "\"map\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "map_odom": {
+          "error": "\"map\" passed to lookupTransform argument target_frame does not exist. "
+        },
+        "base_footprint_base_scan": {
+          "error": "\"base_footprint\" passed to lookupTransform argument target_frame does not exist. "
+        }
+      },
+      "scan_tf": {
+        "available": 0,
+        "samples": 0
+      }
+    },
+    {
+      "wall_s": 5.02,
+      "counts": {
+        "clock": 1447,
+        "map": 3,
+        "odom": 108,
+        "scan": 22
+      },
+      "ages": {
+        "map": 1.85,
+        "odom": 0.04,
+        "scan": 0.0
+      },
+      "latest": {
+        "clock": 800.813,
+        "map": {
+          "stamp": 799.8,
+          "w": 131,
+          "h": 190,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": 0.303,
+            "y": -6.3811,
+            "yaw": 0.0
+          },
+          "known": 12022,
+          "occupied": 130,
+          "hash": "471df75ecaff60b28646a869748fea02ce00ad9f5b1b0ef7cf90d7f3caaf4e01"
+        },
+        "odom": {
+          "stamp": 800.8,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "scan": {
+          "stamp": 800.8,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 0,
+          "sectors": [
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            }
+          ]
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 800.8,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071
+        },
+        "map_base_footprint": {
+          "stamp": 800.8,
+          "x": 1.3286,
+          "y": -4.5918,
+          "yaw": -2.1105
+        },
+        "map_odom": {
+          "stamp": 801.2,
+          "x": 0.0086,
+          "y": 0.0055,
+          "yaw": -0.0034
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 10.03,
+      "counts": {
+        "clock": 3232,
+        "map": 6,
+        "odom": 241,
+        "scan": 48
+      },
+      "ages": {
+        "map": 0.85,
+        "odom": 0.05,
+        "scan": 0.14
+      },
+      "latest": {
+        "clock": 803.48,
+        "map": {
+          "stamp": 802.9,
+          "w": 131,
+          "h": 190,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": 0.303,
+            "y": -6.3811,
+            "yaw": 0.0
+          },
+          "known": 12022,
+          "occupied": 130,
+          "hash": "471df75ecaff60b28646a869748fea02ce00ad9f5b1b0ef7cf90d7f3caaf4e01"
+        },
+        "odom": {
+          "stamp": 803.46,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "scan": {
+          "stamp": 803.4,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 0,
+          "sectors": [
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            }
+          ]
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 803.46,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071
+        },
+        "map_base_footprint": {
+          "stamp": 803.46,
+          "x": 1.3286,
+          "y": -4.5918,
+          "yaw": -2.1105
+        },
+        "map_odom": {
+          "stamp": 803.9,
+          "x": 0.0086,
+          "y": 0.0055,
+          "yaw": -0.0034
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    },
+    {
+      "wall_s": 15.03,
+      "counts": {
+        "clock": 4984,
+        "map": 8,
+        "odom": 369,
+        "scan": 74
+      },
+      "ages": {
+        "map": 1.86,
+        "odom": 0.03,
+        "scan": 0.05
+      },
+      "latest": {
+        "clock": 806.028,
+        "map": {
+          "stamp": 805.1,
+          "w": 131,
+          "h": 190,
+          "res": 0.05000000074505806,
+          "origin": {
+            "x": 0.303,
+            "y": -6.3811,
+            "yaw": 0.0
+          },
+          "known": 12022,
+          "occupied": 130,
+          "hash": "471df75ecaff60b28646a869748fea02ce00ad9f5b1b0ef7cf90d7f3caaf4e01"
+        },
+        "odom": {
+          "stamp": 806.02,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071,
+          "vx": 0.0,
+          "wz": 0.0
+        },
+        "scan": {
+          "stamp": 806.0,
+          "frame": "base_scan",
+          "angle_min": -3.1415927410125732,
+          "angle_max": 3.1415927410125732,
+          "range_min": 0.11999999731779099,
+          "range_max": 20.0,
+          "rays": 720,
+          "finite": 0,
+          "sectors": [
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            },
+            {
+              "valid": 0,
+              "near": 0,
+              "median": null
+            }
+          ]
+        }
+      },
+      "tf": {
+        "odom_base_footprint": {
+          "stamp": 806.02,
+          "x": 1.3354,
+          "y": -4.5929,
+          "yaw": -2.1071
+        },
+        "map_base_footprint": {
+          "stamp": 806.02,
+          "x": 1.3286,
+          "y": -4.5918,
+          "yaw": -2.1105
+        },
+        "map_odom": {
+          "stamp": 806.5,
+          "x": 0.0086,
+          "y": 0.0055,
+          "yaw": -0.0034
+        },
+        "base_footprint_base_scan": {
+          "stamp": 0.0,
+          "x": 0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "scan_tf": {
+        "available": 10,
+        "samples": 10
+      }
+    }
+  ],
+  "authorities": {
+    "odom": {
+      "observed": {
+        "parent": "map",
+        "stamp": 808.9
+      }
+    },
+    "base_footprint": {
+      "observed": {
+        "parent": "odom",
+        "stamp": 808.48
+      }
+    }
+  }
+}

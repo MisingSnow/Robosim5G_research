@@ -1,0 +1,52 @@
+{
+  "session": "20261028T081052Z",
+  "prior_path_experiment": "../../20261027T055240Z/E2/result.md",
+  "targets": [
+    {
+      "label": "A",
+      "x": 1.2,
+      "y": 0.0,
+      "yaw": 0.0
+    },
+    {
+      "label": "B",
+      "x": 0.0,
+      "y": 0.0,
+      "yaw": 0.0
+    }
+  ],
+  "sequence": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+  ],
+  "frame": "map",
+  "goal_timeout_wall_s": 180,
+  "use_sim_time": true,
+  "navigation_client": "RCC only, UUID tracked rclpy action client",
+  "server": "UE /bt_navigator",
+  "sensors": [
+    "/scan",
+    "/odom"
+  ],
+  "restore": "Reopened existing Gazebo/RViz launch processes; no core/UE/gNB container restart",
+  "notes": [
+    "Navigation tolerance is configured at 0.25 m / 0.25 rad",
+    "E3 does not inject gNB failure; E4 remains separate",
+    "No static map->odom or cmd_vel test publisher used"
+  ],
+  "probe_sha256": "151001dcf5c2b8f519dd63f7c96461150dc44377489ed6a321f6ed275eb1d0ec",
+  "record_created_wall_ns": 1793176203263478265,
+  "formal_start_wall_ns": 1793176144064107621,
+  "formal_end_wall_ns": 1793176343522210343,
+  "formal_status": "passed",
+  "overall_status": "completed_with_supplemental_navigation_timeout",
+  "final_stop_observation": {
+    "odom_samples": 90,
+    "vx": 0.0,
+    "wz": 0.0
+  },
+  "probe_source_saved": "e3_navigation_probe_used.py"
+}

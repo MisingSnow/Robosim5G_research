@@ -1,0 +1,65 @@
+robot_state_publisher:
+  ros__parameters:
+    robot_description: "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- Generated\
+      \ by tools/agv/generate_models.py; edit config/simulation_parameters.json. -->\n\
+      <robot name=\"agv\">\n  <link name=\"base_footprint\" />\n  <link name=\"base_link\"\
+      >\n    <inertial>\n      <origin xyz=\"0 0 0.22\" rpy=\"0 0 0\" />\n      <mass\
+      \ value=\"40\" />\n      <inertia ixx=\"4.031115867\" iyy=\"4.485665098\" izz=\"\
+      2.935280965\" ixy=\"0\" ixz=\"0\" iyz=\"0\" />\n    </inertial>\n    <visual\
+      \ name=\"cad_body\">\n      <geometry>\n        <mesh filename=\"package://robosim_agv_description/meshes/body.stl\"\
+      \ scale=\"1 1 1\" />\n      </geometry>\n      <material name=\"cad_body_material\"\
+      >\n        <color rgba=\"0.38 0.48 0.58 1\" />\n      </material>\n    </visual>\n\
+      \    <collision name=\"body_collision\">\n      <origin xyz=\"-0.003537 0 0.423\"\
+      \ rpy=\"0 0 0\" />\n      <geometry>\n        <box size=\"0.713074 0.610008\
+      \ 0.915\" />\n      </geometry>\n    </collision>\n    <collision name=\"support_contact_0\"\
+      >\n      <origin xyz=\"0.272 0.183 -0.025\" rpy=\"0 0 0\" />\n      <geometry>\n\
+      \        <sphere radius=\"0.0375\" />\n      </geometry>\n    </collision>\n\
+      \    <collision name=\"support_contact_1\">\n      <origin xyz=\"0.27195457\
+      \ -0.18304543 -0.025\" rpy=\"0 0 0\" />\n      <geometry>\n        <sphere radius=\"\
+      0.0375\" />\n      </geometry>\n    </collision>\n    <collision name=\"support_contact_2\"\
+      >\n      <origin xyz=\"-0.238 0.1977 -0.025\" rpy=\"0 0 0\" />\n      <geometry>\n\
+      \        <sphere radius=\"0.0375\" />\n      </geometry>\n    </collision>\n\
+      \    <collision name=\"support_contact_3\">\n      <origin xyz=\"-0.238 -0.1977\
+      \ -0.025\" rpy=\"0 0 0\" />\n      <geometry>\n        <sphere radius=\"0.0375\"\
+      \ />\n      </geometry>\n    </collision>\n  </link>\n  <joint name=\"base_joint\"\
+      \ type=\"fixed\">\n    <parent link=\"base_footprint\" />\n    <child link=\"\
+      base_link\" />\n    <origin xyz=\"0 0 0.0625\" rpy=\"0 0 0\" />\n  </joint>\n\
+      \  <link name=\"wheel_left_link\">\n    <inertial>\n      <origin xyz=\"0 0\
+      \ 0\" rpy=\"0 0 0\" />\n      <mass value=\"1.5\" />\n      <inertia ixx=\"\
+      0.001692755\" iyy=\"0.0029296875\" izz=\"0.001692755\" ixy=\"0\" ixz=\"0\" iyz=\"\
+      0\" />\n    </inertial>\n    <visual name=\"wheel_left_link_visual\">\n    \
+      \  <geometry>\n        <mesh filename=\"package://robosim_agv_description/meshes/wheel_left.stl\"\
+      \ scale=\"1 1 1\" />\n      </geometry>\n      <material name=\"wheel_left_link_visual_material\"\
+      >\n        <color rgba=\"0.13 0.13 0.13 1\" />\n      </material>\n    </visual>\n\
+      \    <collision name=\"wheel_left_link_collision\">\n      <origin xyz=\"0 0\
+      \ 0\" rpy=\"1.570796327 0 0\" />\n      <geometry>\n        <cylinder radius=\"\
+      0.0625\" length=\"0.0427\" />\n      </geometry>\n    </collision>\n  </link>\n\
+      \  <joint name=\"wheel_left_joint\" type=\"continuous\">\n    <parent link=\"\
+      base_link\" />\n    <child link=\"wheel_left_link\" />\n    <origin xyz=\"0\
+      \ 0.2587 0\" rpy=\"0 0 0\" />\n    <axis xyz=\"0 1 0\" />\n    <limit effort=\"\
+      100\" velocity=\"20\" />\n  </joint>\n  <link name=\"wheel_right_link\">\n \
+      \   <inertial>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <mass value=\"\
+      1.5\" />\n      <inertia ixx=\"0.001692755\" iyy=\"0.0029296875\" izz=\"0.001692755\"\
+      \ ixy=\"0\" ixz=\"0\" iyz=\"0\" />\n    </inertial>\n    <visual name=\"wheel_right_link_visual\"\
+      >\n      <geometry>\n        <mesh filename=\"package://robosim_agv_description/meshes/wheel_right.stl\"\
+      \ scale=\"1 1 1\" />\n      </geometry>\n      <material name=\"wheel_right_link_visual_material\"\
+      >\n        <color rgba=\"0.13 0.13 0.13 1\" />\n      </material>\n    </visual>\n\
+      \    <collision name=\"wheel_right_link_collision\">\n      <origin xyz=\"0\
+      \ 0 0\" rpy=\"1.570796327 0 0\" />\n      <geometry>\n        <cylinder radius=\"\
+      0.0625\" length=\"0.0427\" />\n      </geometry>\n    </collision>\n  </link>\n\
+      \  <joint name=\"wheel_right_joint\" type=\"continuous\">\n    <parent link=\"\
+      base_link\" />\n    <child link=\"wheel_right_link\" />\n    <origin xyz=\"\
+      0 -0.2587 0\" rpy=\"0 0 0\" />\n    <axis xyz=\"0 1 0\" />\n    <limit effort=\"\
+      100\" velocity=\"20\" />\n  </joint>\n  <link name=\"base_scan\">\n    <inertial>\n\
+      \      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n      <mass value=\"0.001\" />\n\
+      \      <inertia ixx=\"1e-06\" iyy=\"1e-06\" izz=\"1e-06\" ixy=\"0\" ixz=\"0\"\
+      \ iyz=\"0\" />\n    </inertial>\n  </link>\n  <joint name=\"lidar_joint\" type=\"\
+      fixed\">\n    <parent link=\"base_link\" />\n    <child link=\"base_scan\" />\n\
+      \    <origin xyz=\"0.303 0 0.1899\" rpy=\"0 0 0\" />\n  </joint>\n  <link name=\"\
+      imu_link\">\n    <inertial>\n      <origin xyz=\"0 0 0\" rpy=\"0 0 0\" />\n\
+      \      <mass value=\"0.001\" />\n      <inertia ixx=\"1e-06\" iyy=\"1e-06\"\
+      \ izz=\"1e-06\" ixy=\"0\" ixz=\"0\" iyz=\"0\" />\n    </inertial>\n  </link>\n\
+      \  <joint name=\"imu_joint\" type=\"fixed\">\n    <parent link=\"base_link\"\
+      \ />\n    <child link=\"imu_link\" />\n    <origin xyz=\"0 0 0.1\" rpy=\"0 0\
+      \ 0\" />\n  </joint>\n</robot>\n"
+    use_sim_time: true

@@ -1,0 +1,10 @@
+PING 192.168.70.151 (192.168.70.151) from 10.0.0.2 oaitun_ue1: 56(84) bytes of data.
+64 bytes from 192.168.70.151: icmp_seq=1 ttl=63 time=2595 ms
+64 bytes from 192.168.70.151: icmp_seq=2 ttl=63 time=2898 ms
+64 bytes from 192.168.70.151: icmp_seq=3 ttl=63 time=3096 ms
+64 bytes from 192.168.70.151: icmp_seq=4 ttl=63 time=3103 ms
+64 bytes from 192.168.70.151: icmp_seq=5 ttl=63 time=3538 ms
+
+--- 192.168.70.151 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4037ms
+rtt min/avg/max/mdev = 2595.159/3046.067/3537.539/307.429 ms, pipe 3

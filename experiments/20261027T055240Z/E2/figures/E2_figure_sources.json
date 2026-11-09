@@ -1,0 +1,60 @@
+{
+  "scope": "E2 diagnostic ROS probes only; OAI RFsim; not E3/E4 or universal ROS path proof",
+  "source_files": [
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/summary.json",
+      "sha256": "b4b596ea39fb162584ef9dbcb8b00ff2ab465c2cc17d97ed46493234409c3d53"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/path_evidence.json",
+      "sha256": "88ba5950e8be4f362ff5febd57ca5eb5aa3f9c293f951301ce80c594dd482374"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/ue.csv",
+      "sha256": "e71fcbc6263d470233b5888372ad974fced888283f1baaef23d361b983c18ff7"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01/rcc.csv",
+      "sha256": "bedcd1cf762b537f49d760d843dd9e20c1a599f4a63f8803cf96ed378324af85"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/summary.json",
+      "sha256": "831455ccf68d98586a76848afb4dcd42d54c2b5bad8936fecdaee1f8501a487c"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/path_evidence.json",
+      "sha256": "156a66185c1934ace6955cf5ead2ff694b470042c9e226d36090574fca9b0d1e"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/ue.csv",
+      "sha256": "3925746c5306c5c2b83b70562108c8b60b1c762d8fe10d7acf3b0c4c98a89f2a"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R02/rcc.csv",
+      "sha256": "8796cd2cc6fa61ff14ad0c53baf662bd938f59c47a2d705a27454b9f4f1c3e41"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/summary.json",
+      "sha256": "d08bf0586eba06ba12930dfbcb7050af9b1fec439f6a6981c42a53369407d435"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/path_evidence.json",
+      "sha256": "46c8f1b5baa0ff911af149f7987a08a5d357d413f918e152f2e3e2da5dea6389"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/ue.csv",
+      "sha256": "f0a7c3c86367f7e74594601a1c48daedb72c0691a95b037fb46475604d9a5a6f"
+    },
+    {
+      "path": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R03/rcc.csv",
+      "sha256": "ec75efd3b9236cbd341a8534409e5412f57a43244b503fceb16c00631a7bb59b"
+    }
+  ],
+  "figures": [
+    "E2_01_delivery",
+    "E2_02_rtt_percentiles",
+    "E2_03_path_evidence",
+    "E2_04_rtt_traces"
+  ],
+  "source_rtt_samples": 7115
+}

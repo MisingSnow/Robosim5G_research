@@ -1,0 +1,27 @@
+cmake_minimum_required(VERSION 3.10)
+project(robosim_network_flow LANGUAGES CXX)
+if(POLICY CMP0100)
+  cmake_policy(SET CMP0100 NEW)
+endif()
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt5 REQUIRED COMPONENTS Core Quick)
+find_package(ignition-gui6 REQUIRED)
+find_package(ignition-plugin1 REQUIRED COMPONENTS register)
+set(FLOW_SOURCE "${CMAKE_CURRENT_SOURCE_DIR}/../src/phine_plugins/src")
+qt5_add_resources(FLOW_QRC "${FLOW_SOURCE}/NetworkFlowPlugin.qrc")
+add_library(NetworkFlowPlugin SHARED
+  "${FLOW_SOURCE}/NetworkFlowPlugin.cc"
+  "${FLOW_SOURCE}/NetworkFlowPlugin.hh" ${FLOW_QRC})
+target_include_directories(NetworkFlowPlugin PRIVATE "${FLOW_SOURCE}")
+target_compile_options(NetworkFlowPlugin PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(NetworkFlowPlugin PRIVATE ignition-gui6::ignition-gui6
+  ignition-plugin1::register Qt5::Core Qt5::Quick)
+install(TARGETS NetworkFlowPlugin LIBRARY DESTINATION lib)
+option(FLOW_BUILD_SMOKE "Build real-plugin GUI screenshot verification" OFF)
+if(FLOW_BUILD_SMOKE)
+  add_executable(network_flow_gui_smoke gui_smoke.cc)
+  target_link_libraries(network_flow_gui_smoke PRIVATE
+    ignition-gui6::ignition-gui6 Qt5::Quick)
+endif()

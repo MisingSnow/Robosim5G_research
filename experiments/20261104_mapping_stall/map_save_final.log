@@ -1,0 +1,17 @@
+[INFO] [1793781487.273864410] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793781487.275389034] [map_saver]: Creating
+[INFO] [1793781487.275549226] [map_saver]: Configuring
+[INFO] [1793781487.286956004] [map_saver]: Saving map from 'map' topic to '/maps/warehouse_lidar_fixed_20261104' file
+[WARN] [1793781487.287035685] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1793781487.287057876] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1793781488.258877004] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1793781488.261679175] [map_io]: Received a 276 X 414 map @ 0.05 m/pix
+[INFO] [1793781488.351203493] [map_io]: Writing map occupancy data to /maps/warehouse_lidar_fixed_20261104.pgm
+[INFO] [1793781488.357293581] [map_io]: Writing map metadata to /maps/warehouse_lidar_fixed_20261104.yaml
+[INFO] [1793781488.358305017] [map_io]: Map saved
+[INFO] [1793781488.358360361] [map_saver]: Map saved successfully
+[INFO] [1793781488.360500064] [map_saver]: Destroying
+Saved navigation map: /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/warehouse_lidar_fixed_20261104.yaml and /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/warehouse_lidar_fixed_20261104.pgm

@@ -1,0 +1,22 @@
+UE application: mapping
+192.168.70.151 from 10.0.0.2 dev oaitun_ue1 table 9999 uid 0 
+    cache 
+map_load_time:
+  sec: 0
+  nanosec: 0
+resolution: 0.05000000074505806
+width: 131
+height: 190
+origin:
+  position:
+    x: 0.30300000000097926
+    y: -6.3810641403748125
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+---
+Lidar frames=5, valid rays min/max=0/0 of 720, latest -inf=720, +inf=0
+ERROR: no usable lidar ranges. A visible map or RViz Status=Ok alone does not prove mapping is healthy.

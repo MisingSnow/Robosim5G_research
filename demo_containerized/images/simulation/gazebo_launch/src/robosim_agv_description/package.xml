@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robosim_agv_description</name>
+  <version>0.1.0</version>
+  <description>CAD-derived AGV visuals and robot description for RoboSim5G.</description>
+  <maintainer email="xinchen.cai@hotmail.com">RoboSim5G maintainers</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

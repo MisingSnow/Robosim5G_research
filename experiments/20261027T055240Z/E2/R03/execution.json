@@ -1,0 +1,28 @@
+{
+  "round": "R03",
+  "run_id": "20261027T055240Z_E2_R03_runef56877c1b",
+  "status": "collected",
+  "domain": {
+    "ue_turtlebot": "10",
+    "rcc": "10"
+  },
+  "ue_ip": "10.0.0.2",
+  "public_interface": "eth1",
+  "previous_attempt": null,
+  "duration_seconds": 120,
+  "rate_hz": 10,
+  "padding_bytes": 256,
+  "capture_method": "temporary helper sharing target net namespace; pcap stdout; no service restart",
+  "tcpdump_version": "tcpdump version 4.99.1",
+  "capture_image_id": "sha256:a74eae45e1262a9a27297ebbe27a8d30c85888f99a7969720bc1db936bb48c02",
+  "probe_sha256": "a1aba81886701628514a614908cf7ce9b6812c61bd9b3d90043520011a3d0e4c",
+  "start_at": 1793091685.272014,
+  "ue_route_to_rcc": "192.168.70.151 from 10.0.0.2 dev oaitun_ue1 table 9999 uid 0 \n    cache",
+  "rcc_route_to_ue": "10.0.0.2 via 192.168.70.134 dev eth0 src 192.168.70.151 uid 0 \n    cache",
+  "capture_returncodes": {
+    "ue_tun": 0,
+    "ue_public": 0,
+    "gnb_gtpu": 0
+  },
+  "summary_returncode": 0
+}

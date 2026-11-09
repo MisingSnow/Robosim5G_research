@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "all_16_cloud_rows_read",
+    "nearest_return_per_bin",
+    "ground_and_high_points_excluded",
+    "range_and_nonfinite_filter",
+    "positive_pi_boundary_safe",
+    "scan_timestamp_preserved",
+    "scan_loss_stops_despite_continued_commands",
+    "fresh_scan_restores_forwarding",
+    "invalid_scan_stops_motion"
+  ],
+  "projection": {
+    "output_bins": 720,
+    "finite_ranges": [
+      1.5,
+      2.0,
+      2.0
+    ]
+  }
+}

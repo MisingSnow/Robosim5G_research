@@ -1,0 +1,15 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-10-28-08-19-24-013500-db3fc1c0df63-449
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [472]
+[rviz2-1] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[rviz2-1] [INFO] [1793175564.722893855] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1793175564.723782281] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-1] [INFO] [1793175564.772248135] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-1] [INFO] [1793175567.935019749] [rviz2]: Trying to create a map of size 286 x 423 using 1 swatches
+[rviz2-1] [INFO] [1793175567.936757357] [rviz2]: Trying to create a map of size 286 x 423 using 1 swatches
+[rviz2-1] [ERROR] [1793175568.010039533] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-1] active samplers with a different type refer to the same texture image unit
+[rviz2-1] [INFO] [1793175577.010583916] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[rviz2-1] [INFO] [1793175596.761685819] [rviz2]: Message Filter dropping message: frame 'odom' at time 0.025 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-1] [INFO] [1793175597.603451612] [rviz2]: Message Filter dropping message: frame 'odom' at time 0.340 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-1] [INFO] [1793175599.872161157] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 0.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'

@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-09T05:09:40.714475+00:00",
+  "archive_name": "raw_captures.tar.gz",
+  "archive_bytes": 156514545,
+  "archive_sha256": "7b37d60f7e56aca335d4106c08626ba86e01e55e03741c194e2707d20bfdbff2",
+  "file_count": 12,
+  "total_original_bytes": 1504973026,
+  "files": [
+    {
+      "path": "experiments/20261027T055240Z/E2/R01/gnb_gtpu.pcap",
+      "bytes": 319026232,
+      "sha256": "588a37c453dd7bb8b5899a54382c9eea679fa1d8c82c30682b7fa0d63e2530e4"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R01/ue_public.pcap",
+      "bytes": 5741173,
+      "sha256": "c0510cec28bf31fd1234017fe4af4ba03e0bc4676dd8f2c5da0b1306a3c7ec2b"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R01/ue_tun.pcap",
+      "bytes": 298399652,
+      "sha256": "d7e7960807ecf78a9c5298471218773234ffb1d4492f6d5fb825c132e06e85ef"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02/gnb_gtpu.pcap",
+      "bytes": 208298456,
+      "sha256": "536b87af4241eee431ae033eb3308c89458ae004a72916779e5999c150f1041b"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02/ue_public.pcap",
+      "bytes": 24,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02/ue_tun.pcap",
+      "bytes": 180526932,
+      "sha256": "9d635caf22e53b22fb5c2cfcb3e2d3a54e032880ddd699e741e81e3ddcf602a4"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02_previous_attempt_20261027T085817Z/gnb_gtpu.pcap",
+      "bytes": 106699040,
+      "sha256": "9c1464f760db4ac8cf5e7d01467def0e46ba11cccc2a9e5b883adc9df9a38fd8"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02_previous_attempt_20261027T085817Z/ue_public.pcap",
+      "bytes": 2343421,
+      "sha256": "a52fd99a5e5c832f71da81c13aa52f3d24966d1269e6e0292b1082acb6dc4780"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R02_previous_attempt_20261027T085817Z/ue_tun.pcap",
+      "bytes": 105087132,
+      "sha256": "f9ca02095e932f27ab9420925c5beeb94d24e7bdf9a14971a5911c9458b5f443"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R03/gnb_gtpu.pcap",
+      "bytes": 146280696,
+      "sha256": "8c38e53c5830e58e37ec4b43b1be992b766d70eff3011df4c0b5b10f5b67c4c6"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R03/ue_public.pcap",
+      "bytes": 24,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea"
+    },
+    {
+      "path": "experiments/20261027T055240Z/E2/R03/ue_tun.pcap",
+      "bytes": 132570244,
+      "sha256": "9de8499408193b4d3ceb84e02649ecfa15c5ab8dbe65149cf0e3036288661edc"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "/simulation": {
+    "id": "1229a40e107238db42853b70ce2b0df980ba5fccf51779e2532968c23fa3d833",
+    "running": true,
+    "started_at": "2026-11-07T01:25:51.420889463Z"
+  },
+  "/ue_turtlebot": {
+    "id": "1feb3593c75727d5ea7d5a165e23059d8701ad1775236b18a1fb5c19979608f9",
+    "running": true,
+    "started_at": "2026-11-07T01:26:17.462674753Z"
+  },
+  "/rcc": {
+    "id": "ee0bf587614790dd42321d53dcb9b1f64f4a788781141323388ec9346c48b352",
+    "running": true,
+    "started_at": "2026-11-07T01:25:51.767871526Z"
+  },
+  "/oai-gNB1": {
+    "id": "28d978c470d055acf816df8f96a146fb3902b0699db9bc28acd7b14964d669b8",
+    "running": true,
+    "started_at": "2026-11-07T01:26:17.737919243Z"
+  },
+  "/oai-upf": {
+    "id": "7fb4d0cf971d8cd0e37fa449a5c19d12bb905d2a0c9483dcc0600e93163dd039",
+    "running": true,
+    "started_at": "2026-11-07T01:25:40.717003794Z"
+  },
+  "/oai-amf": {
+    "id": "1cf0a18da94c591586f84c0da2af151095c2e8b3bd6120a7f5f1cbaac761a874",
+    "running": true,
+    "started_at": "2026-11-07T01:25:40.444435249Z"
+  },
+  "/oai-smf": {
+    "id": "8ca6ee0d8157fb85c65efdf710f69e34ba8e5174eb604be51ca5ff5a17a57ed8",
+    "running": true,
+    "started_at": "2026-11-07T01:25:40.572466321Z"
+  }
+}

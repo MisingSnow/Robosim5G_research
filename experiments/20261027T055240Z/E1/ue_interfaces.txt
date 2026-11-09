@@ -1,0 +1,4 @@
+lo               UNKNOWN        127.0.0.1/8 
+eth0@if21        UP             192.168.73.150/26 
+eth1@if22        UP             192.168.70.150/26 
+oaitun_ue1       UNKNOWN        10.0.0.2/24 

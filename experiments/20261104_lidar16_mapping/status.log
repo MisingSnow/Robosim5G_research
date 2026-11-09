@@ -1,0 +1,24 @@
+UE application: mapping
+192.168.70.151 from 10.0.0.2 dev oaitun_ue1 table 9999 uid 0 
+    cache 
+map_load_time:
+  sec: 0
+  nanosec: 0
+resolution: 0.05000000074505806
+width: 275
+height: 326
+origin:
+  position:
+    x: -6.879842588197239
+    y: -8.158308504971002
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+---
+Lidar frames=5, valid rays min/max=496/497 of 720, latest -inf=0, +inf=223
+UE /rslidar_points height (16 rows expected):
+16
+---

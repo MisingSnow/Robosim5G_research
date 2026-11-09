@@ -1,0 +1,333 @@
+{
+  "mode": "isolated synthetic traffic integration test; NOT a live 5G experiment",
+  "checks": {
+    "all_observers_fresh_before_traffic": true,
+    "gtpu_does_not_copy_into_dn": true,
+    "nat_candidates_not_attributed_to_ue": true,
+    "three_capture_points_have_independent_counts": true,
+    "fresh_snapshot_and_zero_capture_drops": true,
+    "clean_stop_snapshot_and_observer_cleanup": true
+  },
+  "started_at": 1793965380.0858207,
+  "business_before": {
+    "simulation": {
+      "id": "035573c27bb6c45c2a6a552cbace06d5da07462e38026cef9b06bed65d6c2c3c",
+      "running": false,
+      "started_at": "2026-11-06T11:10:58.293679009Z"
+    },
+    "ue_turtlebot": {
+      "id": "a166a3412f8ff5ba2f53ce2b84b08f422ca1e446b0dc106cca255866494367f7",
+      "running": false,
+      "started_at": "2026-11-06T11:11:03.989676671Z"
+    },
+    "oai-gNB1": {
+      "id": "28d978c470d055acf816df8f96a146fb3902b0699db9bc28acd7b14964d669b8",
+      "running": false,
+      "started_at": "2026-11-06T11:11:04.292515151Z"
+    },
+    "oai-upf": {
+      "id": "7fb4d0cf971d8cd0e37fa449a5c19d12bb905d2a0c9483dcc0600e93163dd039",
+      "running": true,
+      "started_at": "2026-11-06T11:14:07.726071455Z"
+    },
+    "rcc": {
+      "id": "3c20c497988c58238b5bda688eaeae10c5a9ecb22e382477033446e04c2061af",
+      "running": false,
+      "started_at": "2026-11-06T11:10:58.600077938Z"
+    },
+    "oai-amf": {
+      "id": "1cf0a18da94c591586f84c0da2af151095c2e8b3bd6120a7f5f1cbaac761a874",
+      "running": true,
+      "started_at": "2026-11-06T11:14:08.011942801Z"
+    },
+    "oai-smf": {
+      "id": "8ca6ee0d8157fb85c65efdf710f69e34ba8e5174eb604be51ca5ff5a17a57ed8",
+      "running": true,
+      "started_at": "2026-11-06T11:14:07.863609113Z"
+    }
+  },
+  "image_id": "sha256:3bbf059a7a164138b6502d8f36f58dfec3fca14dfe61b171a6c6c15dbba8ed74",
+  "isolated_addresses": {
+    "simulation": "172.18.0.2",
+    "ue": "172.18.0.3",
+    "gnb": "172.18.0.4",
+    "upf": "172.18.0.5",
+    "rcc": "172.18.0.6"
+  },
+  "owned_observers": [
+    "robosim5g-flow-tap-5a90246048b8",
+    "robosim5g-flow-tap-e16f2653b31f",
+    "robosim5g-flow-tap-581ff5e7813f"
+  ],
+  "snapshot_file": "/home/bing6866/work/bing_work/robosim5g/outputs/network_flow_plugin/dn_isolated_snapshot.json",
+  "final_snapshot": {
+    "schema_version": 1,
+    "time": 1793965385.403816,
+    "sequence": 4,
+    "collector_running": true,
+    "nodes": {
+      "ue": {
+        "name": "robosim5g-dn-integration-22be4f55-ue",
+        "running": true,
+        "status": "running",
+        "health": "未配置",
+        "ip": "172.18.0.3"
+      },
+      "gnb": {
+        "name": "robosim5g-dn-integration-22be4f55-gnb",
+        "running": true,
+        "status": "running",
+        "health": "未配置",
+        "ip": "172.18.0.4"
+      },
+      "upf": {
+        "name": "robosim5g-dn-integration-22be4f55-upf",
+        "running": true,
+        "status": "running",
+        "health": "未配置",
+        "ip": "172.18.0.5"
+      },
+      "rcc": {
+        "name": "robosim5g-dn-integration-22be4f55-rcc",
+        "running": true,
+        "status": "running",
+        "health": "未配置",
+        "ip": "172.18.0.6"
+      },
+      "amf": {
+        "name": "oai-amf",
+        "running": true,
+        "status": "running",
+        "health": "healthy",
+        "ip": "192.168.70.132"
+      },
+      "smf": {
+        "name": "oai-smf",
+        "running": true,
+        "status": "running",
+        "health": "healthy",
+        "ip": "192.168.70.133"
+      }
+    },
+    "events": [
+      {
+        "time": 1793965381.3301015,
+        "text": "oai-smf：running"
+      },
+      {
+        "time": 1793965381.3301015,
+        "text": "oai-amf：running"
+      },
+      {
+        "time": 1793965381.3301015,
+        "text": "robosim5g-dn-integration-22be4f55-rcc：running"
+      },
+      {
+        "time": 1793965381.3301015,
+        "text": "robosim5g-dn-integration-22be4f55-upf：running"
+      },
+      {
+        "time": 1793965381.3301015,
+        "text": "robosim5g-dn-integration-22be4f55-gnb：running"
+      },
+      {
+        "time": 1793965381.3301015,
+        "text": "robosim5g-dn-integration-22be4f55-ue：running"
+      }
+    ],
+    "tun": {
+      "available": true,
+      "ip": "10.0.0.2",
+      "interface": "oaitun_ue1",
+      "rates": {
+        "up_bytes": 0.0,
+        "down_bytes": 0.0,
+        "up_packets": 0.0,
+        "down_packets": 0.0
+      },
+      "counters": {
+        "up_bytes": 516,
+        "down_bytes": 516,
+        "up_packets": 6,
+        "down_packets": 6
+      },
+      "message": "TUN 全部 IP 流量；TX=上行，RX=下行"
+    },
+    "gtpu": {
+      "available": true,
+      "interface": "eth0",
+      "message": "仅统计内层 UE↔RCC IPv4 的 G-PDU；RTPS 为明文头部识别",
+      "directions": {
+        "up": {
+          "counters": {
+            "packets": 3,
+            "bytes": 132,
+            "rtps_packets": 3
+          },
+          "rates": {
+            "packets": 0.0,
+            "bytes": 0.0,
+            "rtps_packets": 0.0
+          },
+          "last_seen": 1793965382.720383
+        },
+        "down": {
+          "counters": {
+            "packets": 3,
+            "bytes": 132,
+            "rtps_packets": 3
+          },
+          "rates": {
+            "packets": 0.0,
+            "bytes": 0.0,
+            "rtps_packets": 0.0
+          },
+          "last_seen": 1793965382.7203975
+        }
+      },
+      "capture_dropped": 0,
+      "other_packets": 0,
+      "ue_ip": "10.0.0.2",
+      "rcc_ip": "172.18.0.6",
+      "gnb_ip": "172.18.0.4",
+      "upf_ip": "172.18.0.5"
+    },
+    "dn": {
+      "available": true,
+      "message": "UPF 与 RCC 双观察点已就绪；统计不能相减当作网络丢包率。",
+      "upf": {
+        "available": true,
+        "interface": "eth0",
+        "message": "独立 IPv4 观察点；UE 地址匹配 + UPF 地址候选。候选不能单独归因为目标 UE；不代表 ROS 已接收。",
+        "directions": {
+          "up": {
+            "counters": {
+              "packets": 3,
+              "bytes": 135,
+              "rtps_packets": 3,
+              "ue_packets": 0,
+              "nat_candidate_packets": 3
+            },
+            "rates": {
+              "packets": 0.0,
+              "bytes": 0.0,
+              "rtps_packets": 0.0,
+              "ue_packets": 0.0,
+              "nat_candidate_packets": 0.0
+            },
+            "last_seen": 1793965383.6627076
+          },
+          "down": {
+            "counters": {
+              "packets": 3,
+              "bytes": 135,
+              "rtps_packets": 3,
+              "ue_packets": 0,
+              "nat_candidate_packets": 3
+            },
+            "rates": {
+              "packets": 0.0,
+              "bytes": 0.0,
+              "rtps_packets": 0.0,
+              "ue_packets": 0.0,
+              "nat_candidate_packets": 0.0
+            },
+            "last_seen": 1793965383.6627154
+          }
+        },
+        "capture_dropped": 0,
+        "other_packets": 0,
+        "unknown_fragment_packets": 0
+      },
+      "rcc": {
+        "available": true,
+        "interface": "eth0",
+        "message": "独立 IPv4 观察点；UE 地址匹配 + UPF 地址候选。候选不能单独归因为目标 UE；不代表 ROS 已接收。",
+        "directions": {
+          "up": {
+            "counters": {
+              "packets": 6,
+              "bytes": 270,
+              "rtps_packets": 6,
+              "ue_packets": 3,
+              "nat_candidate_packets": 3
+            },
+            "rates": {
+              "packets": 2.9987802910980914,
+              "bytes": 134.94511309941413,
+              "rtps_packets": 2.9987802910980914,
+              "ue_packets": 2.9987802910980914,
+              "nat_candidate_packets": 0.0
+            },
+            "last_seen": 1793965384.6105328
+          },
+          "down": {
+            "counters": {
+              "packets": 6,
+              "bytes": 270,
+              "rtps_packets": 6,
+              "ue_packets": 3,
+              "nat_candidate_packets": 3
+            },
+            "rates": {
+              "packets": 2.9987802910980914,
+              "bytes": 134.94511309941413,
+              "rtps_packets": 2.9987802910980914,
+              "ue_packets": 2.9987802910980914,
+              "nat_candidate_packets": 0.0
+            },
+            "last_seen": 1793965384.6105673
+          }
+        },
+        "capture_dropped": 0,
+        "other_packets": 0,
+        "unknown_fragment_packets": 0
+      },
+      "ue_ip": "10.0.0.2",
+      "rcc_ip": "172.18.0.6",
+      "upf_ip": "172.18.0.5"
+    },
+    "limitations": "被动流量观察；不测 ROS 接收率/RTT，不证明每条消息完整路径。",
+    "verification_note": "隔离模拟UDP/RTPS/GTP-U流量；仅验证监视工具，非真实5G链路实验。"
+  },
+  "launcher_exit": 0,
+  "business_after": {
+    "simulation": {
+      "id": "035573c27bb6c45c2a6a552cbace06d5da07462e38026cef9b06bed65d6c2c3c",
+      "running": false,
+      "started_at": "2026-11-06T11:10:58.293679009Z"
+    },
+    "ue_turtlebot": {
+      "id": "a166a3412f8ff5ba2f53ce2b84b08f422ca1e446b0dc106cca255866494367f7",
+      "running": false,
+      "started_at": "2026-11-06T11:11:03.989676671Z"
+    },
+    "oai-gNB1": {
+      "id": "28d978c470d055acf816df8f96a146fb3902b0699db9bc28acd7b14964d669b8",
+      "running": false,
+      "started_at": "2026-11-06T11:11:04.292515151Z"
+    },
+    "oai-upf": {
+      "id": "7fb4d0cf971d8cd0e37fa449a5c19d12bb905d2a0c9483dcc0600e93163dd039",
+      "running": true,
+      "started_at": "2026-11-06T11:14:07.726071455Z"
+    },
+    "rcc": {
+      "id": "3c20c497988c58238b5bda688eaeae10c5a9ecb22e382477033446e04c2061af",
+      "running": false,
+      "started_at": "2026-11-06T11:10:58.600077938Z"
+    },
+    "oai-amf": {
+      "id": "1cf0a18da94c591586f84c0da2af151095c2e8b3bd6120a7f5f1cbaac761a874",
+      "running": true,
+      "started_at": "2026-11-06T11:14:08.011942801Z"
+    },
+    "oai-smf": {
+      "id": "8ca6ee0d8157fb85c65efdf710f69e34ba8e5174eb604be51ca5ff5a17a57ed8",
+      "running": true,
+      "started_at": "2026-11-06T11:14:07.863609113Z"
+    }
+  },
+  "business_containers_unchanged": true,
+  "completed_at": 1793965386.7191646
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "scope": "Stage 1: differential drive, passive supports and fixed XYZ payload; navigation and existing UE integration.",
+  "cad_measurement_report": "cad_measurements.json",
+  "meshes": {
+    "body": "body.stl",
+    "left_wheel": "wheel_left.stl",
+    "right_wheel": "wheel_right.stl"
+  },
+  "geometry": {
+    "source": "Measured from the provided STEP geometry; dimensions in metres.",
+    "wheel_radius_m": 0.0625,
+    "wheel_width_m": 0.0427,
+    "wheel_separation_m": 0.5174,
+    "base_link_height_m": 0.0625,
+    "body_collision": {
+      "size_m": [
+        0.713074,
+        0.610008,
+        0.915
+      ],
+      "center_m": [
+        -0.003537,
+        0,
+        0.423
+      ],
+      "source": "Conservative box over CAD envelope, bottom z=-0.0345m from base_link; payload remains fixed."
+    },
+    "support_contacts": [
+      {
+        "center_m": [
+          0.272,
+          0.183,
+          -0.025
+        ],
+        "radius_m": 0.0375
+      },
+      {
+        "center_m": [
+          0.27195457,
+          -0.18304543,
+          -0.025
+        ],
+        "radius_m": 0.0375
+      },
+      {
+        "center_m": [
+          -0.238,
+          0.1977,
+          -0.025
+        ],
+        "radius_m": 0.0375
+      },
+      {
+        "center_m": [
+          -0.238,
+          -0.1977,
+          -0.025
+        ],
+        "radius_m": 0.0375
+      }
+    ],
+    "support_model": "CAD caster centres/radii; frictionless spherical contacts approximate passive casters, whose detailed visuals stay fixed.",
+    "footprint_m": [
+      [
+        -0.381,
+        -0.326
+      ],
+      [
+        0.374,
+        -0.326
+      ],
+      [
+        0.374,
+        0.326
+      ],
+      [
+        -0.381,
+        0.326
+      ]
+    ],
+    "footprint_source": "CAD full XY envelope plus at least 20mm commissioning margin."
+  },
+  "dynamics": {
+    "status": "UNVALIDATED_SIMULATION_DEFAULTS",
+    "body_mass_kg": 40.0,
+    "wheel_mass_kg": 1.5,
+    "body_com_m": [
+      0,
+      0,
+      0.22
+    ],
+    "inertia_model": "Box/cylinder approximation, not measured CAD material/mass properties.",
+    "wheel_friction": 1.2,
+    "support_friction": 0.0
+  },
+  "limits": {
+    "status": "UNVALIDATED_SIMULATION_DEFAULTS",
+    "linear_velocity_m_s": 0.35,
+    "angular_velocity_rad_s": 0.6,
+    "linear_acceleration_m_s2": 0.25,
+    "angular_acceleration_rad_s2": 0.5
+  },
+  "mapping_lidar16": {
+    "model": "RoboSense RS-Helios-16P",
+    "vertical_channels": 16,
+    "vertical_min_angle_deg": -15.0,
+    "vertical_max_angle_deg": 15.0,
+    "horizontal_samples": 1800,
+    "rate_hz": 10,
+    "topic": "/lidar16",
+    "raw_range_min_m": 0.12,
+    "raw_range_max_m": 20.0,
+    "source": "Manufacturer nominal 16 beams, uniform 2 degree vertical spacing, 360 degree horizontal FOV. Simulated organized cloud; not hardware packet timing, per-unit calibration or 150 m ranging. https://cdn.robosense.cn/20220629181832_42540.pdf"
+  },
+  "sensors": {
+    "lidar": {
+      "frame": "base_scan",
+      "pose_m_rad": [
+        0.303,
+        0,
+        0.1899,
+        0,
+        0,
+        0
+      ],
+      "topic": "/scan",
+      "rate_hz": 10,
+      "visibility_mask": 4294967294,
+      "robot_visual_visibility_flags": 1,
+      "source": "Virtual planar navigation lidar at CAD Helios enclosure centre; not a calibrated multibeam Helios model. Own CAD visuals use bit 0 and are excluded from this idealized lidar to avoid opaque housing self-returns; GUI appearance and physical collisions are preserved."
+    },
+    "imu": {
+      "frame": "imu_link",
+      "pose_m_rad": [
+        0,
+        0,
+        0.1,
+        0,
+        0,
+        0
+      ],
+      "topic": "/imu",
+      "rate_hz": 100,
+      "source": "Virtual IMU placement for first-stage simulation; actual mounting transform is unverified."
+    }
+  },
+  "odometry": {
+    "primary_topic": "/odom",
+    "source": "Gazebo ground truth (OdometryPublisher), not hardware wheel encoders.",
+    "wheel_diagnostic_topic": "/agv/wheel/odom",
+    "tf_owner": "OdometryPublisher for odom->base_footprint; AMCL for map->odom."
+  },
+  "not_modelled": [
+    "XYZ independent motion",
+    "D435 RGB/depth data",
+    "Helios exact 3D laser specification",
+    "Measured wheel slip and real dynamics"
+  ]
+}

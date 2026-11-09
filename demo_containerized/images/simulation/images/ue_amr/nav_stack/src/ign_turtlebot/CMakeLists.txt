@@ -14,6 +14,9 @@ find_package(ament_cmake REQUIRED)
 install(DIRECTORY launch  maps params
   DESTINATION share/${PROJECT_NAME}
 )
+install(PROGRAMS scripts/mapping_drive.py
+  DESTINATION lib/${PROJECT_NAME} RENAME mapping_drive
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

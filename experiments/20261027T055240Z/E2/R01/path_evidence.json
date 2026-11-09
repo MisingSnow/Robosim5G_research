@@ -1,0 +1,452 @@
+{
+  "schema_version": "1",
+  "status": "passed",
+  "path_evidence_complete": true,
+  "round_dir": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E2/R01",
+  "common": {
+    "run_id": "20261027T055240Z_E2_R01",
+    "domain_id": "10",
+    "start_wall_ns": 1793088170674511200,
+    "duration_ns": 120000000000,
+    "rate_hz": "10.0",
+    "padding_bytes": "256"
+  },
+  "receive_tail_seconds": 2.0,
+  "inferred_endpoints": {
+    "ue_ip": "10.0.0.2",
+    "rcc_ip": "192.168.70.151"
+  },
+  "directions": {
+    "up": {
+      "sample": {
+        "csv_sender": "ue",
+        "csv_receiver": "rcc",
+        "csv_sent_unique": 1187,
+        "csv_received_unique": 1187,
+        "csv_delivery": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "tun": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "gtp": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "public_direct_udp_rtps_unique": 0
+      },
+      "echo": {
+        "csv_sender": "rcc",
+        "csv_receiver": "ue",
+        "csv_sent_unique": 1187,
+        "csv_received_unique": 1187,
+        "csv_delivery": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "tun": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "gtp": {
+          "expected_unique_sample_keys": 1187,
+          "matched_unique_sample_keys": 1187,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "public_direct_udp_rtps_unique": 0
+      }
+    },
+    "down": {
+      "sample": {
+        "csv_sender": "rcc",
+        "csv_receiver": "ue",
+        "csv_sent_unique": 1186,
+        "csv_received_unique": 1186,
+        "csv_delivery": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "tun": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "gtp": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "public_direct_udp_rtps_unique": 0
+      },
+      "echo": {
+        "csv_sender": "ue",
+        "csv_receiver": "rcc",
+        "csv_sent_unique": 1186,
+        "csv_received_unique": 1186,
+        "csv_delivery": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "tun": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "gtp": {
+          "expected_unique_sample_keys": 1186,
+          "matched_unique_sample_keys": 1186,
+          "missing_count": 0,
+          "unexpected_count": 0,
+          "missing_seq_examples": [],
+          "unexpected_seq_examples": [],
+          "complete": true
+        },
+        "public_direct_udp_rtps_unique": 0
+      }
+    }
+  },
+  "captures": {
+    "tun": {
+      "file": "ue_tun.pcap",
+      "bytes": 298399652,
+      "errors": [],
+      "stats": {
+        "packets": 799385,
+        "ipv4_fragment_packets_not_reassembled": 76438
+      },
+      "first_packet_wall_ns": 1793088072541920000,
+      "last_packet_wall_ns": 1793088304878727000,
+      "covers_formal_window_and_tail": true,
+      "matches": {
+        "up_sample": {
+          "packet_occurrences": 1187,
+          "unique_sequence_count": 1187,
+          "unique_sample_key_count": 1187
+        },
+        "up_echo": {
+          "packet_occurrences": 1187,
+          "unique_sequence_count": 1187,
+          "unique_sample_key_count": 1187
+        },
+        "down_sample": {
+          "packet_occurrences": 1186,
+          "unique_sequence_count": 1186,
+          "unique_sample_key_count": 1186
+        },
+        "down_echo": {
+          "packet_occurrences": 1186,
+          "unique_sequence_count": 1186,
+          "unique_sample_key_count": 1186
+        }
+      },
+      "examples": [
+        {
+          "frame": 319044,
+          "wall_ns": 1793088170695492000,
+          "kind": "sample",
+          "direction": "up",
+          "seq": 412,
+          "source_wall_ns": 1793088170695064331,
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "src_port": 36473,
+          "dst_port": 9911
+        },
+        {
+          "frame": 319128,
+          "wall_ns": 1793088170713262000,
+          "kind": "echo",
+          "direction": "up",
+          "seq": 412,
+          "source_wall_ns": 1793088170695064331,
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "src_port": 53849,
+          "dst_port": 9917
+        },
+        {
+          "frame": 319345,
+          "wall_ns": 1793088170775124000,
+          "kind": "sample",
+          "direction": "down",
+          "seq": 311,
+          "source_wall_ns": 1793088170772360756,
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "src_port": 53849,
+          "dst_port": 9917
+        },
+        {
+          "frame": 319346,
+          "wall_ns": 1793088170776194000,
+          "kind": "echo",
+          "direction": "down",
+          "seq": 311,
+          "source_wall_ns": 1793088170772360756,
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "src_port": 36473,
+          "dst_port": 9911
+        }
+      ],
+      "linktype": 101,
+      "snaplen": 262144,
+      "sha256": "d7e7960807ecf78a9c5298471218773234ffb1d4492f6d5fb825c132e06e85ef",
+      "packet_timestamps_cover_formal_window_and_tail": true,
+      "coverage_basis": "packet_timestamps",
+      "ip_pairs": [
+        {
+          "stream": "down_echo",
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "packet_occurrences": 1186
+        },
+        {
+          "stream": "down_sample",
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "packet_occurrences": 1186
+        },
+        {
+          "stream": "up_echo",
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "packet_occurrences": 1187
+        },
+        {
+          "stream": "up_sample",
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "packet_occurrences": 1187
+        }
+      ]
+    },
+    "gtp": {
+      "file": "gnb_gtpu.pcap",
+      "bytes": 319026232,
+      "errors": [],
+      "stats": {
+        "packets": 733746,
+        "gtpu_user_packets": 402886,
+        "ipv4_fragment_packets_not_reassembled": 76438
+      },
+      "first_packet_wall_ns": 1793088097569821000,
+      "last_packet_wall_ns": 1793088309403074000,
+      "covers_formal_window_and_tail": true,
+      "matches": {
+        "up_sample": {
+          "packet_occurrences": 1187,
+          "unique_sequence_count": 1187,
+          "unique_sample_key_count": 1187
+        },
+        "up_echo": {
+          "packet_occurrences": 1187,
+          "unique_sequence_count": 1187,
+          "unique_sample_key_count": 1187
+        },
+        "down_sample": {
+          "packet_occurrences": 1186,
+          "unique_sequence_count": 1186,
+          "unique_sample_key_count": 1186
+        },
+        "down_echo": {
+          "packet_occurrences": 1186,
+          "unique_sequence_count": 1186,
+          "unique_sample_key_count": 1186
+        }
+      },
+      "examples": [
+        {
+          "frame": 239774,
+          "wall_ns": 1793088170708017000,
+          "kind": "sample",
+          "direction": "up",
+          "seq": 412,
+          "source_wall_ns": 1793088170695064331,
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "src_port": 36473,
+          "dst_port": 9911,
+          "outer_src": "192.168.70.160",
+          "outer_dst": "192.168.70.134"
+        },
+        {
+          "frame": 239817,
+          "wall_ns": 1793088170711734000,
+          "kind": "echo",
+          "direction": "up",
+          "seq": 412,
+          "source_wall_ns": 1793088170695064331,
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "src_port": 53849,
+          "dst_port": 9917,
+          "outer_src": "192.168.70.134",
+          "outer_dst": "192.168.70.160"
+        },
+        {
+          "frame": 240003,
+          "wall_ns": 1793088170773002000,
+          "kind": "sample",
+          "direction": "down",
+          "seq": 311,
+          "source_wall_ns": 1793088170772360756,
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "src_port": 53849,
+          "dst_port": 9917,
+          "outer_src": "192.168.70.134",
+          "outer_dst": "192.168.70.160"
+        },
+        {
+          "frame": 240050,
+          "wall_ns": 1793088170779663000,
+          "kind": "echo",
+          "direction": "down",
+          "seq": 311,
+          "source_wall_ns": 1793088170772360756,
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "src_port": 36473,
+          "dst_port": 9911,
+          "outer_src": "192.168.70.160",
+          "outer_dst": "192.168.70.134"
+        }
+      ],
+      "linktype": 276,
+      "snaplen": 262144,
+      "sha256": "588a37c453dd7bb8b5899a54382c9eea679fa1d8c82c30682b7fa0d63e2530e4",
+      "packet_timestamps_cover_formal_window_and_tail": true,
+      "coverage_basis": "packet_timestamps",
+      "ip_pairs": [
+        {
+          "stream": "down_echo",
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "packet_occurrences": 1186
+        },
+        {
+          "stream": "down_sample",
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "packet_occurrences": 1186
+        },
+        {
+          "stream": "up_echo",
+          "src": "192.168.70.151",
+          "dst": "10.0.0.2",
+          "packet_occurrences": 1187
+        },
+        {
+          "stream": "up_sample",
+          "src": "10.0.0.2",
+          "dst": "192.168.70.151",
+          "packet_occurrences": 1187
+        }
+      ]
+    },
+    "public": {
+      "file": "ue_public.pcap",
+      "bytes": 5741173,
+      "errors": [],
+      "stats": {
+        "packets": 18860
+      },
+      "first_packet_wall_ns": 1793088086728116000,
+      "last_packet_wall_ns": 1793088306703935000,
+      "covers_formal_window_and_tail": true,
+      "matches": {
+        "up_sample": {
+          "packet_occurrences": 0,
+          "unique_sequence_count": 0,
+          "unique_sample_key_count": 0
+        },
+        "up_echo": {
+          "packet_occurrences": 0,
+          "unique_sequence_count": 0,
+          "unique_sample_key_count": 0
+        },
+        "down_sample": {
+          "packet_occurrences": 0,
+          "unique_sequence_count": 0,
+          "unique_sample_key_count": 0
+        },
+        "down_echo": {
+          "packet_occurrences": 0,
+          "unique_sequence_count": 0,
+          "unique_sample_key_count": 0
+        }
+      },
+      "examples": [],
+      "linktype": 1,
+      "snaplen": 262144,
+      "sha256": "c0510cec28bf31fd1234017fe4af4ba03e0bc4676dd8f2c5da0b1306a3c7ec2b",
+      "packet_timestamps_cover_formal_window_and_tail": true,
+      "coverage_basis": "packet_timestamps",
+      "ip_pairs": []
+    }
+  },
+  "capture_log_counters": [],
+  "errors": [],
+  "interpretation": [
+    "Only this run_id and its formal-window sample/echo data are audited; other ROS topics are not proven.",
+    "Sample keys match sequence, source wall timestamp and source monotonic timestamp to both endpoint CSVs.",
+    "Public bypass means matching direct UDP/RTPS application data; RFsim TCP and GTP tunnel traffic are not classified as bypass.",
+    "Coverage requires the formal window plus receive tail, from packet timestamps or explicit successful capture-process lifecycle evidence; an empty pcap alone is insufficient.",
+    "Classic pcap only. Ethernet/VLAN, raw IPv4, Linux cooked SLL/SLL2 supported; no IPv6, IP or DDS fragment reassembly.",
+    "No reported kernel drops is weaker evidence if capture stderr logs were not saved; absence of target packets is limited to these captures."
+  ]
+}

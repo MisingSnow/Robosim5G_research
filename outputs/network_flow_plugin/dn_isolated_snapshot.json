@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "time": 1793965385.403816,
+  "sequence": 4,
+  "collector_running": true,
+  "nodes": {
+    "ue": {
+      "name": "robosim5g-dn-integration-22be4f55-ue",
+      "running": true,
+      "status": "running",
+      "health": "未配置",
+      "ip": "172.18.0.3"
+    },
+    "gnb": {
+      "name": "robosim5g-dn-integration-22be4f55-gnb",
+      "running": true,
+      "status": "running",
+      "health": "未配置",
+      "ip": "172.18.0.4"
+    },
+    "upf": {
+      "name": "robosim5g-dn-integration-22be4f55-upf",
+      "running": true,
+      "status": "running",
+      "health": "未配置",
+      "ip": "172.18.0.5"
+    },
+    "rcc": {
+      "name": "robosim5g-dn-integration-22be4f55-rcc",
+      "running": true,
+      "status": "running",
+      "health": "未配置",
+      "ip": "172.18.0.6"
+    },
+    "amf": {
+      "name": "oai-amf",
+      "running": true,
+      "status": "running",
+      "health": "healthy",
+      "ip": "192.168.70.132"
+    },
+    "smf": {
+      "name": "oai-smf",
+      "running": true,
+      "status": "running",
+      "health": "healthy",
+      "ip": "192.168.70.133"
+    }
+  },
+  "events": [
+    {
+      "time": 1793965381.3301015,
+      "text": "oai-smf：running"
+    },
+    {
+      "time": 1793965381.3301015,
+      "text": "oai-amf：running"
+    },
+    {
+      "time": 1793965381.3301015,
+      "text": "robosim5g-dn-integration-22be4f55-rcc：running"
+    },
+    {
+      "time": 1793965381.3301015,
+      "text": "robosim5g-dn-integration-22be4f55-upf：running"
+    },
+    {
+      "time": 1793965381.3301015,
+      "text": "robosim5g-dn-integration-22be4f55-gnb：running"
+    },
+    {
+      "time": 1793965381.3301015,
+      "text": "robosim5g-dn-integration-22be4f55-ue：running"
+    }
+  ],
+  "tun": {
+    "available": true,
+    "ip": "10.0.0.2",
+    "interface": "oaitun_ue1",
+    "rates": {
+      "up_bytes": 0.0,
+      "down_bytes": 0.0,
+      "up_packets": 0.0,
+      "down_packets": 0.0
+    },
+    "counters": {
+      "up_bytes": 516,
+      "down_bytes": 516,
+      "up_packets": 6,
+      "down_packets": 6
+    },
+    "message": "TUN 全部 IP 流量；TX=上行，RX=下行"
+  },
+  "gtpu": {
+    "available": true,
+    "interface": "eth0",
+    "message": "仅统计内层 UE↔RCC IPv4 的 G-PDU；RTPS 为明文头部识别",
+    "directions": {
+      "up": {
+        "counters": {
+          "packets": 3,
+          "bytes": 132,
+          "rtps_packets": 3
+        },
+        "rates": {
+          "packets": 0.0,
+          "bytes": 0.0,
+          "rtps_packets": 0.0
+        },
+        "last_seen": 1793965382.720383
+      },
+      "down": {
+        "counters": {
+          "packets": 3,
+          "bytes": 132,
+          "rtps_packets": 3
+        },
+        "rates": {
+          "packets": 0.0,
+          "bytes": 0.0,
+          "rtps_packets": 0.0
+        },
+        "last_seen": 1793965382.7203975
+      }
+    },
+    "capture_dropped": 0,
+    "other_packets": 0,
+    "ue_ip": "10.0.0.2",
+    "rcc_ip": "172.18.0.6",
+    "gnb_ip": "172.18.0.4",
+    "upf_ip": "172.18.0.5"
+  },
+  "dn": {
+    "available": true,
+    "message": "UPF 与 RCC 双观察点已就绪；统计不能相减当作网络丢包率。",
+    "upf": {
+      "available": true,
+      "interface": "eth0",
+      "message": "独立 IPv4 观察点；UE 地址匹配 + UPF 地址候选。候选不能单独归因为目标 UE；不代表 ROS 已接收。",
+      "directions": {
+        "up": {
+          "counters": {
+            "packets": 3,
+            "bytes": 135,
+            "rtps_packets": 3,
+            "ue_packets": 0,
+            "nat_candidate_packets": 3
+          },
+          "rates": {
+            "packets": 0.0,
+            "bytes": 0.0,
+            "rtps_packets": 0.0,
+            "ue_packets": 0.0,
+            "nat_candidate_packets": 0.0
+          },
+          "last_seen": 1793965383.6627076
+        },
+        "down": {
+          "counters": {
+            "packets": 3,
+            "bytes": 135,
+            "rtps_packets": 3,
+            "ue_packets": 0,
+            "nat_candidate_packets": 3
+          },
+          "rates": {
+            "packets": 0.0,
+            "bytes": 0.0,
+            "rtps_packets": 0.0,
+            "ue_packets": 0.0,
+            "nat_candidate_packets": 0.0
+          },
+          "last_seen": 1793965383.6627154
+        }
+      },
+      "capture_dropped": 0,
+      "other_packets": 0,
+      "unknown_fragment_packets": 0
+    },
+    "rcc": {
+      "available": true,
+      "interface": "eth0",
+      "message": "独立 IPv4 观察点；UE 地址匹配 + UPF 地址候选。候选不能单独归因为目标 UE；不代表 ROS 已接收。",
+      "directions": {
+        "up": {
+          "counters": {
+            "packets": 6,
+            "bytes": 270,
+            "rtps_packets": 6,
+            "ue_packets": 3,
+            "nat_candidate_packets": 3
+          },
+          "rates": {
+            "packets": 2.9987802910980914,
+            "bytes": 134.94511309941413,
+            "rtps_packets": 2.9987802910980914,
+            "ue_packets": 2.9987802910980914,
+            "nat_candidate_packets": 0.0
+          },
+          "last_seen": 1793965384.6105328
+        },
+        "down": {
+          "counters": {
+            "packets": 6,
+            "bytes": 270,
+            "rtps_packets": 6,
+            "ue_packets": 3,
+            "nat_candidate_packets": 3
+          },
+          "rates": {
+            "packets": 2.9987802910980914,
+            "bytes": 134.94511309941413,
+            "rtps_packets": 2.9987802910980914,
+            "ue_packets": 2.9987802910980914,
+            "nat_candidate_packets": 0.0
+          },
+          "last_seen": 1793965384.6105673
+        }
+      },
+      "capture_dropped": 0,
+      "other_packets": 0,
+      "unknown_fragment_packets": 0
+    },
+    "ue_ip": "10.0.0.2",
+    "rcc_ip": "172.18.0.6",
+    "upf_ip": "172.18.0.5"
+  },
+  "limitations": "被动流量观察；不测 ROS 接收率/RTT，不证明每条消息完整路径。",
+  "verification_note": "隔离模拟UDP/RTPS/GTP-U流量；仅验证监视工具，非真实5G链路实验。"
+}

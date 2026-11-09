@@ -1,0 +1,13 @@
+{
+  "capture_lifecycle": {
+    "ue_public": {
+      "started_wall_ns": 1793091498755951051,
+      "stopped_wall_ns": 1793091652882004545,
+      "returncode": 0,
+      "helper_name": "agv-e2-ef56877c1b-r02-ue-public",
+      "started_at_observed_live": "2026-10-27T08:58:18.755951051Z",
+      "start_evidence": "Live docker inspect .State.StartedAt observed while helper was running; same unique helper name.",
+      "stop_evidence": "Docker daemon die event in ../capture_docker_events_ef56877c1b.jsonl"
+    }
+  }
+}

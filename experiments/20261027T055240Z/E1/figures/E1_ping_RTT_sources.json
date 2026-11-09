@@ -1,0 +1,33 @@
+{
+  "scope": "E1 ICMP RTT; not one-way latency or ROS path proof",
+  "series": {
+    "rcc": {
+      "source": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E1/ping_rcc_to_ue.txt",
+      "target": "10.0.0.2",
+      "sha256": "4845b2dfd7533aba1f37927246af538cd0182e2e28bcb48010c51b0ba8ed73ca",
+      "sent": 60,
+      "received": 60,
+      "loss_pct": 0.0,
+      "summary_ms": {
+        "min": 3.752,
+        "avg": 11.133,
+        "max": 20.428,
+        "mdev": 4.028
+      }
+    },
+    "ue_tun": {
+      "source": "/home/bing6866/work/bing_work/robosim5g/experiments/20261027T055240Z/E1/ping_ue_tun_to_rcc.txt",
+      "target": "192.168.70.151",
+      "sha256": "170fc2b4e6ddf17d01ba0130cf76f5e56504bfa574e6522f3f5ef116c6a3fd91",
+      "sent": 60,
+      "received": 60,
+      "loss_pct": 0.0,
+      "summary_ms": {
+        "min": 4.089,
+        "avg": 10.121,
+        "max": 19.881,
+        "mdev": 3.258
+      }
+    }
+  }
+}

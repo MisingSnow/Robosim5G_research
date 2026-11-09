@@ -1,0 +1,8 @@
+2026-11-06T11:11:05.114040683Z [ign gazebo-1] [GUI] [Msg] Loading config [/root/.ignition/gazebo/6/gui.config]
+2026-11-06T11:51:32.873798236Z [ign gazebo-1] [GUI] [Msg] Loading config [/root/.ignition/gazebo/6/gui.config]
+2026-11-06T11:53:56.855066582Z [ign gazebo-1] [GUI] [Err] [GzSceneManager.cc:107] Only one GzSceneManager is supported at a time.
+2026-11-06T11:53:57.017083780Z [ign gazebo-1] [GUI] [Msg] Loading config [/root/.ignition/gazebo/6/gui.config]
+2026-11-06T11:53:57.153281778Z [ign gazebo-1] [GUI] [Err] [Spawn.cc:175] Only one Spawn plugin is supported at a time.
+2026-11-06T11:53:58.700017502Z [ign gazebo-1] terminate called after throwing an instance of 'Ogre::ItemIdentityException'
+2026-11-06T11:53:58.700058039Z [ign gazebo-1]   what():  OGRE EXCEPTION(4:ItemIdentityException): A node definition with name 'SelectionBufferWorkspacescene::Camera(65527)/Node' already exists in CompositorManager2::addNodeDefinition at /build/ogre-next-UFfg83/ogre-next-2.2.5+dfsg3/OgreMain/src/Compositor/OgreCompositorManager2.cpp (line 263)
+2026-11-06T11:53:58.701483888Z [ign gazebo-1] Aborted (Signal sent by tkill() 73 0)

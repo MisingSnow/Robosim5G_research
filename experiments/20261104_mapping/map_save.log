@@ -1,0 +1,17 @@
+[INFO] [1793773616.433503132] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793773616.433737604] [map_saver]: Creating
+[INFO] [1793773616.433826362] [map_saver]: Configuring
+[INFO] [1793773616.439105931] [map_saver]: Saving map from 'map' topic to '/maps/mapping_verified_20261104' file
+[WARN] [1793773616.439165052] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1793773616.439188787] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1793773617.360303116] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1793773617.360729911] [map_io]: Received a 131 X 189 map @ 0.05 m/pix
+[INFO] [1793773617.386365087] [map_io]: Writing map occupancy data to /maps/mapping_verified_20261104.pgm
+[INFO] [1793773617.387313456] [map_io]: Writing map metadata to /maps/mapping_verified_20261104.yaml
+[INFO] [1793773617.387602581] [map_io]: Map saved
+[INFO] [1793773617.387630023] [map_saver]: Map saved successfully
+[INFO] [1793773617.390468167] [map_saver]: Destroying
+Saved navigation map: /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/mapping_verified_20261104.yaml and /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/mapping_verified_20261104.pgm

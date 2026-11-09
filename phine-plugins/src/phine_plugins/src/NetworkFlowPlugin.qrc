@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/NetworkFlowPlugin">
+    <file>NetworkFlowPlugin.qml</file>
+  </qresource>
+  <qresource prefix="/NetworkFlowComponents">
+    <file>FlowNode.qml</file>
+    <file>FlowLink.qml</file>
+  </qresource>
+</RCC>

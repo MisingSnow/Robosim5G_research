@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-07",
+  "python_unit_tests": 31,
+  "original_server_pid_unchanged": 75,
+  "business_containers_unchanged": true,
+  "one_managed_monitor_gui": true,
+  "toolbar_clearance_and_panel_movement": "passed in real Qt MainWindow verification",
+  "expand_collapse_scroll_hidden_refresh": "passed",
+  "layout_screenshots": "synthetic layout fixture, not real 5G traffic",
+  "live_gui_scope": "GUI-only client connected to existing live simulation; no hot reload"
+}

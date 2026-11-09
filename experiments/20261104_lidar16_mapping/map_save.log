@@ -1,0 +1,17 @@
+[INFO] [1793784682.741661067] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793784682.742840615] [map_saver]: Creating
+[INFO] [1793784682.743088093] [map_saver]: Configuring
+[INFO] [1793784682.747952464] [map_saver]: Saving map from 'map' topic to '/maps/helios16p_20261104' file
+[WARN] [1793784682.748041763] [map_saver]: Free threshold unspecified. Setting it to default value: 0.196000
+[WARN] [1793784682.748067581] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1793784683.732121977] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1793784683.733887252] [map_io]: Received a 275 X 326 map @ 0.05 m/pix
+[INFO] [1793784683.826971532] [map_io]: Writing map occupancy data to /maps/helios16p_20261104.pgm
+[INFO] [1793784683.835726785] [map_io]: Writing map metadata to /maps/helios16p_20261104.yaml
+[INFO] [1793784683.837109988] [map_io]: Map saved
+[INFO] [1793784683.837248249] [map_saver]: Map saved successfully
+[INFO] [1793784683.845207748] [map_saver]: Destroying
+Saved navigation map: /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/helios16p_20261104.yaml and /home/bing6866/work/bing_work/robosim5g/demo_containerized/maps/helios16p_20261104.pgm

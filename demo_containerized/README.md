@@ -1,3 +1,5 @@
+日常使用入口：[RoboSim5G 日常使用速查](../docs/RoboSim5G_日常使用速查.md)。已运行的任务不要通过重复执行启动脚本刷新。
+
 ## Requirements
 
 - Docker version 27.5.1, build 9f9e405

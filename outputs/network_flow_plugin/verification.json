@@ -1,0 +1,51 @@
+{
+  "mode": "isolated plugin integration; no live 5G business traffic",
+  "unit_tests": 28,
+  "cpp_build": "passed",
+  "main_window_button": "expand, collapse, scrolling, refresh while hidden: passed",
+  "gui_install": {
+    "install": "installed",
+    "repeat": "already_managed",
+    "uninstall": "uninstalled",
+    "other_plugins_preserved": true
+  },
+  "embedded_launcher": "passed; installs card and exits collector cleanly",
+  "standalone_launcher": "passed; GUI, wrapper and X authorization copies cleaned",
+  "business_containers_unchanged": true,
+  "completed_at": "2026-11-06T11:42:06Z",
+  "dn_integration": {
+    "result": "passed",
+    "record": "dn_integration.json",
+    "gtpu_up_down_packets": [
+      3,
+      3
+    ],
+    "upf_up_down_packets": [
+      3,
+      3
+    ],
+    "rcc_up_down_packets": [
+      6,
+      6
+    ],
+    "independent_observations": true,
+    "nat_candidates_separate": true,
+    "capture_dropped": 0,
+    "clean_stop_after_final_collector_change": true
+  },
+  "full_gui_config_load": {
+    "result": "passed",
+    "record_directory": "config_load_check/",
+    "default_user_plugin_directory": true,
+    "extra_networkflow_search_path": false,
+    "single_main_window": true,
+    "server_or_world_started": false
+  },
+  "runtime_followup": {
+    "hot_reload_full_scene_config": "failed in live mapping session",
+    "error": "Ogre::ItemIdentityException: SelectionBufferWorkspace node already exists",
+    "evidence": "20261106_gui_reload_crash.txt",
+    "instruction_corrected": "Load complete config only at new GUI process startup; do not Ctrl+O reload active 3D scene",
+    "prior_test_scope": "first complete-config load, not live-world hot reload"
+  }
+}

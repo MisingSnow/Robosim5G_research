@@ -1,5 +1,7 @@
 ## gNB and UE Gazebo Plugins
 
+本机日常操作请先看：[RoboSim5G 日常使用速查](docs/RoboSim5G_日常使用速查.md)（基础启动、建图、导航、网络监视、停止与重复启动说明）。
+
 
 There are **two demo modes** provided in this repository:
 

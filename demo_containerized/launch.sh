@@ -1,6 +1,6 @@
 #!/bin/bash
 # Unified launch script for RoboSim5G containerized demo
-# Usage: CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
+# Usage: ROBOT_APP=navigation|mapping ROBOT_MODEL=agv|turtlebot3 CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
 #
 # When CORE_NETWORK=external the script skips launching any local core network
 # containers. Configuration is read from external.env (in this directory) or
@@ -9,6 +9,8 @@
 set -e
 
 CORE_NETWORK=${CORE_NETWORK:-oai}
+ROBOT_MODEL=${ROBOT_MODEL:-agv}
+ROBOT_APP=${ROBOT_APP:-navigation}
 REPO_ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEMO_DIR=$(cd "$(dirname "$0")" && pwd)
 CN_DIR="$REPO_ROOT/core_network_setup/$CORE_NETWORK"
@@ -18,6 +20,16 @@ if [[ ! "$CORE_NETWORK" =~ ^(oai|free5gc|open5gs|external)$ ]]; then
     echo "ERROR: CORE_NETWORK must be one of: oai, free5gc, open5gs, external (got: $CORE_NETWORK)"
     exit 1
 fi
+
+if [[ ! "$ROBOT_MODEL" =~ ^(agv|turtlebot3)$ ]]; then
+    echo "ERROR: ROBOT_MODEL must be agv or turtlebot3 (got: $ROBOT_MODEL)"
+    exit 1
+fi
+if [[ ! "$ROBOT_APP" =~ ^(navigation|mapping)$ ]]; then
+    echo "ERROR: ROBOT_APP must be navigation or mapping (got: $ROBOT_APP)"
+    exit 1
+fi
+mkdir -p "$DEMO_DIR/maps"
 
 echo "=== Starting RoboSim5G containerized demo with $CORE_NETWORK core network ==="
 
@@ -67,6 +79,9 @@ esac
 
 # Set common environment variables
 export CORE_NETWORK
+export ROBOT_MODEL
+export ROBOT_APP
+export MAP_FILE=${MAP_FILE:-}
 export DEMO_PROJECT_PATH="$DEMO_DIR"
 export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-10}
 export IGN_PARTITION=${IGN_PARTITION:-domain1}
@@ -117,4 +132,4 @@ docker compose -f oai/docker-compose-ue.yml up simulation -d
 # 7. Start RCC
 docker compose -f oai/docker-compose-ue.yml up rcc -d
 
-echo "=== RoboSim5G containerized demo launched with $CORE_NETWORK ==="
+echo "=== RoboSim5G launched with $CORE_NETWORK, $ROBOT_MODEL, application=$ROBOT_APP ==="

@@ -1,0 +1,8 @@
+{
+  "config": "/root/.ignition/gazebo/6/gui.config",
+  "plugin": "/root/.ignition/gui/plugins/libNetworkFlowPlugin.so",
+  "backup": null,
+  "status": "installed",
+  "changed": true,
+  "template": "/usr/share/ignition/ignition-gazebo6/gui/gui.config"
+}

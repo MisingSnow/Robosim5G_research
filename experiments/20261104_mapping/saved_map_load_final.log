@@ -1,0 +1,27 @@
+[INFO] [1793773652.984739553] [saved_map_server]: 
+	saved_map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793773652.985105713] [saved_map_server]: Creating
+[INFO] [1793773653.148262867] [saved_map_server]: Configuring
+[INFO] [1793773653.148456292] [map_io]: Loading yaml file: /maps/mapping_verified_20261104.yaml
+[INFO] [1793773653.148913444] [map_io]: resolution: 0.05
+[INFO] [1793773653.148940144] [map_io]: origin[0]: 0.303
+[INFO] [1793773653.148947518] [map_io]: origin[1]: -6.38
+[INFO] [1793773653.148954602] [map_io]: origin[2]: 0
+[INFO] [1793773653.148962847] [map_io]: free_thresh: 0.196
+[INFO] [1793773653.148969269] [map_io]: occupied_thresh: 0.65
+[INFO] [1793773653.148974319] [map_io]: mode: trinary
+[INFO] [1793773653.148984999] [map_io]: negate: 0
+[INFO] [1793773653.150225379] [map_io]: Loading image_file: /maps/mapping_verified_20261104.pgm
+[INFO] [1793773653.154730527] [map_io]: Read map /maps/mapping_verified_20261104.pgm: 131 X 189 map @ 0.05 m/cell
+[INFO] [1793773653.171754088] [saved_map_server]: Activating
+[INFO] [1793773653.172344061] [saved_map_server]: Creating bond (saved_map_server) to lifecycle manager.
+{"status": "passed", "yaml": "/maps/mapping_verified_20261104.yaml", "frame": "map", "width": 131, "height": 189, "resolution": 0.05000000074505806, "known_cells": 5367, "occupied_cells": 62, "unknown_cells": 19392, "lifecycle": "active"}
+[INFO] [1793773653.181618426] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1793773653.181773308] [saved_map_server]: Running Nav2 LifecycleNode rcl preshutdown (saved_map_server)
+[INFO] [1793773653.181884037] [saved_map_server]: Deactivating
+[INFO] [1793773653.181923200] [saved_map_server]: Destroying bond (saved_map_server) to lifecycle manager.
+[INFO] [1793773653.192592726] [saved_map_server]: Cleaning up
+[INFO] [1793773653.192819554] [saved_map_server]: Destroying bond (saved_map_server) to lifecycle manager.
+[INFO] [1793773653.197740396] [saved_map_server]: Destroying

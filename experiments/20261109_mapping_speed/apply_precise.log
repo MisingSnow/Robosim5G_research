@@ -1,0 +1,4 @@
+data: true
+Gazebo accepted max_step_size=0.001 s. SLAM and radio were not restarted.
+This lasts until the world is recreated; repeat the preset after a new start.
+Keep all optional raw PointCloud2 displays disabled at RCC; use 'mapping.sh perf' to measure actual speed.

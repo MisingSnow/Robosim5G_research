@@ -1,0 +1,6 @@
+插件已编译，复用当前版本。
+被动监视开始，结果：/tmp/robosim-flow-config-oai/.network_flow/live.json
+监视结果：/tmp/robosim-flow-config-oai/.network_flow/live.json
+关闭监视窗口或在本终端按 Ctrl+C 即可停止；原有仿真继续运行。
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+监视已停止；业务容器保持原状。

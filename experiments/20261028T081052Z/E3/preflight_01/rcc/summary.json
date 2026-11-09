@@ -1,0 +1,83 @@
+{
+  "role": "rcc",
+  "mode": "inspect",
+  "duration_wall_s": 20.30667246899975,
+  "lifecycle": {
+    "map_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "amcl": {
+      "id": 3,
+      "label": "active"
+    },
+    "planner_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "controller_server": {
+      "id": 3,
+      "label": "active"
+    },
+    "bt_navigator": {
+      "id": 3,
+      "label": "active"
+    }
+  },
+  "topics": {
+    "/clock": {
+      "count": 4835,
+      "first_wall_ns": 1793175682094610171,
+      "last_wall_ns": 1793175701245398222,
+      "first_stamp_ns": 41128000000,
+      "last_stamp_ns": 47246000000,
+      "max_wall_gap_ms": 66.631915,
+      "wall_hz": 252.4178110648341
+    },
+    "/odom": {
+      "count": 306,
+      "first_wall_ns": 1793175682143591227,
+      "last_wall_ns": 1793175701219286347,
+      "first_stamp_ns": 41140000000,
+      "last_stamp_ns": 47240000000,
+      "max_wall_gap_ms": 215.231106,
+      "wall_hz": 15.98893241275498
+    },
+    "/scan": {
+      "count": 61,
+      "first_wall_ns": 1793175682421878684,
+      "last_wall_ns": 1793175701070827820,
+      "first_stamp_ns": 41200000000,
+      "last_stamp_ns": 47200000000,
+      "max_wall_gap_ms": 539.883476,
+      "wall_hz": 3.2173394630679635
+    }
+  },
+  "latest": {
+    "/clock": {
+      "wall_ns": 1793175701245398222,
+      "stamp_ns": 47246000000
+    },
+    "/odom": {
+      "wall_ns": 1793175701219286347,
+      "stamp_ns": 47240000000,
+      "x": 9.79798689341981e-13,
+      "y": -2.9179828359365403e-09,
+      "yaw": 9.917919776022831e-11
+    },
+    "/scan": {
+      "wall_ns": 1793175701070827820,
+      "stamp_ns": 47200000000
+    },
+    "map_base": {
+      "wall_ns": 1793175700385584141,
+      "stamp_ns": 46980000000,
+      "x": 5.220725612181777e-16,
+      "y": -2.4242312067186575e-09,
+      "yaw": 8.240036128281218e-11
+    }
+  },
+  "action_statuses": {},
+  "ready": true,
+  "error": null
+}

@@ -1,0 +1,302 @@
+{
+  "source": {
+    "file": "三轴AGV.STEP",
+    "sha256": "e27576d34db80418a5e13a414b98e0c259a5f5c80bcbd3ed4f7aa4bddb0798e7",
+    "bytes": 296253722,
+    "format": "STEP AP214, SolidWorks 2020",
+    "cad_units": "mm",
+    "placed_leaf_parts": 52,
+    "chassis_solids": 61,
+    "chassis_non_solid_shells": 105
+  },
+  "coordinate_convention": {
+    "base_link_origin_in_cad_mm": [
+      0.0,
+      -90.5,
+      -8.0
+    ],
+    "cad_to_ros": "ROS X=-(CAD Z+8)/1000, Y=-CAD X/1000, Z=(CAD Y+90.5)/1000",
+    "evidence": "CAD Y is the vertical assembly/lift axis. Helios and D435 are on CAD negative Z; forward is assigned toward those sensors.",
+    "mesh_units": "m",
+    "body_mesh_frame": "base_link",
+    "wheel_mesh_frame": "each wheel centre; same axis directions as base_link; rotation axle is Y",
+    "base_link_height_above_ground_m": 0.0625
+  },
+  "dimensions_m": {
+    "length": 0.71307385,
+    "width": 0.61000734,
+    "height": 0.943,
+    "base_link_bounds": {
+      "min": [
+        -0.36007385,
+        -0.30500367,
+        -0.0625
+      ],
+      "max": [
+        0.353,
+        0.30500367,
+        0.8805
+      ]
+    },
+    "method": "Finite trimmed solid bounds plus wheel triangulation; no unbounded curve/surface control-point boxes."
+  },
+  "differential_drive": {
+    "wheel_radius_m": 0.0625,
+    "wheel_separation_m": 0.5174,
+    "wheel_collision_width_m": 0.038,
+    "wheel_visible_max_width_m_approx": 0.04271,
+    "left_joint_xyz_m": [
+      0,
+      0.2587,
+      0
+    ],
+    "right_joint_xyz_m": [
+      0,
+      -0.2587,
+      0
+    ],
+    "cad_wheel_centres_mm": {
+      "right": [
+        258.7,
+        -90.5,
+        -8.0
+      ],
+      "left": [
+        -258.7,
+        -90.5,
+        -8.0
+      ]
+    },
+    "method": "Two mirrored hub/tyre axes at CAD Y=-90.5,Z=-8mm; visible tyre outer radial extent is approximately62.5mm."
+  },
+  "support_wheels": {
+    "cad_type": "four dual-wheel swivel casters; fixed appearance only in this version",
+    "equivalent_sphere_radius_m": 0.0375,
+    "equivalent_sphere_centres_base_link_m": [
+      [
+        0.272,
+        0.183,
+        -0.025
+      ],
+      [
+        0.27195457,
+        -0.18304543,
+        -0.025
+      ],
+      [
+        -0.238,
+        0.1977,
+        -0.025
+      ],
+      [
+        -0.238,
+        -0.1977,
+        -0.025
+      ]
+    ],
+    "method": "CAD tyre torus major radius12.5+minor radius25mm; CAD wheel axle Y=-115.5mm; sphere at pair midpoint is a simulation approximation."
+  },
+  "sensor_reference": {
+    "planar_lidar_xyz_base_link_m": [
+      0.303,
+      0,
+      0.1899
+    ],
+    "method": "Centre of the placed Helios product bounding box including connector; reference for a virtual planar scanner, not a calibrated Helios optical origin.",
+    "imu_xyz_base_link_m": [
+      0,
+      0,
+      0
+    ],
+    "imu_placement": "virtual sensor assumption"
+  },
+  "mesh_preparation": {
+    "linear_deflection_mm": 0.7,
+    "angular_deflection_rad": 0.4,
+    "body_exclusions": "TRC2 chassis solid25/26 (hubs) and all105 standalone shells; primary tyre shells0/91 are exported separately. Other103 tiny tyre lettering/detail shells are omitted.",
+    "fixed_upper_structure": "All XYZ axes are frozen at the source CAD pose; visual body includes four support caster assemblies.",
+    "source_quirks": "The STEP contains52 references to #18446744073709551615 (UINT64_MAX). The BM KTH40 module has invalid face boundaries; those faces are omitted and logged. Re-export that part from SolidWorks for complete geometry. Some tyre detail surfaces also have unbounded boxes; bounded triangulation is used.",
+    "geometry_audit": [
+      {
+        "component": "leaf-002",
+        "invalid_face_indices": [
+          69
+        ],
+        "invalid_face_count": 1,
+        "action": "omitted; no invented replacement surfaces"
+      },
+      {
+        "component": "leaf-004",
+        "invalid_face_indices": [
+          282,
+          283
+        ],
+        "invalid_face_count": 2,
+        "action": "omitted; no invented replacement surfaces"
+      },
+      {
+        "component": "leaf-028",
+        "invalid_face_indices": [
+          9,
+          11,
+          13,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          38,
+          39,
+          41,
+          42,
+          45,
+          47,
+          51,
+          57,
+          61,
+          67,
+          68,
+          70,
+          73,
+          74,
+          76,
+          80,
+          83,
+          86,
+          88,
+          89,
+          93,
+          95,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          113,
+          115,
+          117,
+          118,
+          119,
+          120,
+          121,
+          125,
+          126,
+          131,
+          134,
+          135,
+          137,
+          139,
+          140,
+          145,
+          147,
+          148,
+          152,
+          153,
+          154
+        ],
+        "invalid_face_count": 58,
+        "action": "omitted; no invented replacement surfaces"
+      },
+      {
+        "component": "leaf-047",
+        "invalid_face_indices": [
+          1163,
+          1169
+        ],
+        "invalid_face_count": 2,
+        "action": "omitted; no invented replacement surfaces"
+      },
+      {
+        "component": "leaf-048",
+        "invalid_face_indices": [
+          1163,
+          1169
+        ],
+        "invalid_face_count": 2,
+        "action": "omitted; no invented replacement surfaces"
+      },
+      {
+        "component": "wheel_left:0",
+        "invalid_face_indices": [
+          3427,
+          3829,
+          4366,
+          4387,
+          4579,
+          8398,
+          8424
+        ],
+        "invalid_face_count": 7,
+        "action": "omitted; no invented replacement surfaces"
+      }
+    ],
+    "meshes": {
+      "body.stl": {
+        "triangles_before_decimation": 743858,
+        "triangles": 179999,
+        "bounds_m": {
+          "min": [
+            -0.3600750267505646,
+            -0.3049979507923126,
+            -0.0625
+          ],
+          "max": [
+            0.3529999852180481,
+            0.30499860644340515,
+            0.8805000185966492
+          ]
+        },
+        "sha256": "2012c1495b11be15c1d93e4d85819f7aaf311ddc68af4086b02b3efd86eefd7a",
+        "bytes": 9000034
+      },
+      "wheel_right.stl": {
+        "triangles_before_decimation": 203163,
+        "triangles": 30000,
+        "bounds_m": {
+          "min": [
+            -0.06250327080488205,
+            -0.019001701846718788,
+            -0.06249150633811951
+          ],
+          "max": [
+            0.06250781565904617,
+            0.02370540238916874,
+            0.06249823421239853
+          ]
+        },
+        "sha256": "c459a2fea5d30b2469dffa000603cd711c98628e2769529a3005e7bdda0ba72d",
+        "bytes": 1500084
+      },
+      "wheel_left.stl": {
+        "triangles_before_decimation": 206893,
+        "triangles": 30000,
+        "bounds_m": {
+          "min": [
+            -0.062499433755874634,
+            -0.02370540238916874,
+            -0.0624978244304657
+          ],
+          "max": [
+            0.06250739097595215,
+            0.019001701846718788,
+            0.06249858811497688
+          ]
+        },
+        "sha256": "c18a8ab44efde64a822f1b8fc0c97191117fb0cbeac51ee7a53e080d9bb187b2",
+        "bytes": 1500084
+      }
+    }
+  },
+  "not_inferred_from_cad": [
+    "mass",
+    "centre_of_mass",
+    "inertia_tensor",
+    "friction",
+    "motor_torque",
+    "velocity_limits",
+    "acceleration_limits",
+    "sensor_calibration"
+  ]
+}

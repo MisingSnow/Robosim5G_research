@@ -1,0 +1,25 @@
+{
+  "capture_lifecycle": {
+    "ue_tun": {
+      "started_wall_ns": 1793091654247049732,
+      "stopped_wall_ns": 1793091808607861550,
+      "returncode": 0,
+      "helper_name": "agv-e2-ef56877c1b-r03-ue-tun",
+      "source": "Docker daemon start/die events in ../capture_docker_events_ef56877c1b.jsonl"
+    },
+    "ue_public": {
+      "started_wall_ns": 1793091654843502837,
+      "stopped_wall_ns": 1793091808906668607,
+      "returncode": 0,
+      "helper_name": "agv-e2-ef56877c1b-r03-ue-public",
+      "source": "Docker daemon start/die events in ../capture_docker_events_ef56877c1b.jsonl"
+    },
+    "gnb_gtpu": {
+      "started_wall_ns": 1793091655172154826,
+      "stopped_wall_ns": 1793091809246160656,
+      "returncode": 0,
+      "helper_name": "agv-e2-ef56877c1b-r03-gnb-gtpu",
+      "source": "Docker daemon start/die events in ../capture_docker_events_ef56877c1b.jsonl"
+    }
+  }
+}
