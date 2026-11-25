@@ -15,9 +15,30 @@ limitations under the License.*/
 // Include plugin header and auxiliary functions
 #include "RS5G_plugins.hh"
 #include "aux_functions.hh"
+#include "ue_image_build.hh"
 #include <gz/plugin/RegisterMore.hh>
 
 using namespace phine_plugins;
+
+namespace {
+// All core-network variants share the same UE image and build policy.
+// The normal startup reuses it; source/dependency changes need an explicit
+// ROBOSIM_UE_BUILD_POLICY=always in the Gazebo server's environment.
+bool prepareUEImage(const std::string &robot_project_path,
+		    const std::string &robot_project_name,
+		    const std::string &ros_discovery_server,
+		    const std::string &image_directory) {
+    const std::string command =
+	"cp -r " + robot_project_path + " " + image_directory +
+	" && docker build --build-arg ROBOT_PROJECT_NAME=" + robot_project_name +
+	" --build-arg ROS_DISCOVERY_SERVER=" + ros_discovery_server +
+	" -t ue_amr:latest " + image_directory;
+    const auto result = ue_image::ensure(command);
+    RoboSimLogger::Log(result.ready ? LogLevel::INFO : LogLevel::ERR,
+		       result.message);
+    return result.ready;
+}
+}  // namespace
 
 // Register the plugin with Ignition Gazebo
 IGNITION_ADD_PLUGIN(phine_plugins::UE_plugin, gz::sim::System,
@@ -47,8 +68,9 @@ UE_plugin::~UE_plugin() {
  * - Constructs file paths for configuration and resources based on
  * PROJECT_PATH.
  * - Updates DDS XML interface whitelist addresses.
- * - Builds the Docker image for the UE robot using the specified project and
- * configuration.
+ * - Reuses the local ue_amr:latest image by default, or builds it when absent.
+ * ROBOSIM_UE_BUILD_POLICY=always explicitly rebuilds it. Invalid policies,
+ * image lookup errors and build failures abort before starting the UE.
  * - Modifies the UE configuration file with new values for IMSI, key, OPC, DNN,
  * NSSAI SST, and NSSAI SD.
  * - Composes and runs the Docker container for the UE robot with the
@@ -168,14 +190,8 @@ void UE_plugin::configureOAI(const char *project_path) {
     replace_interface_whitelist_addresses(this->subnet_5G, file_path3,
 					  this->debug_logs);
 
-    // Build Docker image for UE robot
-    std::string docker_build_command =
-	"cp -r " + this->robot_project_path + " " + file_path4 +
-	" && docker build --build-arg ROBOT_PROJECT_NAME=" +
-	this->robot_project_name +
-	" --build-arg ROS_DISCOVERY_SERVER=" + this->ros_discovery_server +
-	" -t ue_amr " + file_path4;
-    system(docker_build_command.c_str());
+    if (!prepareUEImage(this->robot_project_path, this->robot_project_name,
+			this->ros_discovery_server, file_path4)) return;
 
     // Modify UE YAML configuration file using YAML key: value format
     modify_dockerC(file_path2, "imsi", this->imsi, this->debug_logs);
@@ -219,14 +235,8 @@ void UE_plugin::configureFree5gc(const char *project_path) {
     replace_interface_whitelist_addresses(this->subnet_5G, file_path3,
 					  this->debug_logs);
 
-    // Build Docker image for UE robot
-    std::string docker_build_command =
-	"cp -r " + this->robot_project_path + " " + file_path4 +
-	" && docker build --build-arg ROBOT_PROJECT_NAME=" +
-	this->robot_project_name +
-	" --build-arg ROS_DISCOVERY_SERVER=" + this->ros_discovery_server +
-	" -t ue_amr " + file_path4;
-    system(docker_build_command.c_str());
+    if (!prepareUEImage(this->robot_project_path, this->robot_project_name,
+			this->ros_discovery_server, file_path4)) return;
 
     // Modify UE YAML configuration file using YAML key: value format
     modify_dockerC(file_path2, "imsi", this->imsi, this->debug_logs);
@@ -270,14 +280,8 @@ void UE_plugin::configureOpen5gs(const char *project_path) {
     replace_interface_whitelist_addresses(this->subnet_5G, file_path3,
 					  this->debug_logs);
 
-    // Build Docker image for UE robot
-    std::string docker_build_command =
-	"cp -r " + this->robot_project_path + " " + file_path4 +
-	" && docker build --build-arg ROBOT_PROJECT_NAME=" +
-	this->robot_project_name +
-	" --build-arg ROS_DISCOVERY_SERVER=" + this->ros_discovery_server +
-	" -t ue_amr " + file_path4;
-    system(docker_build_command.c_str());
+    if (!prepareUEImage(this->robot_project_path, this->robot_project_name,
+			this->ros_discovery_server, file_path4)) return;
 
     // Modify UE YAML configuration file using YAML key: value format
     modify_dockerC(file_path2, "imsi", this->imsi, this->debug_logs);

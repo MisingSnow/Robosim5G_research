@@ -2,13 +2,13 @@
 
 日常命令及重复启动注意事项，统一看[项目使用速查](RoboSim5G_日常使用速查.md)。
 
-本功能使用 ROS 2 Humble 的 `slam_toolbox` 做二维激光 SLAM。AGV 建图现在使用 **Helios 16P 规格的仿真 16 线点云 → 高度过滤 → 二维 `/scan`**；AGV 导航和 TurtleBot 仍使用原平面雷达。默认仍为导航应用，设置 `ROBOT_APP=mapping` 才进入建图。实车文件查找结果、参数选择及限制见 [16 线雷达适配说明](RoboSim5G_Helios16P点云转二维建图.md)。
+本功能使用 ROS 2 Humble 的 `slam_toolbox` 做二维激光 SLAM。AGV 建图现在使用 **Helios 16P 规格的仿真 16 线点云 → 高度过滤 → 二维 `/scan`**，可选择在 UE 或 RCC 运行 SLAM。2026-11-24 已在当前 OAI 单 AGV 环境验证 RCC 建图，结果见下文。AGV 导航和 TurtleBot 仍使用原平面雷达。默认仍为导航应用，设置 `ROBOT_APP=mapping` 才进入建图。实车文件查找结果、参数选择及限制见 [16 线雷达适配说明](RoboSim5G_Helios16P点云转二维建图.md)。
 
 ## 建图与导航的区别
 
 导航时，UE 内的地图服务加载已有地图，AMCL 根据激光进行定位，Nav2 接收 RCC 的目标并控制车辆。RCC 的 RViz 是目标入口和可视化界面，导航计算不在 RViz 中。
 
-建图时，UE 内的 SLAM 节点根据 `/scan`、`odom→base_footprint` 里程计变换及雷达外参，边估计位姿边生成 `/map`，并发布 `map→odom`。仅有雷达扫描还不够，需要匹配不同位置的扫描并把它们放到同一张地图里。停车只能观察当前视野，需驱动车辆逐步覆盖仓库。
+建图时，选定端的 SLAM 节点根据 `/scan`、对应扫描时刻的 `odom→base_footprint` 里程计变换及雷达外参，边估计位姿边生成 `/map`，并发布 `map→odom`。默认 `SLAM_LOCATION=ue` 沿用 UE 建图，`SLAM_LOCATION=rcc` 在 RCC 建图。点云投影和手动驾驶看门狗始终在 UE 运行。仅有雷达扫描还不够，需要匹配不同位置的扫描并把它们放到同一张地图里。停车只能观察当前视野，需驱动车辆逐步覆盖仓库。
 
 同一时刻只能有一个 `map→odom` 发布者：导航由 AMCL 发布，建图由 SLAM 发布。建图模式不会同时启动 AMCL、预存地图服务或 Nav2 导航控制器，也不会添加调试静态 `map→odom`。
 
@@ -24,7 +24,7 @@ UE 内 ros_gz_bridge：/rslidar_points、odom TF、/clock
 UE 内 pointcloud_to_laserscan：高度/距离过滤，生成 /scan
        │ 本地二维扫描
        ▼
-UE 内 slam_toolbox：生成 /map、map→odom
+UE 内 slam_toolbox（默认 ue 模式）：生成 /map、map→odom
        │ ROS/DDS，经 oaitun_ue1 → RFsim → gNB → GTP-U → UPF
        ▼
 RCC 的 RViz：显示地图、激光、TF 和车模
@@ -33,37 +33,65 @@ RCC 键盘 → /mapping/cmd_vel → 现有 5G 用户面
        → UE mapping_drive_watchdog → /cmd_vel → 本地 Gazebo 桥接 → AGV
 ```
 
-两种应用的 UE—gNB—UPF—RCC 链路、DDS 配置与路由相同。建图增加了持续变化的地图上行，RCC 的下行操作改为手动速度命令。SLAM 运行在 UE，不把每次激光匹配的计算放到 RCC 上。
+RCC 建图使用同一套车端感知和 5G 用户面，将 SLAM 输入送往 RCC：
 
-无线中断时，UE 的本地建图可以继续处理仿真输入，但 RCC 的地图显示和远程操控会受影响。与导航一样，不能仅凭 RViz 能看到模型就证明所有话题经过 5G；车模描述、静态 TF 等仍可能沿用 simulation 的独立发布路径。严格验证地图用户面路径时，仍应结合 TUN/GTP-U 抓包和目标地图消息关联。
+```text
+Gazebo → ros_gz_net → UE ros_gz_bridge
+       → UE pointcloud_to_laserscan → /scan、odom TF、/clock
+       → oaitun_ue1 → RFsim → gNB → GTP-U → UPF → RCC
+       → RCC slam_toolbox → 本机 /map、map→odom → RViz / 地图保存
+
+RCC 键盘 → /mapping/cmd_vel → 同一 5G 用户面
+       → UE mapping_drive_watchdog → /cmd_vel → Gazebo → AGV
+```
+
+UE 模式由车端生成地图后上传；RCC 模式由 RCC 接收扫描和 TF 后生成地图，地图显示与保存均在 RCC 本地完成。原始 16 线点云继续在 UE 做高度、距离过滤与二维投影。两种模式共用手动速度命令下行、UE 限速和超时停车，以及 Gazebo 仿真时钟。
+
+无线中断时，UE 模式的本地建图可继续处理仿真输入，RCC 显示和远程操控受影响；RCC 模式的建图还依赖扫描和动态 TF 持续上传。车模描述、静态 TF 等沿用 simulation 的独立发布路径。用户面路径验证需结合 TUN/GTP-U 抓包与目标业务消息关联，RCC 模式重点核对 `/scan` 和动态 TF 的上传。
+
+2026-11-24 的本机验证确认，`slam_toolbox` 仅在 RCC 运行，RCC 本地 RViz 已订阅并显示地图。45 墙钟秒抓包窗口内，279 条 `/scan` 和 1,769 条 `odom→base_footprint` TF 样本，均按 RTPS Writer GUID、序号和载荷 SHA-256 在 UE TUN、gNB N3 GTP-U 内层、RCC 三处匹配。UE 其他接口未发现这些匹配样本，抓包内核丢弃为零。71 个扫描时间戳全部查到对应时刻 TF。
+
+同轮功能测试完成约 0.347 m 前进和一整圈转向，地图已知栅格由 25,650 增加至 39,057，保存并重新加载 `rcc_offload_check_20261124` 成功。原默认 UE 建图入口通过隔离冒烟检查。上述数据分别来自抓包、TF 和运动检查窗口，完整条件及证据见[RCC 建图验证记录](../experiments/20261124_rcc_slam_offload/result.md)。
 
 ## 1. 更新镜像
 
-已经安装过本项目依赖时，可在原有镜像上离线更新。该命令保留旧镜像备份标签，再更新 `simulation`、`ue_amr`、`rcc` 的默认标签，不直接重启已有容器：
+本机新镜像已具备 RCC 建图支持，日常可直接进入第 2 节。旧镜像或业务代码更新后，在项目根目录、宿主机 Bash 执行下列命令。脚本复用本地 `simulation:latest`、`ue_amr:latest`、`rcc:latest` 及其中已安装的 ROS 软件，更新代码并生成 `:agv` 标签。`--activate` 保留旧镜像备份标签，并将新镜像设为默认：
 
 ```bash
 cd /home/bing6866/work/bing_work/robosim5g
 python3 tools/agv/rebuild_cached_images.py --activate
 ```
 
-旧 UE 镜像必须已有 `slam_toolbox`；本机现有镜像已检查具备。完整 UE Dockerfile 也增加了缺少该依赖时的安装步骤。建图工具安装在 ROS 包内，不需要在宿主机安装 ROS。
+此缓存构建流程使用镜像中已有的 ROS 软件包。需要核对镜像能力时，可重复执行以下只读查询，UE 和 RCC 均应显示标记值 `1`：
+
+```bash
+docker image inspect ue_amr:latest rcc:latest \
+  --format '{{.RepoTags}} {{index .Config.Labels "org.robosim5g.slam-location-selector"}}'
+```
+
+更新镜像标签后，现有业务容器在下一次任务启动时采用新镜像。入口会在停止当前任务前检查 RCC 模式的 UE/RCC 镜像能力，缺少支持时退出并提示更新。UE 接入检查失败时中止后续业务启动。重复运行构建命令会再次构建并生成备份标签，日常启动无需重复执行。
 
 ## 2. 启动建图
 
 ```bash
 cd /home/bing6866/work/bing_work/robosim5g/demo_containerized
+# 默认 UE 建图，兼容原入口
 GPU_RUNTIME=runc ./mapping.sh start
+# 显式选择 UE 建图，或由 RCC 模式切回 UE
+GPU_RUNTIME=runc ./mapping.sh start ue
+# RCC 建图，先完成镜像准备
+GPU_RUNTIME=runc ./mapping.sh start rcc
 ```
 
-GPU 配置沿用本机可用的选择；若平时使用 NVIDIA 容器运行时，可改为 `GPU_RUNTIME=nvidia`。核心网默认为 OAI，其他核心网仍可通过 `CORE_NETWORK` 指定。
+以上按任务选择一条。GPU 配置沿用本机可用的选择；若平时使用 NVIDIA 容器运行时，可改为 `GPU_RUNTIME=nvidia`。核心网默认为 OAI，RCC 建图本轮适用当前 OAI 单车环境。
 
-这等价于 `ROBOT_APP=mapping ROBOT_MODEL=agv ... ./launch.sh`。模式会从启动脚本传入 simulation，再经原有 UE 插件的 Compose 调用传入 UE；RCC 同时读取该模式，自动打开 `agv_mapping.rviz`。
+直接入口支持 `SLAM_LOCATION=ue|rcc`，例如在项目根目录执行 `SLAM_LOCATION=rcc ROBOT_APP=mapping ROBOT_MODEL=agv ./demo_containerized/launch.sh`。应用模式和 SLAM 位置经启动脚本、simulation 和 UE 插件传给对应容器；RCC 自动打开 `agv_mapping.rviz`，并在选定 RCC 时启动 SLAM。切换已有任务时使用 `mapping.sh start ue` 或 `mapping.sh start rcc`，让旧实例随原流程退出。
 
-`mapping.sh start` 和 `mapping.sh navigation` 会先停止当前仿真、UE、RCC 和本演示 gNB，再由原有启动流程重新建立无线会话。这样可以避免只重建 UE、复用旧 gNB 时出现 TUN 存在但用户面不通的问题。当前单车、本地 OAI 部署还会先统一停止再启动 UPF、SMF、AMF，清理旧 PDU/GTP 会话；反复重连测试中曾出现旧隧道错误并导致转发中断，不能只用 TUN 存在或容器 healthy 判断通信正常。
+`mapping.sh start [ue|rcc]` 和 `mapping.sh navigation` 会先停止当前仿真、UE、RCC 和本演示 gNB，再由原有启动流程重新建立无线会话。这样可以避免只重建 UE、复用旧 gNB 时出现 TUN 存在但用户面不通的问题。当前单车、本地 OAI 部署还会先统一停止再启动 UPF、SMF、AMF，清理旧 PDU/GTP 会话；反复重连测试中曾出现旧隧道错误并导致转发中断，不能只用 TUN 存在或容器 healthy 判断通信正常。
 
 正在建立的内存地图需先保存；磁盘地图、MySQL 用户数据库和其他核心网服务保留。默认 gNB 容器为 `oai-gNB1`，自定义名称时设置 `MAPPING_GNB_CONTAINER`。这是单车演示的完整重启入口，会短暂中断其 5G 会话；若由外部流程管理本地 OAI 会话服务，可用 `RESET_5G_SESSION=0` 跳过三项服务重启。其他 CORE_NETWORK 选项不执行此 OAI 服务重置。
 
-首次启动与应用切换都需要等待 UE 完成接入、SLAM 收到首批有效数据。`launch.sh` 默认 `ROBOT_APP=navigation`，保持原来的导航入口；为了使用完整的会话重启流程，应用切换请用 `mapping.sh`。
+首次启动与应用切换都需要等待 UE 完成接入、选定端的 SLAM 收到首批有效扫描和对应时刻 TF。`launch.sh` 默认 `ROBOT_APP=navigation`，保持原来的导航入口；为了使用完整的会话重启流程，应用切换请用 `mapping.sh`。切回 UE 建图用 `./mapping.sh start ue`，切换会开始新内存地图，原地图先保存。
 
 RViz 的 Fixed Frame 为 `map`。刚启动、SLAM 尚未收到首批有效扫描时，可以短暂没有 map；不要人为添加静态 map→odom 来遮盖问题。`mapping.sh status` 会从 RCC 接收地图元数据用于检查：
 
@@ -73,7 +101,7 @@ RViz 的 Fixed Frame 为 `map`。刚启动、SLAM 尚未收到首批有效扫描
 
 正常现象是 RViz 的 Global Status 为 `Ok`，`SLAM Map` 显示白色空闲区域、深色障碍物和灰色未知区域，红色激光点随车辆转动变化。继续驶入未探索区域后，地图的已知范围应逐步扩大；仅看到红色激光点不代表 SLAM 已经成功建图。
 
-`status` 还会检查 5 帧二维扫描，显示 `valid rays min/max`；AGV 建图还会在 UE 检查 `/rslidar_points` 的 `height`，应为 16。有效测距在本仓库内不应长期为 `0/0`。平面雷达的 `-inf` 表示低于最小量程；`+inf` 表示该角度没有可用回波。新转换器在高度/距离过滤后没有障碍点的角度也填 `+inf`，不要求 720 个角度全部为有限值。即使消息持续收到、RViz 的 LaserScan 显示 `Ok`，也可能所有测距均无效，地图因而无法扩展。
+`status` 显示当前 SLAM 位置，还会在 RCC 检查 5 帧二维扫描，显示 `valid rays min/max`；两种 AGV 建图模式都在 UE 检查 `/rslidar_points` 的 `height`，应为 16。有效测距在本仓库内不应长期为 `0/0`。平面雷达的 `-inf` 表示低于最小量程；`+inf` 表示该角度没有可用回波。新转换器在高度/距离过滤后没有障碍点的角度也填 `+inf`，不要求 720 个角度全部为有限值。即使消息持续收到、RViz 的 LaserScan 显示 `Ok`，也可能所有测距均无效，地图因而无法扩展。
 
 RViz 中新增的 `Helios16P Cloud (optional)` 默认关闭。需要观察三维点云时可勾选，但这会使 RCC 订阅 `/rslidar_points`，额外增加 5G 负载；正常二维建图只需保留 `SLAM Map` 和 `LaserScan`。
 
@@ -101,11 +129,11 @@ cd /home/bing6866/work/bing_work/robosim5g/demo_containerized
 ./demo_containerized/mapping.sh precise  # 按需恢复原 1 ms
 ```
 
-`fast/precise` 使用 Gazebo Fortress 的 `/world/empty/set_physics` 服务，目标实时系数仍为 1；不重建世界，不重启 SLAM 或无线会话，不清空当前地图。它改变的是物理积分步长，不会把 16 线雷达改成 2D，也不会改点云 10 Hz、二维角度数或车辆限速。代价是物理时间分辨率由 1 ms 变为 4 ms，适用于本次已验证的低速平坦仓库建图；做物理精度比较或正式实验时需选择并记录一致设置。实现依据见 [Gazebo 6 UpdatePhysicsParams](https://github.com/gazebosim/gz-sim/blob/ign-gazebo6/src/SimulationRunner.cc)。
+`fast/precise` 使用 Gazebo Fortress 的 `/world/empty/set_physics` 服务，目标实时系数仍为 1；两种 SLAM 位置使用同一套设置，保留当前地图和业务会话。`perf` 在当前 SLAM 所在端执行，只读观察 15 墙钟秒。物理预设改变的是积分步长，保留点云 10 Hz、二维角度数与车辆限速。代价是物理时间分辨率由 1 ms 变为 4 ms；既有性能记录来自 UE 建图，RCC 模式效果应按当前运行重新测量。做物理精度比较或正式实验时需选择并记录一致设置。实现依据见 [Gazebo 6 UpdatePhysicsParams](https://github.com/gazebosim/gz-sim/blob/ign-gazebo6/src/SimulationRunner.cc)。
 
 2026-11-09 同会话对比的实时系数为 **0.42→0.90**；同样 3 仿真秒的前进指令耗时由 **7.53 降至 3.29 墙钟秒**。转向、地图更新、扫描有效性和 TUN ping 另见 [提速验证记录](../experiments/20261109_mapping_speed/result.md)。性能随负载变化，不能只把 SDF 中目标实时系数写大就当作已经提速。设置仅作用于当前世界，新一轮 `start` 后需重新执行 `fast`；不需要为使用该命令重建镜像。
 
-RCC 中所有原始点云显示都应保持关闭，包括自己额外添加的 `PointCloud2`。最小化 RViz 不会取消订阅。曾在提速时观察到 UE 报 `SDU buffer full`、新订阅者收不到数据和秒级 ping 延迟；重开仅显示地图/二维扫描的 RViz 后通信恢复。关闭原始点云显示不会停止 UE 内的点云转换和 SLAM。不要在拥塞时反复重启整个建图会话。
+RCC 中所有原始点云显示都应保持关闭，包括自己额外添加的 `PointCloud2`。最小化 RViz 不会取消订阅。曾在提速时观察到 UE 报 `SDU buffer full`、新订阅者收不到数据和秒级 ping 延迟；重开仅显示地图/二维扫描的 RViz 后通信恢复。关闭原始点云显示后，UE 点云投影及选定端的 SLAM 继续运行。不要在拥塞时反复重启整个建图会话。
 
 建议先在出生点缓慢原地转一整圈，覆盖车后和出生点周围，再按慢速、宽通道逐步覆盖环境，最后返回已扫描区域。当前雷达位于车前，仅向前短距离移动得到的地图可能不包含重启后的出生点，直接用于导航会出现机器人在地图边界外的提示。观察红色雷达点和地图是否吻合。
 
@@ -130,7 +158,7 @@ cd /home/bing6866/work/bing_work/robosim5g/demo_containerized
 ./mapping.sh save warehouse_01
 ```
 
-地图保存程序在 RCC 中运行，订阅 UE 的 `/map`，输出到共享持久目录：
+两种模式都在 RCC 运行地图保存程序，UE 模式订阅车端的 `/map`，RCC 模式订阅本机 SLAM 的 `/map`。`teleop`、`status` 和 `save` 的命令相同，地图输出到共享持久目录：
 
 ```text
 demo_containerized/maps/warehouse_01.yaml
@@ -165,7 +193,7 @@ GPU_RUNTIME=runc ./mapping.sh navigation
 |---|---|
 | `demo_containerized/mapping.sh` | 建图、操控、检查、保存和使用新地图导航的宿主机入口 |
 | `.../ign_turtlebot/launch/nav_stack.launch.py` | 导航/建图互斥选择，导航支持 MAP_FILE |
-| `.../ign_turtlebot/launch/mapping.launch.py` | UE 启动 SLAM 与手动控制看门狗 |
+| `.../ign_turtlebot/launch/mapping.launch.py` | UE 启动点云投影与手动控制看门狗，按选定位置启动 UE SLAM |
 | `.../ign_turtlebot/params/pointcloud_to_scan.yaml` | AGV 建图的 3D→2D 高度、量程、角分辨率参数 |
 | `.../nav_stack/src/pointcloud_to_laserscan/` | 固定 Humble 版本的官方开源点云转换包，UE 内编译运行 |
 | `.../ign_turtlebot/models/agv_lidar16/` | 建图专用 16 线传感器模型；CAD 和底盘参数与 AGV 共用 |
@@ -173,8 +201,8 @@ GPU_RUNTIME=runc ./mapping.sh navigation
 | `.../ign_turtlebot/scripts/mapping_drive.py` | UE 接收远程手动命令、限速与超时停止 |
 | `.../rviz_launch/scripts/mapping_teleop.py` | RCC 键盘控制 |
 | `.../rviz_launch/rviz/agv_mapping.rviz` | 建图专用 RViz 显示与 QoS |
-| `rviz_launch.launch.py`、`wait_for_nav_stack.sh` | RCC 按应用选择界面及就绪判据 |
-| `launch.sh`、`oai/docker-compose-ue.yml` | 传递 ROBOT_APP/MAP_FILE，挂载持久地图目录 |
+| RCC 的 `rviz_launch` 包、`wait_for_nav_stack.sh` | 按模式启动 RCC SLAM、RViz，检查地图及 TF 就绪 |
+| `launch.sh`、`oai/docker-compose-ue.yml` | 传递 ROBOT_APP/SLAM_LOCATION/MAP_FILE，挂载持久地图目录 |
 | 两个 ROS 包的 CMake/package.xml | 安装脚本与声明运行依赖 |
 | `tools/agv/validate_mapping.py` | RCC 接收地图、短距离运动、地图更新与超时停车的功能检查；默认不移动车辆，`--drive` 才移动 |
 | `tools/agv/validate_saved_map.py` | 隔离 ROS 域内检查地图服务加载和未知区域保留 |

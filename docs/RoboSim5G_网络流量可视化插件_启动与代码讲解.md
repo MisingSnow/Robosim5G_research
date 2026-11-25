@@ -6,6 +6,8 @@
 
 本指南用于快速上手。学习 C++、Qt 和添加插件的完整过程，请读[从零添加 Gazebo 网络监视插件：C++ 教学](RoboSim5G_从零添加Gazebo网络监视插件_Cpp教学.md)。
 
+2026-11-11，本机当前 `simulation` 容器及 `simulation:latest` 已带插件库、中文字体和默认 GUI 配置，原 Gazebo GUI 已确认加载，正常使用此镜像启动时应出现按钮。普通启动脚本本身仍不负责构建/安装本插件；改用其他镜像或重新制作镜像后，按下面的部署入口检查。**已有按钮时直接运行 `./tools/network_flow/start.sh --headless` 采集即可，无需加开 GUI。**
+
 ## 1. 启动与展开面板
 
 保持原来的 Gazebo、UE、gNB、核心网、RCC 环境运行。**已经在导航或建图时，不要为了打开监视器重新执行 launch.sh 或 mapping.sh。**
@@ -33,6 +35,8 @@ cd /home/bing6866/work/bing_work/robosim5g
 “已部署”表示库与配置已经写入容器，不表示当前已经打开的 GUI 已加载插件。加载成功后，三维视图左上方的普通工具栏下方会出现深色“网络监视”按钮栏；没有这条栏时，按下方的 `--open-gui` 方法打开新 GUI。
 
 **当前窗口没有按钮时，另开宿主机终端执行：**
+
+前提是原 Gazebo 世界已加载完成。2026-11-09 发现旧 UE 插件在 server 初始化中同步构建 `ue_amr`，缓存未命中时会长时间下载/编译，GUI 此时可能无响应。2026-11-11 已将本机插件改为默认复用已有 `ue_amr:latest`，仅镜像缺失时构建；检测或构建失败则不启动 UE。若旧版或主动构建仍在运行，先用 `docker logs -f --tail 40 simulation` 观察进度；未完成前加开 GUI 不能解除阻塞。修改 UE 业务代码后需要明确更新镜像；强制重建策略 `ROBOSIM_UE_BUILD_POLICY=always` 读取的是 Gazebo server 环境，宿主机导出不会被当前 Compose 自动转发。
 
 ```bash
 cd /home/bing6866/work/bing_work/robosim5g

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Unified launch script for RoboSim5G containerized demo
-# Usage: ROBOT_APP=navigation|mapping ROBOT_MODEL=agv|turtlebot3 CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
+# Usage: ROBOT_APP=navigation|mapping SLAM_LOCATION=ue|rcc ROBOT_MODEL=agv|turtlebot3 CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
 #
 # When CORE_NETWORK=external the script skips launching any local core network
 # containers. Configuration is read from external.env (in this directory) or
@@ -11,9 +11,12 @@ set -e
 CORE_NETWORK=${CORE_NETWORK:-oai}
 ROBOT_MODEL=${ROBOT_MODEL:-agv}
 ROBOT_APP=${ROBOT_APP:-navigation}
+SLAM_LOCATION=${SLAM_LOCATION:-ue}
 REPO_ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEMO_DIR=$(cd "$(dirname "$0")" && pwd)
 CN_DIR="$REPO_ROOT/core_network_setup/$CORE_NETWORK"
+source "$DEMO_DIR/check_runtime.sh"
+check_gpu_runtime
 
 # Validate CORE_NETWORK
 if [[ ! "$CORE_NETWORK" =~ ^(oai|free5gc|open5gs|external)$ ]]; then
@@ -29,6 +32,7 @@ if [[ ! "$ROBOT_APP" =~ ^(navigation|mapping)$ ]]; then
     echo "ERROR: ROBOT_APP must be navigation or mapping (got: $ROBOT_APP)"
     exit 1
 fi
+check_slam_location
 mkdir -p "$DEMO_DIR/maps"
 
 echo "=== Starting RoboSim5G containerized demo with $CORE_NETWORK core network ==="
@@ -81,6 +85,7 @@ esac
 export CORE_NETWORK
 export ROBOT_MODEL
 export ROBOT_APP
+export SLAM_LOCATION
 export MAP_FILE=${MAP_FILE:-}
 export DEMO_PROJECT_PATH="$DEMO_DIR"
 export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-10}
@@ -89,7 +94,7 @@ export IGN_GAZEBO_SYSTEM_PLUGIN_PATH=~/workspace/install/lib
 export ROS_DISCOVERY_SERVER="192.168.70.159:11811"
 export GNB_NAME_FOR_BUTTON=${GNB_NAME_FOR_BUTTON:-"gNB1"}
 export UE_NAME_FOR_BUTTON=${UE_NAME_FOR_BUTTON:-"ue_turtlebot"}
-export GPU_RUNTIME=${GPU_RUNTIME:-"nvidia"}
+export GPU_RUNTIME=${GPU_RUNTIME:-runc}
 export NAME_ROBOT_1=${NAME_ROBOT_1:-"ue_turtlebot"}
 
 # 1. Start the core network (skipped for external)

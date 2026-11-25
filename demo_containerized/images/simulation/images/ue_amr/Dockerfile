@@ -5,6 +5,7 @@ ARG ROBOT_PROJECT_NAME ROS_DISCOVERY_SERVER
 # Set environment variables for ROS 2 installation
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ROS_DISTRO=humble
+LABEL org.robosim5g.slam-location-selector="1"
 
 # Update package list and install dependencies
 RUN apt-get update && \
@@ -70,6 +71,7 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
 # Navigation bringup normally installs this already. Declare the mapping runtime explicitly.
 RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node || \
     (apt-get update && apt-get install -y ros-humble-slam-toolbox && rm -rf /var/lib/apt/lists/*)
+RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
 # Source the ROS setup file
 RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
 RUN echo "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp" >> ~/.bashrc

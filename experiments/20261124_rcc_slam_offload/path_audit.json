@@ -1,0 +1,354 @@
+{
+  "status": "passed",
+  "scope": "Matched complete ROS sample bytes across the supplied capture points and window",
+  "limitations": [
+    "IPv4 fragments are excluded and reported",
+    "Capture coverage and kernel drops require tcpdump logs",
+    "Endpoint topic association relies on supplied publisher GUIDs",
+    "Matched samples demonstrate the observed path; inspect non-TUN captures for direct-DDS bypass"
+  ],
+  "captures": {
+    "tun": {
+      "path": "captures/ue_tun.pcap",
+      "first_packet_ns": 1795509780833001000,
+      "last_packet_ns": 1795509826839348000,
+      "statistics": {
+        "packets": 261261
+      },
+      "rtps_writers": {
+        "010f6cd3c00032e20000000000000103": 15,
+        "4453005f4550524f53494d41000003c2": 67,
+        "4453005f4550524f53494d41000004c2": 132,
+        "010f6cd31b007ea50000010000001803": 2245,
+        "010fcb073f00369d0000000000001703": 70748,
+        "010fcb073f00369d0000000000001603": 167520,
+        "010fcb0741001f0e0000000000000103": 3,
+        "010fcb073f00369d0000000000000103": 3,
+        "010fcb074300bbe80000000000000103": 3,
+        "010fcb073f00369d0000000000001503": 5174,
+        "010fbba82400ff290000000000001303": 707,
+        "010fcb0741001f0e0000000000001303": 2319,
+        "010fcb0741001f0e00000000000100c2": 15,
+        "010fcb073f00369d00000000000100c2": 15,
+        "4453005f4550524f53494d41000100c2": 118,
+        "010fcb074300bbe800000000000100c2": 15,
+        "010f6cd3d500bec70000000000000103": 33,
+        "010fcb07b1002a2f00000000000100c2": 6,
+        "010fcb07b200e38b00000000000100c2": 19,
+        "010fcb07b1002a2f00000000000004c2": 2,
+        "010fcb07b1002a2f00000000000003c2": 3,
+        "010fbba82400ff290000000000000103": 2,
+        "010f6cd31b007ea50000010000000103": 2,
+        "010f6cd31d00a25f0000000000000103": 2,
+        "010f6cd32a00ba320000000000000103": 2,
+        "010fbba84b001c0c0000000000000103": 2,
+        "010fcb07b1002a2f0000000000000103": 39,
+        "010fcb07b200e38b00000000000003c2": 3,
+        "010fcb07b200e38b00000000000004c2": 1,
+        "010fcb07b200e38b0000000000000103": 8,
+        "010fcb073f00369d0000000000001403": 1302,
+        "010fcb074300bbe80000000000001103": 671,
+        "010f6cd3f400bade0000000000000103": 5,
+        "010f6cd3f400bade0000000000001703": 612
+      },
+      "complete_target_samples": 2048,
+      "target_data_observations": {
+        "odom_tf": 5174,
+        "scan": 2319
+      },
+      "incomplete_fragmented_samples": 0
+    },
+    "n3": {
+      "path": "captures/gnb_gtpu.pcap",
+      "first_packet_ns": 1795509781136208000,
+      "last_packet_ns": 1795509827019288000,
+      "statistics": {
+        "packets": 261094,
+        "gtpu_user_packets": 256759
+      },
+      "rtps_writers": {
+        "010fcb073f00369d0000000000001703": 70906,
+        "010fcb073f00369d0000000000001603": 167907,
+        "010f6cd3c00032e20000000000000103": 15,
+        "4453005f4550524f53494d41000003c2": 67,
+        "4453005f4550524f53494d41000004c2": 132,
+        "010f6cd31b007ea50000010000001803": 2250,
+        "010fcb0741001f0e0000000000000103": 3,
+        "010fcb073f00369d0000000000000103": 3,
+        "010fcb074300bbe80000000000000103": 3,
+        "010fcb073f00369d0000000000001503": 5183,
+        "010fbba82400ff290000000000001303": 709,
+        "010fcb0741001f0e0000000000001303": 2328,
+        "010fcb0741001f0e00000000000100c2": 15,
+        "010fcb073f00369d00000000000100c2": 15,
+        "4453005f4550524f53494d41000100c2": 118,
+        "010fcb074300bbe800000000000100c2": 15,
+        "010f6cd3d500bec70000000000000103": 33,
+        "010fcb07b1002a2f00000000000100c2": 6,
+        "010fcb07b200e38b00000000000100c2": 19,
+        "010fcb07b1002a2f00000000000004c2": 2,
+        "010fcb07b1002a2f00000000000003c2": 3,
+        "010fbba82400ff290000000000000103": 2,
+        "010f6cd31b007ea50000010000000103": 2,
+        "010f6cd31d00a25f0000000000000103": 2,
+        "010f6cd32a00ba320000000000000103": 2,
+        "010fbba84b001c0c0000000000000103": 2,
+        "010fcb07b1002a2f0000000000000103": 39,
+        "010fcb07b200e38b00000000000003c2": 3,
+        "010fcb07b200e38b00000000000004c2": 1,
+        "010fcb07b200e38b0000000000000103": 8,
+        "010fcb073f00369d0000000000001403": 1305,
+        "010fcb074300bbe80000000000001103": 672,
+        "010f6cd3f400bade0000000000000103": 5,
+        "010f6cd3f400bade0000000000001703": 614
+      },
+      "complete_target_samples": 2052,
+      "target_data_observations": {
+        "odom_tf": 5183,
+        "scan": 2328
+      },
+      "incomplete_fragmented_samples": 0
+    },
+    "rcc": {
+      "path": "captures/rcc.pcap",
+      "first_packet_ns": 1795509781437535000,
+      "last_packet_ns": 1795509827002773000,
+      "statistics": {
+        "packets": 122107,
+        "ipv4_fragments_excluded": 16
+      },
+      "rtps_writers": {
+        "010fcb073f00369d0000000000001603": 97003,
+        "010f6cd3c00032e200000000000004c2": 1,
+        "010f6cd3c00032e20000000000000103": 35,
+        "4453005f4550524f53494d41000100c2": 122,
+        "4453005f4550524f53494d41000003c2": 672,
+        "4453005f4550524f53494d41000004c2": 889,
+        "010f6cd31b007ea50000010000001803": 2250,
+        "010fbba84b001c0c0000000000000103": 3,
+        "010fbba82400ff290000000000000103": 3,
+        "010fcb0741001f0e0000000000000103": 3,
+        "010fcb073f00369d0000000000000103": 3,
+        "010fcb074300bbe80000000000000103": 3,
+        "010fcb073f00369d0000000000001503": 5183,
+        "010fbba82400ff290000000000001303": 2073,
+        "010fcb0741001f0e0000000000001303": 2328,
+        "010f6cd3d500bec700000000000100c2": 6,
+        "010f6cd31b007ea500000100000100c2": 15,
+        "010f6cd31d00a25f00000000000100c2": 15,
+        "010f6cd32a00ba3200000000000100c2": 15,
+        "010f6cd3d500bec70000000000000103": 77,
+        "010f6cd31b007ea50000010000000103": 2,
+        "010f6cd31d00a25f0000000000000103": 2,
+        "010f6cd32a00ba320000000000000103": 2,
+        "010fcb07b1002a2f0000000000000103": 19,
+        "010fcb07b200e38b0000000000000103": 4,
+        "010f6cd3f400bade00000000000100c2": 17,
+        "010fcb073f00369d0000000000001403": 1305,
+        "010fbba82400ff290000000000001403": 1,
+        "010fcb074300bbe80000000000001103": 672,
+        "010f6cd3f400bade0000000000000103": 9,
+        "010f6cd3f400bade0000000000001703": 614
+      },
+      "complete_target_samples": 2052,
+      "target_data_observations": {
+        "odom_tf": 5183,
+        "scan": 2328
+      },
+      "incomplete_fragmented_samples": 0
+    }
+  },
+  "topics": {
+    "scan": {
+      "status": "passed",
+      "writer_guid": "010fcb0741001f0e0000000000001303",
+      "complete_semantically_valid_samples": {
+        "tun": 279,
+        "n3": 280,
+        "rcc": 280
+      },
+      "common_samples_with_identical_sha256": 279,
+      "common_sequence_hash_conflicts": [],
+      "decode_errors": {},
+      "examples": [
+        {
+          "writer_sequence": 110,
+          "stamp_ns": 15200000000,
+          "frame": "base_scan",
+          "range_bins": 720,
+          "finite_valid_ranges": 499,
+          "sha256": "a4171730e2f9e339fa91e291989cee349ed8aea1908494d5002b997e6087429d",
+          "capture_ns": 1795509782142437000,
+          "capture_ns_by_point": {
+            "tun": 1795509782142437000,
+            "n3": 1795509782146092000,
+            "rcc": 1795509782146235000
+          }
+        },
+        {
+          "writer_sequence": 111,
+          "stamp_ns": 15400000000,
+          "frame": "base_scan",
+          "range_bins": 720,
+          "finite_valid_ranges": 499,
+          "sha256": "4364721090fc4069668769a862899b2fd88892a43255385f1e8a25ba1c6be39b",
+          "capture_ns": 1795509782386967000,
+          "capture_ns_by_point": {
+            "tun": 1795509782386967000,
+            "n3": 1795509782394984000,
+            "rcc": 1795509782395053000
+          }
+        },
+        {
+          "writer_sequence": 112,
+          "stamp_ns": 15600000000,
+          "frame": "base_scan",
+          "range_bins": 720,
+          "finite_valid_ranges": 499,
+          "sha256": "4f39418fffeed3c63e2d35a1cf4f03b2449e15f683d6f7c989a9dac58c74e9c9",
+          "capture_ns": 1795509782624172000,
+          "capture_ns_by_point": {
+            "tun": 1795509782624172000,
+            "n3": 1795509782628605000,
+            "rcc": 1795509782628641000
+          }
+        },
+        {
+          "writer_sequence": 113,
+          "stamp_ns": 15700000000,
+          "frame": "base_scan",
+          "range_bins": 720,
+          "finite_valid_ranges": 499,
+          "sha256": "ef08fced4f7e0ea9e85636e32888ae179dc2a3b1ac8f76bea0f63ad6d473eb55",
+          "capture_ns": 1795509782743027000,
+          "capture_ns_by_point": {
+            "tun": 1795509782743027000,
+            "n3": 1795509782748172000,
+            "rcc": 1795509782748623000
+          }
+        },
+        {
+          "writer_sequence": 114,
+          "stamp_ns": 15800000000,
+          "frame": "base_scan",
+          "range_bins": 720,
+          "finite_valid_ranges": 499,
+          "sha256": "66c60467588635b21accdfdd9905c08c52b71dbf1d0dab82869c8198f053863b",
+          "capture_ns": 1795509782865625000,
+          "capture_ns_by_point": {
+            "tun": 1795509782865625000,
+            "n3": 1795509782871414000,
+            "rcc": 1795509782871553000
+          }
+        }
+      ]
+    },
+    "odom_tf": {
+      "status": "passed",
+      "writer_guid": "010fcb073f00369d0000000000001503",
+      "complete_semantically_valid_samples": {
+        "tun": 1769,
+        "n3": 1772,
+        "rcc": 1772
+      },
+      "common_samples_with_identical_sha256": 1769,
+      "common_sequence_hash_conflicts": [],
+      "decode_errors": {},
+      "examples": [
+        {
+          "writer_sequence": 670,
+          "stamp_ns": 15120000000,
+          "frame": "odom",
+          "child": "base_footprint",
+          "sha256": "f35ac814abd3b73c2325c50f1a5763a331cbe44f4d9fded161d2790fb9f79c70",
+          "capture_ns": 1795509781982368000,
+          "capture_ns_by_point": {
+            "tun": 1795509781982368000,
+            "n3": 1795509781988604000,
+            "rcc": 1795509781988695000
+          }
+        },
+        {
+          "writer_sequence": 671,
+          "stamp_ns": 15140000000,
+          "frame": "odom",
+          "child": "base_footprint",
+          "sha256": "fff3a877e855736dceacc8e0c2d7bba62ff9210dd80dd1aa56976320a1b0e11c",
+          "capture_ns": 1795509782027646000,
+          "capture_ns_by_point": {
+            "tun": 1795509782027646000,
+            "n3": 1795509782030481000,
+            "rcc": 1795509782030650000
+          }
+        },
+        {
+          "writer_sequence": 672,
+          "stamp_ns": 15160000000,
+          "frame": "odom",
+          "child": "base_footprint",
+          "sha256": "79f2bfdff62a2296fb50de65786042efd15739dda4907626b73ae1222685bdc4",
+          "capture_ns": 1795509782052343000,
+          "capture_ns_by_point": {
+            "tun": 1795509782052343000,
+            "n3": 1795509782059509000,
+            "rcc": 1795509782059596000
+          }
+        },
+        {
+          "writer_sequence": 673,
+          "stamp_ns": 15180000000,
+          "frame": "odom",
+          "child": "base_footprint",
+          "sha256": "69c3b28624e9129cc30abb3ce74cbcee8728d7e50017ef2a987cd2b311ac32e2",
+          "capture_ns": 1795509782084009000,
+          "capture_ns_by_point": {
+            "tun": 1795509782084009000,
+            "n3": 1795509782089510000,
+            "rcc": 1795509782089558000
+          }
+        },
+        {
+          "writer_sequence": 674,
+          "stamp_ns": 15200000000,
+          "frame": "odom",
+          "child": "base_footprint",
+          "sha256": "42d43beb3920d2b8add9d95e319c3189b617ad3f7a04f42416a4b9f99d6b1487",
+          "capture_ns": 1795509782112424000,
+          "capture_ns_by_point": {
+            "tun": 1795509782112424000,
+            "n3": 1795509782117994000,
+            "rcc": 1795509782118207000
+          }
+        }
+      ]
+    }
+  },
+  "bypass_captures": [
+    {
+      "path": "captures/ue_direct_eth0.pcap",
+      "first_packet_ns": 1795509792351824000,
+      "last_packet_ns": 1795509824352181000,
+      "statistics": {
+        "packets": 2
+      },
+      "rtps_writers": {},
+      "complete_target_samples": 0,
+      "target_data_observations": {},
+      "incomplete_fragmented_samples": 0,
+      "target_direct_data_observations": 0
+    },
+    {
+      "path": "captures/ue_direct_eth1.pcap",
+      "first_packet_ns": 1795509782152390000,
+      "last_packet_ns": 1795509826593646000,
+      "statistics": {
+        "packets": 3872
+      },
+      "rtps_writers": {},
+      "complete_target_samples": 0,
+      "target_data_observations": {},
+      "incomplete_fragmented_samples": 0,
+      "target_direct_data_observations": 0
+    }
+  ]
+}

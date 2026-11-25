@@ -1,22 +1,23 @@
 #!/usr/bin/env bash
-# Start manual SLAM, drive from RCC, save a 5G-received map, or navigate on it.
+# Start manual SLAM, drive from RCC, save the map, or navigate on it.
 set -euo pipefail
 DEMO_DIR=$(cd -- "$(dirname -- "$0")" && pwd)
 UE_CONTAINER=${NAME_ROBOT_1:-ue_turtlebot}
 GNB_CONTAINER=${MAPPING_GNB_CONTAINER:-oai-gNB1}
 MAPS_DIR="$DEMO_DIR/maps"
+source "$DEMO_DIR/check_runtime.sh"
 
 usage() {
     cat <<'HELP'
-Usage: ./mapping.sh start | fast | precise | perf | teleop [--speed MPS] [--turn RADPS] | status | save NAME | navigation [NAME]
-  start              Open UE SLAM + RCC mapping RViz using the existing 5G setup.
+Usage: ./mapping.sh start [ue|rcc] | fast | precise | perf | teleop [--speed MPS] [--turn RADPS] | status | save NAME | navigation [NAME]
+  start [ue|rcc]     Run SLAM on UE (default) or RCC, with mapping RViz on RCC.
   fast               Set the running AGV mapping world's physics step to 4 ms.
   precise            Restore the running AGV mapping world's original 1 ms step.
   perf               Read-only 15 wall-second speed / scan / map observation.
   teleop             Hold W/S/A/D to move; release to stop, SPACE to stop, Q to quit.
                      Defaults: --speed 0.20 --turn 0.35; limits: 0.20 m/s, 0.50 rad/s.
   status             Show mode, map metadata and actual lidar range health at RCC.
-  save NAME          Save /map received at RCC to maps/NAME.yaml and maps/NAME.pgm.
+  save NAME          Save /map at RCC to maps/NAME.yaml and maps/NAME.pgm.
   navigation [NAME]  Start normal navigation; use saved NAME if supplied.
 Optional environment: CORE_NETWORK=oai ROBOT_MODEL=agv GPU_RUNTIME=runc
 Start/navigation restart the app and radio; local OAI sessions are reset too.
@@ -88,6 +89,8 @@ set_mapping_step() {
 }
 
 restart_application() {
+    check_gpu_runtime
+    check_slam_location
     # The demo gNB can retain an old RFsim/NGAP context when only UE is recreated.
     # Stop the current app and RAN together; the existing Gazebo plugins start them
     # again with the selected mode. Saved maps and subscriber database persist.
@@ -121,8 +124,9 @@ restart_application() {
 
 case "${1:-help}" in
     start)
-        mkdir -p "$MAPS_DIR"
+        [[ $# -le 2 ]] || { usage; exit 2; }
         export ROBOT_APP=mapping
+        export SLAM_LOCATION=${2:-${SLAM_LOCATION:-ue}}
         unset MAP_FILE
         restart_application
         exec "$DEMO_DIR/launch.sh"
@@ -138,10 +142,16 @@ case "${1:-help}" in
     perf)
         [[ $# == 1 ]] || { usage; exit 2; }
         require_mapping
-        # Observe only; this tool never publishes a velocity command.
+        # Observe on the SLAM host so the probe doesn't pull RCC maps back to UE.
+        observer="$UE_CONTAINER"
+        ros_observer=ros_ue
+        if [[ "$(docker exec rcc printenv SLAM_LOCATION)" == rcc ]]; then
+            observer=rcc
+            ros_observer=ros_rcc
+        fi
         docker cp "$DEMO_DIR/../tools/agv/observe_mapping_speed.py" \
-            "$UE_CONTAINER:/tmp/robosim_observe_mapping_speed.py"
-        ros_ue python3 /tmp/robosim_observe_mapping_speed.py --seconds 15
+            "$observer:/tmp/robosim_observe_mapping_speed.py"
+        "$ros_observer" python3 /tmp/robosim_observe_mapping_speed.py --seconds 15
         ;;
     teleop)
         require_mapping
@@ -160,6 +170,12 @@ case "${1:-help}" in
         ;;
     status)
         docker exec "$UE_CONTAINER" sh -c 'printf "UE application: %s\n" "$ROBOT_APP"; ip route get 192.168.70.151 from 10.0.0.2'
+        docker exec rcc sh -c '
+            printf "RCC application: %s\n" "$ROBOT_APP"
+            if [ "$ROBOT_APP" = mapping ]; then
+                printf "Configured SLAM location: %s\n" "${SLAM_LOCATION:-ue}"
+            fi
+        '
         ros_rcc timeout 20s ros2 topic echo /map nav_msgs/msg/OccupancyGrid \
             --once --field info --qos-reliability reliable --qos-durability transient_local
         ros_rcc python3 -c '
@@ -206,7 +222,7 @@ raise SystemExit(0 if healthy else 1)
                 exit 2
             fi
         done
-        # Runs at RCC: this save operation subscribes to UE /map across the current DDS/5G path.
+        # /map is available at RCC in both placements.
         # PGM unknown pixels are 205/255; free_thresh=0.196 keeps them unknown when reloaded.
         ros_rcc ros2 run nav2_map_server map_saver_cli -f "/maps/$2" \
             --ros-args -p use_sim_time:=true -p save_map_timeout:=30.0 \
@@ -219,6 +235,7 @@ raise SystemExit(0 if healthy else 1)
     navigation)
         [[ $# -le 2 ]] || { usage; exit 2; }
         export ROBOT_APP=navigation
+        export SLAM_LOCATION=ue
         unset MAP_FILE
         if [[ $# == 2 ]]; then
             valid_name "$2"

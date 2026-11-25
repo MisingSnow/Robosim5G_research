@@ -1,5 +1,13 @@
+x-logging: &bounded-logging
+    driver: json-file
+    options:
+        max-size: "50m"
+        max-file: "3"
+        compress: "true"
+
 services:
     gNB :
+        logging: *bounded-logging
         image: oaisoftwarealliance/oai-gnb:2026.w04
         privileged: true
         container_name : oai-gNB1

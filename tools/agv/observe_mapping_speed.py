@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only wall/simulation speed and mapping health sample, run inside UE."""
+"""Read-only wall/simulation speed and mapping health sample on the SLAM host."""
 import argparse
 from collections import Counter
 import json

@@ -1,0 +1,256 @@
+{
+  "placement": "rcc",
+  "git_pre_offload_stash": "0c3c3d827a214da70601cf1d4be8a26d3a82b9a9",
+  "pre_offload_image_backup_tags": {
+    "simulation": "simulation:before-agv-20261124T083729Z",
+    "ue_amr": "ue_amr:before-agv-20261124T083729Z",
+    "rcc": "rcc:before-agv-20261124T083729Z"
+  },
+  "images": {
+    "simulation": "sha256:52b832cca657af0027eee63b0a9cb033aab1c2641115ff394a070dee61de131d",
+    "ue_turtlebot": "sha256:e46adfd3a493d277a102572c8c35f2048aa1a590b91a27da2b1b5385f1bcb847",
+    "rcc": "sha256:a76d483db6f235585b81226ec2aa0aa327dce8d28fcf7ef193231f989ed1f3a2"
+  },
+  "processes": {
+    "rcc": [
+      "tail",
+      "ros2",
+      "async_slam_tool",
+      "rviz2",
+      "python3"
+    ],
+    "ue_turtlebot": [
+      "tail",
+      "nr-uesoftmodem",
+      "nr-uesoftmodem",
+      "ros2",
+      "ros2",
+      "parameter_bridg",
+      "pointcloud_to_l",
+      "python3",
+      "python3"
+    ]
+  },
+  "topic_graph_and_scan_time_tf": {
+    "scan_frames": 79,
+    "tested_scan_timestamps": 71,
+    "scan_time_odom_lookup_available": 71,
+    "samples": {
+      "odom_tf": 486,
+      "map": 6
+    },
+    "scan_publishers": {
+      "pointcloud_to_laserscan": "010fcb0741001f0e0000000000001303"
+    },
+    "tf_publishers": {
+      "slam_toolbox": "010f6cd31b007ea50000010000002803",
+      "robot_state_publisher": "010fbba82400ff290000000000001303",
+      "ros_gz_bridge": "010fcb073f00369d0000000000001503"
+    },
+    "map_publishers": {
+      "slam_toolbox": "010f6cd31b007ea50000010000001a03"
+    },
+    "map_subscribers": [
+      "rcc_offloaded_slam_probe",
+      "rviz2",
+      "slam_toolbox"
+    ]
+  },
+  "motion_and_map": {
+    "status": "passed",
+    "checks": [
+      "rcc_receives_generated_map_scan_odom_and_map_tf",
+      "rcc_command_forwarded_by_ue",
+      "ue_watchdog_stops_after_rcc_silence",
+      "agv_moved_and_slam_map_changed",
+      "full_turn_keeps_valid_lidar_and_updates_slam_map"
+    ],
+    "drive_requested": true,
+    "turn_requested_rad": 6.283185307179586,
+    "initial": {
+      "map": {
+        "frame": "map",
+        "width": 275,
+        "height": 288,
+        "resolution": 0.05000000074505806,
+        "known_cells": 25650,
+        "occupied_cells": 608,
+        "sha256": "fba72264c6a03da8a4326b6ef66077f01cf6d47b3b693b454a34d0fedd423a8e"
+      },
+      "odom": {
+        "x": 9.79798689341981e-13,
+        "y": -2.9179828359365403e-09
+      },
+      "map_base": {
+        "x": 9.786313000919746e-13,
+        "y": -2.917983278873415e-09
+      },
+      "clock_ns": 24902000000
+    },
+    "drive_sim_seconds": 3.0,
+    "drive_wall_seconds": 3.697121733999893,
+    "watchdog_observed_zero_after_wall_s": 0.7524941540000327,
+    "motion_m": 0.3474134974270565,
+    "turn_measured_rad": 6.286868697175031,
+    "turn_scan_frames": 189,
+    "turn_scan_valid_rays_min": 491,
+    "final": {
+      "map": {
+        "frame": "map",
+        "width": 275,
+        "height": 324,
+        "resolution": 0.05000000074505806,
+        "known_cells": 39057,
+        "occupied_cells": 1020,
+        "sha256": "2fa264289e18cf8aae0981c7a8ef5ca19d7a4569f9a1b3383b9f69a0b5991b2d"
+      },
+      "odom": {
+        "x": 0.3482220312784772,
+        "y": 2.808383858748247e-05
+      },
+      "map_base": {
+        "x": 0.3482220312299524,
+        "y": 2.808276483151609e-05
+      },
+      "clock_ns": 52424000000
+    },
+    "topic_counts": {
+      "map": 19,
+      "scan": 227,
+      "odom": 1399,
+      "cmd": 720
+    },
+    "scan_valid_rays_min": 491,
+    "scan_valid_rays_max": 525
+  },
+  "saved_map_reload": {
+    "status": "passed",
+    "yaml": "/maps/rcc_offload_check_20261124.yaml",
+    "frame": "map",
+    "width": 275,
+    "height": 324,
+    "resolution": 0.05000000074505806,
+    "known_cells": 39099,
+    "occupied_cells": 997,
+    "unknown_cells": 50001,
+    "lifecycle": "active"
+  },
+  "rcc_perf_observation": {
+    "wall_seconds": 15.00855595500002,
+    "clock_sample_wall_seconds": 14.056733608000059,
+    "sim_seconds": 11.921000000000006,
+    "real_time_factor": 0.8480633077669943,
+    "clock_min_step_sim_seconds": 0.001,
+    "counts": {
+      "map": 8,
+      "clock": 3674,
+      "odom": 596,
+      "scan": 101,
+      "forwarded": 281
+    },
+    "latest": {
+      "odom": {
+        "linear_x": 0.0,
+        "angular_z": 0.0
+      },
+      "forwarded": {
+        "linear_x": 0.0,
+        "angular_z": 0.0
+      }
+    },
+    "final_data_age_wall_s": {
+      "map": 0.6971106139999392,
+      "clock": 0.0003504109999994398,
+      "odom": 0.016652039000064178,
+      "scan": 0.016260450000118,
+      "forwarded": 0.04330892500001937
+    },
+    "max_interarrival_gap_wall_s": {
+      "clock": 0.02560884900003657,
+      "odom": 0.04667169100002866,
+      "forwarded": 0.05872766800007412,
+      "scan": 0.3594917320001514,
+      "map": 2.0162658700000975
+    },
+    "scan_valid_bins_min": 502,
+    "scan_valid_bins_max": 502,
+    "map_known_cells_first": 39099,
+    "map_known_cells_last": 39108,
+    "odom_linear_abs_max": 0.0,
+    "odom_angular_abs_max": 0.0,
+    "first_pose": {
+      "x": 0.3482220313174804,
+      "y": 2.8084699532577173e-05
+    },
+    "last_pose": {
+      "x": 0.3482220313174804,
+      "y": 2.8084699532577173e-05
+    }
+  },
+  "capture_window": {
+    "start": "2026-11-24T16:43:01.931+08:00",
+    "end": "2026-11-24T16:43:46.932+08:00",
+    "start_wall_ns": 1795509781931934579,
+    "end_wall_ns": 1795509826932407608,
+    "routes": {
+      "ue_to_rcc_source_pdu": {
+        "dst": "192.168.70.151",
+        "from": "10.0.0.2",
+        "dev": "oaitun_ue1",
+        "table": "9999",
+        "flags": [],
+        "uid": 0,
+        "cache": []
+      },
+      "gnb_to_upf": {
+        "dst": "192.168.70.134",
+        "dev": "eth0",
+        "prefsrc": "192.168.70.160",
+        "flags": [],
+        "uid": 0,
+        "cache": []
+      },
+      "rcc_to_ue": {
+        "dst": "10.0.0.2",
+        "gateway": "192.168.70.134",
+        "dev": "eth0",
+        "prefsrc": "192.168.70.151",
+        "flags": [],
+        "uid": 0,
+        "cache": []
+      }
+    }
+  },
+  "raw_captures": {
+    "captures/ue_tun.pcap": {
+      "bytes": 44087188,
+      "sha256": "05834c1043dc78abadfb7bf27c9704d795a49cb4d92174ce317886eb9a07dddf",
+      "interface": "oaitun_ue1",
+      "kernel_dropped": 0
+    },
+    "captures/gnb_gtpu.pcap": {
+      "bytes": 59200488,
+      "sha256": "f938551b9e3b609402e96e6e79de96be04bb755adaff2f2ff60749cac11e8664",
+      "interface": "eth0",
+      "kernel_dropped": 0
+    },
+    "captures/rcc.pcap": {
+      "bytes": 21637060,
+      "sha256": "d3385e805ea10419ad1e5fa7c95b59272ffe56ddb146e5b55b4dae1c2b95b298",
+      "interface": "eth0",
+      "kernel_dropped": 0
+    },
+    "captures/ue_direct_eth0.pcap": {
+      "bytes": 270,
+      "sha256": "c8b008a9796201a4d8ad64506a64b1b094d693c560be4554f749be8ed025598e",
+      "interface": "eth0",
+      "kernel_dropped": 0
+    },
+    "captures/ue_direct_eth1.pcap": {
+      "bytes": 1178820,
+      "sha256": "c294b45c8c8c55609c1e4c6e53f0fd60e0102ed6370055048361dadaf45179cf",
+      "interface": "eth1",
+      "kernel_dropped": 0
+    }
+  }
+}

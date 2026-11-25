@@ -1,5 +1,13 @@
+x-logging: &bounded-logging
+    driver: json-file
+    options:
+        max-size: "50m"
+        max-file: "3"
+        compress: "true"
+
 services:
     robot_1:
+        logging: *bounded-logging
         image: ue_amr
         privileged: true
         container_name: ${NAME_ROBOT_1}
@@ -9,6 +17,7 @@ services:
             IGN_PARTITION: ${IGN_PARTITION}
             ROBOT_MODEL: ${ROBOT_MODEL:-agv}
             ROBOT_APP: ${ROBOT_APP:-navigation}
+            SLAM_LOCATION: ${SLAM_LOCATION:-ue}
             MAP_FILE: ${MAP_FILE:-}
         networks:
             public_net:
@@ -28,7 +37,7 @@ services:
                 export IGN_IP=192.168.73.150
                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
                 /opt/oai-nr-ue/bin/nr-uesoftmodem -O /opt/oai-nr-ue/etc/nr-ue.yaml -E --rfsim -r 106 --numerology 1 -C ${UE_CARRIER_FREQ:-3619200000} --rfsimulator.serveraddr ${IP_GNB} --log_config.global_log_options level,nocolor,time &
-                ./wait_for_ue_connected.sh
+                bash /app/wait_for_ue_connected.sh || exit 1
                 (
                 ros2 launch ${ROBOT_PACKAGE_NAME_1} ${ROS_GZ_BRIDGE_NAME_1}
                 ) &
@@ -46,6 +55,7 @@ services:
             retries: 5
 
     rcc:
+        logging: *bounded-logging
         image: rcc
         privileged: true
         container_name: rcc
@@ -54,6 +64,7 @@ services:
             - QT_X11_NO_MITSHM=1
             - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
             - ROBOT_APP=${ROBOT_APP:-navigation}
+            - SLAM_LOCATION=${SLAM_LOCATION:-ue}
             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
             - DRI_PRIME=${DRI_PRIME:-1}
             - NVIDIA_VISIBLE_DEVICES=all
@@ -89,6 +100,7 @@ services:
 
 
     dds_discovery_server:
+        logging: *bounded-logging
         image: dds_discovery_server
         privileged: true
         environment:
@@ -108,6 +120,7 @@ services:
                 fastdds discovery -i 0 -l 192.168.70.159 -p 11811
 
     simulation:
+        logging: *bounded-logging
         image: simulation
         privileged: true
         container_name: simulation
@@ -125,6 +138,7 @@ services:
             - CORE_NETWORK=${CORE_NETWORK:-oai}
             - ROBOT_MODEL=${ROBOT_MODEL:-agv}
             - ROBOT_APP=${ROBOT_APP:-navigation}
+            - SLAM_LOCATION=${SLAM_LOCATION:-ue}
             - MAP_FILE=${MAP_FILE:-}
             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
             - DRI_PRIME=${DRI_PRIME:-1}

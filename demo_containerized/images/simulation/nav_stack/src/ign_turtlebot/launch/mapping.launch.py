@@ -1,7 +1,7 @@
-"""On-UE asynchronous 2D SLAM and bounded remote manual drive.
+"""UE sensor preprocessing, selectable 2D SLAM and bounded remote drive.
 
 The Gazebo bridge provides 3D cloud (AGV mapping) or planar scan, plus odometry,
-clock and odom TF. AGV mapping projects the cloud locally before SLAM.
+clock and odom TF. AGV mapping projects the cloud locally before UE or RCC SLAM.
 Do not start AMCL, a static map server, or a static map-to-odom alongside this.
 """
 
@@ -11,7 +11,7 @@ from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
 from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration
+from launch.substitutions import LaunchConfiguration, PythonExpression
 from launch_ros.actions import Node
 
 
@@ -20,6 +20,8 @@ def generate_launch_description():
     slam = get_package_share_directory('slam_toolbox')
     return LaunchDescription([
         DeclareLaunchArgument('use_sim_time', default_value='true'),
+        DeclareLaunchArgument('slam_location', default_value=os.environ.get('SLAM_LOCATION', 'ue'),
+                              choices=['ue', 'rcc']),
         DeclareLaunchArgument('slam_params_file', default_value=os.path.join(package, 'params', 'slam_mapping.yaml')),
         DeclareLaunchArgument('cloud_mapping', default_value='true' if os.environ.get('ROBOT_MODEL', 'agv') == 'agv' else 'false'),
         DeclareLaunchArgument('cloud_scan_params_file', default_value=os.path.join(package, 'params', 'pointcloud_to_scan.yaml')),
@@ -32,6 +34,9 @@ def generate_launch_description():
              output='screen'),
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(os.path.join(slam, 'launch', 'online_async_launch.py')),
+            condition=IfCondition(PythonExpression([
+                "'", LaunchConfiguration('slam_location'), "' == 'ue'",
+            ])),
             launch_arguments={
                 'use_sim_time': LaunchConfiguration('use_sim_time'),
                 'slam_params_file': LaunchConfiguration('slam_params_file'),

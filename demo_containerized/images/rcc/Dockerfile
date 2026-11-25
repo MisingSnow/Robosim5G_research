@@ -4,6 +4,7 @@ FROM ubuntu:22.04
 # Set environment variables for ROS 2 installation
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ROS_DISTRO=humble
+LABEL org.robosim5g.slam-location-selector="1"
 
 RUN apt-get update && apt-get install -y curl gnupg2 lsb-release
 
@@ -26,7 +27,8 @@ RUN apt-get update && \
     libfoonathan-memory-dev \
     iputils-ping iproute2 \
     ros-humble-navigation2 \
-    ros-humble-nav2-bringup && \
+    ros-humble-nav2-bringup \
+    ros-humble-slam-toolbox && \
     rm -rf /var/lib/apt/lists/*
 
 
@@ -34,11 +36,15 @@ RUN apt-get update && \
 WORKDIR /app   
 # Build from demo_containerized/images so the CAD resources have one source.
 COPY rcc/rviz_rcc rviz_rcc
+COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
 COPY simulation/gazebo_launch/src/robosim_agv_description rviz_rcc/src/robosim_agv_description
 COPY rcc/dds.xml dds.xml
 RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
     cd /app/rviz_rcc && \
     colcon build"
+RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && \
+    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml && \
+    grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
 
 COPY rcc/wait_for_nav_stack.sh wait_for_nav_stack.sh
 RUN chmod +x /app/wait_for_nav_stack.sh

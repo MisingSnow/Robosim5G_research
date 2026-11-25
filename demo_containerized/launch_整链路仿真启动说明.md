@@ -1,5 +1,7 @@
 # `launch.sh` 整链路仿真启动说明
 
+本机日常命令统一看[日常使用速查](../docs/RoboSim5G_日常使用速查.md)。2026-11-09 起，`launch.sh` 和 `mapping.sh` 默认使用 `GPU_RUNTIME=runc`，并通过 `check_runtime.sh` 预检查 Docker 是否注册对应运行时；`mapping.sh` 在停止已有应用前完成这项检查。只有 Docker 已配置 NVIDIA 运行时时才显式设为 `nvidia`。
+
 新增建图入口：`GPU_RUNTIME=runc ./mapping.sh start`，从 RCC 用 `./mapping.sh teleop` 驱动，`./mapping.sh save warehouse_01` 保存地图，`GPU_RUNTIME=runc ./mapping.sh navigation warehouse_01` 切回导航。默认启动仍是导航。模式切换和持久地图目录见 [激光建图应用说明](../docs/RoboSim5G_激光建图应用_使用与通信链路.md)。
 
 ## 1. 结论：它能启动整个链路吗？
