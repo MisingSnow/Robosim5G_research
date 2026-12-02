@@ -2,9 +2,9 @@
 
 **当前状态为阶段①完成，阶段②待实施。** 已冻结单车基线、列出接口冲突，并筛选双车候选路线。[阶段①归档](../experiments/20261201_multirobot/stage1_baseline/result.md)
 
-在同一个 Gazebo 仓储世界中，两台同型号 AGV 共用一张已验证的地图和一套 OAI RFsim 网络。每台车通过自己的 UE 和 PDU 会话接入。同一个 RCC 为两车分别运行 AMCL 和 Nav2，独立下发目标、接收反馈并发送速度。一车断链时，该车按保护逻辑停稳，另一车完成原导航目标。断链车在链路恢复并收到新目标后重新起步。[导师讨论稿第 5、10 页](../../pre/组会汇报/中间归档/RoboSim5G_仓储AGV边缘建图与导航架构_导师讨论.pptx)
+在同一个 Gazebo 仓储世界中，两台同型号 AGV 共用一张已验证的地图和一套 OAI RFsim 网络。每台车通过自己的 UE 和 PDU 会话接入。同一个 RCC 为两车分别运行 AMCL 和 Nav2，独立下发目标、接收反馈并发送速度。一车断链时，该车按保护逻辑停稳，另一车完成原导航目标。断链车在链路恢复并收到新目标后重新起步。
 
-以已验收的单车 RCC 5G 导航、停车恢复和正式对照作为工程基线。本任务的运行验收限于 **N=2、已知地图、独立目标、低速仿真路段**，并回归 N=1。多车路线图中的规模曲线、联合建图和会车调度可在后续任务展开。[单车任务工作流](RoboSim5G_导航控制迁移至RCC_任务工作流.md) · [多机器人研究路线](RoboSim5G_多机器人批量仿真研究路线与PPT提纲.md) · [通用 Agent 工作流](RoboSim5G_Agent协作与组会汇报工作流.md)
+以已验收的单车 RCC 5G 导航、停车恢复和正式对照作为工程基线。本任务的运行验收限于 **N=2、已知地图、独立目标、低速仿真路段**，并回归 N=1。多车路线图中的规模曲线、联合建图和会车调度可在后续任务展开。[单车任务工作流](RoboSim5G_导航控制迁移至RCC_任务工作流.md) · [多机器人研究路线](RoboSim5G_多机器人批量仿真研究路线.md) · [通用 Agent 工作流](RoboSim5G_Agent工程与实验工作流.md)
 
 ## 1. 目标拓扑与接口
 
@@ -16,7 +16,7 @@
 | RViz | RCC 汇总两车 TF 供本机 RViz 同屏显示，保留动态 TF 原始时间戳，缓存两车完整静态外参供晚加入订阅者读取。汇总面与导航订阅隔离。RViz 中以 `map` 为固定坐标系，目标操作能明确选择车辆。 |
 | OAI 5G 与保护 | 共用一套 gNB、核心网和 RCC。每车分配独立 UE 服务、IMSI、配置和 PDU 会话，逐车记录实际地址。RCC 按车检查感知新鲜度和目标状态，UE 按本地单调时钟独立校验、限速及超时发零。本车 Bridge 的最终速度只有该车保护节点一个发布者。 |
 
-当前 Gazebo 启动、桥接和 UE Compose 按单实例配置。OAI UE 插件使用公共配置路径，双车实现时应明确由一个入口负责配置生成、启动、状态查询和停止，逐车核对配置挂载、仿真网络地址及 DDS 接口。现有导航保护的绝对话题、action 路径及 frame 校验按车配置，目标 UUID、指令顺序和超时状态各自维护。公共 `/clock` 作为仿真基础设施单列，其路径单独记录，5G 路径验收覆盖逐车导航业务。[Gazebo 启动](../demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/launch/gazebo_launch.launch.py) · [ROS/Gazebo 桥接](../demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/ros_gz_bridge.launch.py) · [UE Compose](../demo_containerized/oai/docker-compose-ue.yml) · [UE 插件](../phine-plugins/src/phine_plugins/src/UE_plugin.cc) · [导航保护](../demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py) · [多车 TF 讨论稿第 2–4 页](../../pre/组会汇报/中间归档/RoboSim5G_多车TF关系与RCC汇总_组会补充.pptx)
+当前 Gazebo 启动、桥接和 UE Compose 按单实例配置。OAI UE 插件使用公共配置路径，双车实现时应明确由一个入口负责配置生成、启动、状态查询和停止，逐车核对配置挂载、仿真网络地址及 DDS 接口。现有导航保护的绝对话题、action 路径及 frame 校验按车配置，目标 UUID、指令顺序和超时状态各自维护。公共 `/clock` 作为仿真基础设施单列，其路径单独记录，5G 路径验收覆盖逐车导航业务。[Gazebo 启动](../demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/launch/gazebo_launch.launch.py) · [ROS/Gazebo 桥接](../demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/ros_gz_bridge.launch.py) · [UE Compose](../demo_containerized/oai/docker-compose-ue.yml) · [UE 插件](../phine-plugins/src/phine_plugins/src/UE_plugin.cc) · [导航保护](../demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py)
 
 ## 2. 阶段顺序与验收
 
@@ -30,7 +30,6 @@
 | ④ 验收双 UE 接入和导航业务 | 先逐台建立会话，再让两台 UE 同时接入。用冻结工况在 RCC 向两车下达不同目标，采集正常导航时的两套实际感知上行和速度下行。 | 两台 UE 同时拥有有效且各自可追溯的 PDU 会话，两车并行到点。分别在该车 UE TUN、gNB N3 GTP-U、RCC 接收或发送端关联导航样本，同时核对普通 Docker 接口的对照抓包。保存会话记录、样本对应表、目标 UUID、轨迹及逐车 TF 核验。 |
 | ⑤ 试验单 UE 断链与恢复 | 设计独立低速试验轮，先验证故障操作只切断该 UE 的用户面，保留本车保护和桥接进程，再试跑 A、B 各自断链的工况。依据双车试采冻结断链、停车和恢复判据。 | 被测车从失去有效输入到发零、停稳及恢复均可追溯。另一车在断链窗口保有时钟、感知、定位和速度输入，并继续原 UUID 对应的目标。链路恢复后车辆保持停稳，确认旧目标已取消、锁定或结束后，才能发送新 UUID 并验证到点。保存过程记录与正式试验协议。 |
 | ⑥ 完成正式验收与复算 | 按冻结工况重复采集双车正常运行、仅 A 断链、仅 B 断链三组。逐轮核验数据完整性并复算，记录运行失败和无效采集。 | `protocol.md`、`result.md`、`summary.csv` 和原始记录能逐轮互相定位。按组回答正常双车能否到点、被测车能否停稳和恢复、另一车能否继续。未达判据的记录保留在结论中。 |
-| ⑦ 策划并制作组会汇报 | 依据实测证据先排页纲和素材索引，再按确定的页纲用组会PPTskill 制作展示版。 | 展示共享地图上的独立导航、两台 UE 的实际双向路径、一次单车断链时的双车时间线，附逐页短口播。逐页渲染核对投影、单位、轮次和证据出处。 |
 
 单车验收证据可复用作阶段①的起点。现有正式对照提供单车工况及指标口径，双车正式结果使用本任务的冻结工况采集。[单车 5G 路径验收](../experiments/20261126_rcc_navigation_offload/stage3_5g/result.md) · [单车停车与恢复协议](../experiments/20261130_rcc_navigation_faults/protocol.md) · [单车 A/B/C 正式对照](../experiments/20261130_rcc_navigation_comparison/result.md)
 
@@ -48,16 +47,15 @@
 - **故障时间线。** 逐车记录断链生效、最后有效输入、RCC 与 UE 速度归零、车体停稳和累计里程、链路恢复、旧目标状态、新目标与到点。保留健康车同一时间窗内的扫描、TF、速度、原目标反馈与结果。停车耗时以同一单调时钟口径计算，同时记录墙钟时长和仿真时长。每轮确认注入已清理，记录共享组件会话及剩余车辆状态。若需定位上行或下行保护触发，再开定向断流轮次独立统计。
 - **统计口径。** 按车记录成功数与总轮数、目标耗时、扫描时刻 TF 成功数与总查询数、停车时间和距离，附仿真实时系数。采集缺失或工况错误按协议标记并补采。若证据完整，超时、串控、错误停车、超界和恢复失败均计入原组。保留所有原始轮次。
 
-## 4. 归档、交接与组会材料
+## 4. 归档与交接
 
-正式数据使用 `experiments/<日期>_multirobot/`。每轮结束即保存并核查文件，按项目约定将大抓包留在持久路径，记录存放位置与校验值。[项目协作约定](../AGENTS.md) · [归档流程](RoboSim5G_Agent协作与组会汇报工作流.md#4-执行留证与续做)
+正式数据使用 `experiments/<日期>_multirobot/`。每轮结束即保存并核查文件，按项目约定将大抓包留在持久路径，记录存放位置与校验值。[项目协作约定](../AGENTS.md) · [归档流程](RoboSim5G_Agent工程与实验工作流.md#4-执行留证与续做)
 
 | 材料 | 内容 |
 | --- | --- |
 | `protocol.md` | 已冻结的配置、试验工况、时序、通过判据和有效轮规则。 |
 | `rounds/<run_id>/` | 车队配置、按车保存的目标 UUID、日志、轨迹、端点、TF 和会话，另存公共时钟、资源、故障时间线及抓包索引。 |
 | `result.md` 与 `summary.csv` | 逐车复算值、按组汇总、失败轮及证据索引。交接记载阶段状态、待补项目、恢复入口，以及活动会话与故障清理状态。 |
-| 页纲和演讲者备注 | 每页写明实验对象、操作、观察和结论，配对应轮次的 Gazebo/RViz 画面、同轮日志或轨迹。末页用短句给出结论与适用工况。 |
 
 ## 5. 与 Agent 续做
 

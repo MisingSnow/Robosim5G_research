@@ -75,3 +75,13 @@ __pycache__/
 # Raw captures are archived separately; see experiments/raw_capture_manifest.json.
 *.pcap
 *.pcapng
+
+# Local presentation materials and original reporting workflows.
+*.ppt
+*.pptx
+*_本地汇报版.md
+/docs/figures/network_flow_pipeline_20261112/.build/
+/experiments/20261126_rcc_navigation_offload/stage6_group_meeting/
+/docs/RoboSim5G_Agent协作与组会汇报工作流.md
+/docs/RoboSim5G_AGV换车后_5G通信验证实验与PPT提纲.md
+/docs/RoboSim5G_多机器人批量仿真研究路线与PPT提纲.md

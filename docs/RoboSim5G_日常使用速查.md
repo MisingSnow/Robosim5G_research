@@ -106,7 +106,7 @@ docker compose -f core_network_setup/oai/docker-compose.yml up -d --no-deps --fo
 
 `fast/precise` 可重复设置，只适用于当前 AGV 建图，会改变物理时间分辨率，保留 16 线、10 Hz 点云配置及原有 5G 链路。设置仅作用于当前世界；新一轮 `start` 后恢复原 1 ms，需要再执行 `fast`。正式实验应记录使用的步长并保持比较条件一致。**所有额外原始点云显示都应关闭**：除了 `Helios16P Cloud (optional)`，自己添加的 `PointCloud2` 也会订阅大点云，最小化 RViz 不会停止该传输，曾导致 UE 发送缓存满和通信延迟；二维 `LaserScan` 和地图保留即可。
 
-地图保存在 `demo_containerized/maps/名字.yaml` 和 `.pgm`，两者一起保留。 PNG 仅用于预览/PPT，导航仍读取 YAML 与其引用的 PGM；地图中白色为空闲、黑色为占用、灰色为未知。预览是保存时的快照，RViz 在建图模式显示的 `/map` 则会继续更新。新开建图不续接上一轮 SLAM；已保存栅格图用于导航。正常二维建图无需启用 RViz 的可选原始三维点云显示。
+地图保存在 `demo_containerized/maps/名字.yaml` 和 `.pgm`，两者一起保留。 PNG 用于预览，导航仍读取 YAML 与其引用的 PGM；地图中白色为空闲、黑色为占用、灰色为未知。预览是保存时的快照，RViz 在建图模式显示的 `/map` 则会继续更新。新开建图不续接上一轮 SLAM；已保存栅格图用于导航。正常二维建图无需启用 RViz 的可选原始三维点云显示。
 
 模型文件速记：**SDF 供 Gazebo 加载，定义车体物理、驱动插件和仿真雷达；URDF 供 ROS 的 `robot_state_publisher` 描述车体结构、发布关节/传感器 TF，并供 RViz 显示模型。** 当前 AGV 由 `tools/agv/generate_models.py` 根据同一份 `simulation_parameters.json` 和网格资源同时生成两种描述，并非运行时将 SDF 转成 URDF 后替换掉 SDF。修改轮距、尺寸或雷达安装位置时，应同步生成两者；仅修改 SDF 的 16 线采样参数不需要改变 URDF 的安装结构。
 
@@ -156,10 +156,9 @@ docker compose -f core_network_setup/oai/docker-compose.yml up -d --no-deps --fo
 
 其他方式：`./tools/network_flow/start.sh --standalone` 只显示独立监视窗口；`--install-gui` 只安装、不打开界面/采集。网络采集有单实例锁，切换采集模式先在旧终端 Ctrl+C，不删除锁文件强开。实时结果为 `demo_containerized/oai/.network_flow/live.json`，不等于正式实验归档。
 
+**网络监视的采集位置与口径（2026-11-11 核对）**：Docker 容器状态、UE TUN 接口计数、gNB 的 GTP-U、UPF/RCC 独立 IPv4 观察点及 RTPS 明文头识别；上行指 UE→RCC，下行反向，TUN 计数覆盖其全部目的地址。Gazebo 面板显示双向速率、独立采集点和观测质量，数据按“被动采集 → collector.py → live.json → C++/QML 面板”流动。AMF/SMF 仅状态；不将网卡计数称为 ROS 接收率、无线物理层指标或逐包完整路径证明，采集丢弃与 NAT 候选应保留说明。采集与显示默认约 1 s 汇总、500 ms 读取，两个频率不能混作数据测量精度。
 
-**网络监视 PPT 口径（2026-11-11 核对）**：第一页展示采集位置与数据：Docker 容器状态、UE TUN 接口计数、gNB 的 GTP-U、UPF/RCC 独立 IPv4 观察点及 RTPS 明文头识别；上行指 UE→RCC，下行反向，TUN 计数覆盖其全部目的地址。第二页展示“被动采集→collector.py→live.json→C++/QML 面板”和实际 Gazebo 界面，突出双向速率、独立采集点及观测质量提示。AMF/SMF 仅状态；不将网卡计数称为 ROS 接收率、无线物理层指标或逐包完整路径证明，采集丢弃与 NAT 候选应保留说明。采集与显示默认约 1 s 汇总、500 ms 读取，两个频率不能混作数据测量精度。
-
-**插件工作流程图（2026-11-12）**：[可编辑 PPT](figures/network_flow_pipeline_20261112/output/网络监视插件_数据采集与显示流程_可编辑.pptx) · [PNG](figures/network_flow_pipeline_20261112/output/网络监视插件_数据采集与显示流程.png) · [SVG](figures/network_flow_pipeline_20261112/output/网络监视插件_数据采集与显示流程.svg)。16:9 横向展示启动器、三个采集来源、`collector.py`、`live.json` 及 C++/QML 更新链路；虚线表示启动/部署，实线表示数据更新。文件可直接用于汇报，查看不需启动仿真。
+**插件工作流程图（2026-11-12）**：[PNG](figures/network_flow_pipeline_20261112/output/网络监视插件_数据采集与显示流程.png) · [SVG](figures/network_flow_pipeline_20261112/output/网络监视插件_数据采集与显示流程.svg)。流程包括启动器、三个采集来源、`collector.py`、`live.json` 及 C++/QML 更新链路；虚线表示启动/部署，实线表示数据更新。查看流程图无需启动仿真。
 
 ## 5. 通信检查与正式实验
 
@@ -178,7 +177,7 @@ docker exec rcc ping -n -c 3 -W 1 10.0.0.2
 
 | 任务 | 怎么开始 |
 |---|---|
-| E1：接入、路由、双向 ping | 保持现有环境，按[实验手册](RoboSim5G_AGV换车后_5G通信验证实验与PPT提纲.md)“共同准备 → E1”执行 |
+| E1：接入、路由、双向 ping | 保持现有环境，按[实验手册](RoboSim5G_AGV换车后_5G通信验证实验.md)“共同准备 → E1”执行 |
 | E2：ROS 双向探针及 TUN/GTP-U 抓包 | 同手册 E2；每轮新目录、run ID，上一轮完全结束再开始下一轮 |
 | E3：RCC 远程导航验证 | 先处于导航模式，再按手册 E3；不要为了取日志再次启动 Nav2 |
 | E4：无线中断与恢复 | 专门的故障注入实验，按手册执行；日常建图/导航时不要顺手操作 |
@@ -219,18 +218,17 @@ docker compose -f core_network_setup/oai/docker-compose.yml stop
 | 连续发多个导航目标 | 可能替换/抢占当前目标；按一个任务一个结果操作 |
 | Gazebo 热重载完整 GUI 配置 | 已有崩溃记录，不作为添加监视面板的方法 |
 
+## 7. 建图功能验收（2026-11-09 核对）
 
-## 7. 建图成果展示口径（2026-11-09 核对）
-
-- 导航实验沿用已有结果，本次汇报聚焦新增建图功能：16 线仿真点云 → UE 点云转二维扫描 → SLAM → RCC 地图显示，以及远程手动探索、地图保存和重新加载。
+- 已验证的建图链路为：16 线仿真点云 → UE 点云转二维扫描 → SLAM → RCC 地图显示，以及远程手动探索、地图保存和重新加载。
 - [建图验证记录](../experiments/20261104_lidar16_mapping/result.md)：212 帧匹配投影检查全部一致；整圈转向测试中已知栅格 25,661→39,455；RCC 连续观察约 240 秒；保存地图以 0.05 m/格重新加载成功。各数字来自对应测试窗口，不混作同一快照。
-- PPT 可用[现有建图截图](../experiments/20261104_lidar16_mapping/rviz_mapping.png)。表述为“已实现并验证单车仿真建图基础功能”；当前为手动探索的二维栅格建图，未据此宣称自动探索、整仓库建图、实车标定或在该新地图上的导航验收完成。
+- [现有建图截图](../experiments/20261104_lidar16_mapping/rviz_mapping.png)记录了单车仿真建图。当前为手动探索的二维栅格建图，未据此宣称自动探索、整仓库建图、实车标定或在该新地图上的导航验收完成。
 
-- PPT 组织：第一页展示点云过滤/二维投影、UE 端 SLAM 与 RCC 交互；第二页展示地图效果、保存重载及验证指标。可补充[11 月 9 日提速结果](../experiments/20261109_mapping_speed/result.md)：物理步长 1→4 ms，同会话实时系数约 0.42→0.90，3 仿真秒前进指令的墙钟耗时 7.53→3.29 秒；仅代表本机短时低速场景，物理时间分辨率同时降低。
+- [11 月 9 日提速结果](../experiments/20261109_mapping_speed/result.md)：物理步长 1→4 ms，同会话实时系数约 0.42→0.90，3 仿真秒前进指令的墙钟耗时 7.53→3.29 秒；仅代表本机短时低速场景，物理时间分辨率同时降低。
 
 ## 8. 多机器人研究计划（2026-11-09 核对）
 
-后续路线见[多机器人批量仿真研究路线与 PPT 提纲](RoboSim5G_多机器人批量仿真研究路线与PPT提纲.md)：单车基线 → 双车隔离 → 配置驱动批量生成 → 多 UE 接入 → 规模实验。文档含各阶段验收条件、实验指标和 6 页 PPT 组织建议；**目前是研究计划，未完成多车运行验收**。
+后续路线见[多机器人批量仿真研究路线](RoboSim5G_多机器人批量仿真研究路线.md)：单车基线 → 双车隔离 → 配置驱动批量生成 → 多 UE 接入 → 规模实验。文档含各阶段验收条件及实验指标；**目前是研究计划，未完成多车运行验收**。
 
 当前基础启动、任务使用和停止方式仍按本页第 2、3、6 节；`launch.sh`、`mapping.sh` 尚无新增多车参数，不通过重复执行单车入口添加第二台车。阅读计划无需启动、重启或重建，可重复查看；后续多车结果拟归档到 `experiments/<日期>_multirobot/`，目前未生成相关实验结果。
 
@@ -238,7 +236,7 @@ docker compose -f core_network_setup/oai/docker-compose.yml stop
 
 备份目标为私有仓库 **[MisingSnow/Robosim5G_research](https://github.com/MisingSnow/Robosim5G_research)**，推送远程名使用 `research`；原 `origin` 仍指向 `phinetech/RoboSim5G`。本项目使用新账号 `MisingSnow` 的登录配置，ChatGPT 连接的其他账号不等于 Git 命令当前使用的账号。
 
-本次备份范围为代码、模型、文档、实验结果/图片，以及 `maps/` 的 YAML/PGM 地图对。原始 `.pcap/.pcapng`、Python 缓存和本地 `.env` 文件不进入 Git；Docker 镜像、容器内存状态和其他工作区目录不在这份 Git 备份内。
+备份范围为代码、模型、技术文档、测试与实验复现资料，以及 `maps/` 的 YAML/PGM 地图对。原始 `.pcap/.pcapng`、Python 缓存和本地 `.env` 文件不进入 Git；Docker 镜像、容器内存状态和其他工作区目录保存在本机。组会演示文稿、页纲和排版稿也在本机保存，仓库忽略这些文件。
 
 12 个原始抓包另存于本机 `../robosim5g_local_backups/20261109T050917Z_github/raw_captures.tar.gz`，原文件保留；[校验清单](../experiments/raw_capture_manifest.json) 记录路径、大小和 SHA-256。克隆 Git 仓库不会自动获得该抓包包，需要单独保管、复制该本地归档。
 
@@ -262,7 +260,6 @@ env -u GH_TOKEN -u GITHUB_TOKEN \
 ```
 
 在浏览器确认登录的是 **MisingSnow**，不把密码或 Token 写进仓库。项目保留 `.github/workflows/ci.yml`，因此授权需要包含 `workflow`；缺少时 GitHub 会拒绝推送该文件。账户配置与原始抓包归档都在仓库外，不会随 `git push` 上传。
-
 
 ## 10. VS Code 阅读 Markdown
 

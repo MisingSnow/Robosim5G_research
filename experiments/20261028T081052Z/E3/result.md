@@ -50,7 +50,7 @@ UE 的 [完整运行日志](ue_runtime_with_demo.log) 中多次报告 `Failed to
 
 本轮 /clock 源时间与墙钟跨度之比约 0.289。/scan=10 Hz、/odom=50 Hz 是仿真时间配置，本轮墙钟接收频率随仿真速度降低；两端订阅计数也受采样边界、QoS 影响，不能当作发布端发送数或直接换算网络丢包率。
 
-## 证据与 PPT
+## 验证证据
 
 - [五次目标结果图](figures/E3_01_five_goals.png)、[地图轨迹图](figures/E3_02_map_trajectory.png)，另有 SVG。
 - [五次目标 CSV](goals_summary.csv)、[结构化总结果](summary.json)。
@@ -60,7 +60,7 @@ UE 的 [完整运行日志](ue_runtime_with_demo.log) 中多次报告 `Failed to
 - [RViz 导航截图](RViz_demo_running.png)、[Gazebo 截图](Gazebo_demo_running.png)。图像只说明瞬间状态，连续性由反馈、传感器原始记录和视频佐证。
 - 补充演示与正式五次分开保存；补录视频中各窗口独立采集后并排合成，不作为毫秒级同步测量。
 
-## 可以用于汇报的结论
+## 实验结论
 
 > 在本次 OAI RFsim 场景中，预定的五次 RCC 远程导航均由 UE 执行并返回成功，导航期间雷达、里程计和定位 TF 持续更新。另一次视频补录目标超时后成功取消，提示导航稳定性仍需排查。实验观察到远程目标、反馈、结果和取消通路可用，不能据此宣称所有导航尝试都能成功到达。
 

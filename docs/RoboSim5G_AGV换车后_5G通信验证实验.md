@@ -1,4 +1,4 @@
-# AGV 换车后的 5G 通信验证实验与 PPT 提纲
+# AGV 换车后的 5G 通信验证实验
 
 本方案用于回答：**把 TurtleBot 换成 AGV 后，RCC 与车端的 ROS 业务能否经现有 5G 用户面双向通信，并在无线链路恢复后重新通信？**
 
@@ -40,7 +40,7 @@ flowchart LR
 
 按 **共同准备 → E1 → E2 → E3 → E4** 的顺序进行。E1 出现通路故障时先保留证据并排障，不能跳过后直接宣布 E2～E4 通过。E5 保留为后续可选对比，本轮不要求执行。
 
-首次排障各做 1 轮；正式汇报建议 E1 完成一组双向各 60 次 ping，E2 做 3 轮、每轮正式采集 120 s，E3 下发 5 个目标，E4 做 5 轮。E4 只有 5 次时，展示每次恢复时间和最大值，不用少量样本宣称稳定的 P95。
+首次排障各做 1 轮；正式采集建议 E1 完成一组双向各 60 次 ping，E2 做 3 轮、每轮正式采集 120 s，E3 下发 5 个目标，E4 做 5 轮。E4 只有 5 次时，展示每次恢复时间和最大值，不用少量样本宣称稳定的 P95。
 
 | 编号 | 要回答的问题 | 操作与主要证据 | 判断依据 |
 |---|---|---|---|
@@ -226,7 +226,7 @@ echo "$AGV_EXP/E1/result.md"
 less "$AGV_EXP/E1/result.md"
 ```
 
-本次 [E1/result.md](../experiments/20261027T055240Z/E1/result.md) 已按实际保存的日志、路由和 ping 写好，包含白话解释及可直接用于 PPT 的结论。后续新一轮应在自己的结果目录新建 result.md，不照抄本轮数值。
+本次 [E1/result.md](../experiments/20261027T055240Z/E1/result.md) 已按实际保存的日志、路由和 ping 写好，包含白话解释及实验结论。后续新一轮应在自己的结果目录新建 result.md，不照抄本轮数值。
 
 ### E2：ROS 数据路径与双向探针
 
@@ -326,7 +326,7 @@ python3 "$AGV_REPO/tools/agv/ros_link_probe.py" summarize \
   --output "$AGV_E2_DIR/summary.json"
 ```
 
-JSON 中 `up/down` 分别给出实际发送数、唯一接收数、`receive_ratio`、`rtt_ms.p50/p95` 和 `maximum_receive_gap_ms`。`receive_ratio` 为 0～1，PPT 百分数需乘 100；`rtt_ms`、`maximum_receive_gap_ms` 等带 ms 的指标单位为毫秒，公共元数据中 `_ns` 字段单位为纳秒。`status=collected` 只表示完成汇总，`evidence_complete=true` 只表示采集记录满足工具要求，**均不代表已证明 5G 路径**。缺日志、晚启动或中途退出会报告 errors。
+JSON 中 `up/down` 分别给出实际发送数、唯一接收数、`receive_ratio`、`rtt_ms.p50/p95` 和 `maximum_receive_gap_ms`。`receive_ratio` 为 0～1，换算为百分数时乘 100；`rtt_ms`、`maximum_receive_gap_ms` 等带 ms 的指标单位为毫秒，公共元数据中 `_ns` 字段单位为纳秒。`status=collected` 只表示完成汇总，`evidence_complete=true` 只表示采集记录满足工具要求，**均不代表已证明 5G 路径**。缺日志、晚启动或中途退出会报告 errors。
 
 **E2-6：Wireshark 关联同一批应用数据。** 打开三份 pcap，在显示过滤器中输入本轮真实 run ID，例如：
 
@@ -343,7 +343,7 @@ frame contains "20261027T080000Z_E2_R01"
 
 只看到 UDP 2152 有包，或 gNB 关闭时 RTT 失败，都不足以分别证明上下行路径；可能存在不对称路由。若不能在两个方向关联目标报文，结论写“应用可通，但 5G 路径证据不足”，先排查路由与采集点。
 
-**E2-7：保存结论与重复轮次。** 保留原始 pcap、ue/rcc.csv、summary.json；PPT 用上下行各一组标注图，加一行接收率与 RTT。首轮目录为 `E2/R01`。做第二轮前，在终端 A 执行：
+**E2-7：保存结论与重复轮次。** 保留原始 pcap、ue/rcc.csv、summary.json。首轮目录为 `E2/R01`。做第二轮前，在终端 A 执行：
 
 ```bash
 AGV_E2_DIR="$AGV_EXP/E2/R02"
@@ -441,7 +441,7 @@ agv_ros rcc ros2 service call /navigate_to_pose/_action/cancel_goal \
 
 **E3-5：记录两类结果。** 每次填写“目标 UUID、是否 accepted、是否有 feedback、是否收到最终结果、导航最终状态”。收到 `ABORTED` 或 `CANCELED` 结果可能说明通信成功但任务没有抵达，不能一概归为网络失败。无响应时先在 UE 查 action/进程，再与 E2 数据路径比对。
 
-PPT 保存一张含地图、AGV、雷达、全局路径和目标的 RViz 图，一段同时显示 RCC 与 Gazebo 的短录屏，以及 5 次目标表。截图说明瞬间状态，连续性由频率日志、反馈和录屏共同证明。
+保存一张含地图、AGV、雷达、全局路径和目标的 RViz 图，一段同时显示 RCC 与 Gazebo 的短录屏，以及 5 次目标表。截图说明瞬间状态，连续性由频率日志、反馈和录屏共同证明。
 
 当前 AGV 的 `/scan` 配置为 10 Hz、IMU 为 100 Hz、主里程计为 50 Hz。这些是源端仿真时间下的配置，实际墙钟频率受仿真实时率影响，不能直接把接收频率偏低解释为网络丢包。D435 当前只有外观，不产生 RGB/深度图，不将相机列入本阶段必测项。
 
@@ -597,7 +597,7 @@ mkdir -p "$AGV_E4_DIR"
 printf 'export AGV_E4_DIR=%q\n' "$AGV_E4_DIR" >> /tmp/robosim5g-agv-exp.env
 ```
 
-所有终端重新加载共同环境，从 E4-1 开始重新保存当前原参数和进程、再抓包/设时/注入；run ID 自动取 R02。后续改为 R03～R05。恢复失败先保存失败证据再处理，不覆盖旧数据。PPT 展示关闭区间阴影、新消息数/接收间隔曲线、每轮上下行恢复时间及干预情况。故障期间没有 RTT 样本应留空，不画为 0。
+所有终端重新加载共同环境，从 E4-1 开始重新保存当前原参数和进程、再抓包/设时/注入；run ID 自动取 R02。后续改为 R03～R05。恢复失败先保存失败证据再处理，不覆盖旧数据。保存关闭区间、新消息数与接收间隔、每轮上下行恢复时间以及是否干预。故障期间没有 RTT 样本应留空，不画为 0。
 
 现有 **gNB Power Control** 也能停止/启动进程，但第一次点击只查询状态，后续切换只更新界面布尔值。为了精确记录原参数与事件时间，本流程使用上面的终端命令，不同时操作 GUI 开关。[插件源码](../phine-plugins/src/phine_plugins/src/gNBPowerPlugin.cc)
 
@@ -640,7 +640,7 @@ printf 'export AGV_E4_DIR=%q\n' "$AGV_E4_DIR" >> /tmp/robosim5g-agv-exp.env
 - E4：5 轮均出现无线关闭期间的新数据中断，恢复后 60 s 内重新收到新数据；是否需要人工干预单列。
 - E5：先报告各轮实值。若要定义“无明显退化”，预先约定预算，例如 AGV RTT P95 相对同负载基准增加不超过 `max(5 ms, 基准值的20%)`。只有 3 轮时不声称统计等效。
 
-### 可直接填入 PPT 的结果表
+### 结果表
 
 | 编号 | 测试项 | AGV 结果 | 证据/说明 |
 |---|---|---|---|
@@ -658,36 +658,9 @@ printf 'export AGV_E4_DIR=%q\n' "$AGV_E4_DIR" >> /tmp/robosim5g-agv-exp.env
 
 本轮不执行 E5，因此此表验证 AGV 替换后的通路与业务可用性；没有同负载换车前测量时，不据此宣称通信性能“完全不变”或“无退化”。
 
-## 4. PPT 建议：7 页内容
+## 4. 工具说明与证据归档
 
-如果放在已有汇报中，以下 7 页可直接作为一个章节，无需额外加封面。实验未完成时，标题写“方案/待验证”；得到数据后再改成实测结论。
-
-| 页码与标题 | 页面核心内容 | 放什么图或证据 | 建议讲述 |
-|---|---|---|---|
-| 1 换车范围与验证问题 | 新增模型、碰撞/差速驱动、传感器、导航参数；保留 ROS 业务接口与 OAI 部署 | TurtleBot/AGV 对比图，列出 `/cmd_vel`、`/odom`、`/scan` | “换车后需要重新验证远程目标下发和数据回传。” |
-| 2 实验拓扑与数据路径 | 标明 simulation、UE 内 Nav2/Bridge、gNB、UPF、RCC；分开标出 Gazebo Transport 与 ROS/DDS | 本文拓扑图，圈出 TUN 和 GTP-U 抓包点 | “本次测量重点是 RCC 到车端 ROS 的用户数据路径。” |
-| 3 实验设计与指标 | E1～E4、次数/时长、消息 QoS、接收率与 RTT/恢复时间定义 | 四项实验矩阵，保留关键条件 | “正常通信、路径验证和故障对照分别提供不同证据。” |
-| 4 正常链路与导航实测 | 接入成功、RCC 发新目标、收到新雷达/里程计和 action 反馈 | 1 张 RViz 场景图，1 个目标日志摘录，少量实测数字 | “在这组测试条件下，目标接收和反馈返回的成功数是……。” |
-| 5 ROS 数据经过 5G 的证据 | 上、下行各一组 TUN/GTP-U 对应报文；标识同一业务 | 两组裁剪后的 Wireshark 详情图，标出序号/内层地址/载荷 | “这两组报文把应用数据与 5G 用户面对应起来。” |
-| 6 中断与恢复实测 | 关 gNB 时间、两方向新消息中断、恢复时间、是否人工干预 | 墙钟时间曲线，阴影标记实际关闭区间；各轮恢复时间表 | “无线中断时新数据停止，恢复后第一个新序号在……秒到达。” |
-| 7 四项实验结果与结论 | AGV 的接收率、RTT、目标反馈与恢复情况；写清轮数、失败和干预 | E1～E4 结果表，底部注明 RFsim 与未测范围 | “在已测负载和场景内，AGV 的通信通路与业务表现为……。” |
-
-展示要求：
-
-- 每页保留一个主要结论，日志只截取必要行，标上实验 ID 和时间。不要堆满终端截图。
-- 时延图使用真实采样点；恢复图横轴用墙钟秒，标出故障和恢复事件。缺测数据留空，不能画成 RTT=0。
-- 对比图展示每轮数据与样本数；吞吐若测量，注明是应用有效吞吐还是 iperf 吞吐。
-- RTT 与消息接收率分开画，避免单位混在同一轴。故障期间的接收率/新消息数更适合展示中断。
-- 配置代码和完整文件清单放附录，主内容优先展示部署位置、接口和实验结果。
-- 未运行项写“待测”，失败轮次保留。当前隔离导航的 0.216 m 到达误差可作为模型/Nav2 基础验证，必须标注“不经过 5G”，不能放进完整链路通过率。
-
-可在实测完成后使用的结论模板：
-
-> 在【地图、负载、QoS】条件下，AGV 完成 E1～E4 验证。正常通信测试【轮数】轮、每轮【时长】秒，上/下行应用接收率为【实测值】，RTT P95 为【实测值】。抓包确认两个方向的目标 ROS 数据经 UE TUN 与 GTP-U 用户面转发。新目标的接收/反馈情况为【实测值】，导航到达成功数为【实测值】。gNB 中断恢复实验完成【成功数/总次数】，应用恢复时间为【各轮值】，其中【次数】次需要人工干预。以上结论仅覆盖本次 RFsim 场景与测试负载。
-
-## 5. 工具说明与证据归档
-
-### 5.1 探针工具能做什么
+### 4.1 探针工具能做什么
 
 - [ros_link_probe.py](../tools/agv/ros_link_probe.py) 的 `run` 在已有 UE/RCC 容器内启动临时 ROS 节点，记录双向 sample 和 echo；不会配置路由、重启服务或发布 `/cmd_vel`。
 - `mark` 在宿主机记录墙钟事件，只写日志，不执行停/启。
@@ -704,7 +677,7 @@ printf 'export AGV_E4_DIR=%q\n' "$AGV_E4_DIR" >> /tmp/robosim5g-agv-exp.env
 python3 -m unittest discover -s tools/agv -p 'test_ros_link_probe.py' -v
 ```
 
-### 5.2 现有工具的使用边界
+### 4.2 现有工具的使用边界
 
 - [NetworkMonitor](../phine-plugins/src/phine_plugins/src/NetworkMonitor.cc) 默认测 UE 与 `oai-ext-dn`，不直接等于 UE 与 RCC。界面“上/下行延迟”都是 ping RTT。
 - NetworkMonitor 会交替执行 iperf3，主动制造负载。正常导航基准不要同时开启它；若开启，单列为“有吞吐压测”的实验。
@@ -714,7 +687,7 @@ python3 -m unittest discover -s tools/agv -p 'test_ros_link_probe.py' -v
 
 ROS CLI 的图发现还会受到 daemon 启动环境与 Discovery Server 模式影响，出现“图里看不到，但专门订阅能收到”时应检查诊断环境，而非直接改业务节点。[ROS 2 官方发现与 CLI 说明](https://github.com/ros2/ros2_documentation/blob/humble/source/Tutorials/Advanced/Discovery-Server/Discovery-Server.rst)
 
-### 5.3 本次保存目录
+### 4.3 本次保存目录
 
 ```text
 experiments/<session>/
@@ -737,7 +710,7 @@ experiments/<session>/
     *.pcap
     gnb_restart.log
     ue_processes_*.txt
-  screenshots/            # PPT 的标注截图
+  screenshots/            # 实验截图
 ```
 
 后续轮次按 E2-7/E4-7 切换目录，并在所有终端重新加载共同环境；不要覆盖前一轮的结果。实验完成后再从真实日志生成图表，未测项保持“待测”。
