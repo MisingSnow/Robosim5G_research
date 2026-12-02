@@ -1,0 +1,6 @@
+["simulation:agv","simulation:latest"] sha256:52b832cca657af0027eee63b0a9cb033aab1c2641115ff394a070dee61de131d []
+["ue_amr:agv","ue_amr:latest"] sha256:e46adfd3a493d277a102572c8c35f2048aa1a590b91a27da2b1b5385f1bcb847 []
+["rcc:agv","rcc:latest"] sha256:a76d483db6f235585b81226ec2aa0aa327dce8d28fcf7ef193231f989ed1f3a2 []
+["dds_discovery_server:latest"] sha256:bdc16eb3380c9664f6843249a8f5e0d9219c2818518a66798f9ecfc3f2549a07 []
+["oaisoftwarealliance/oai-gnb:2026.w04"] sha256:60e51408c1356d7dce3d85633451160276c521eb51044b8006f7f5769263ad4d ["oaisoftwarealliance/oai-gnb@sha256:8e26b0b1d2b93c0470bd2f979b1c93697e16bf58fe127035ed7a589756bef4f4"]
+["oaisoftwarealliance/oai-upf:develop"] sha256:43dd54c6d7dbc52ad318fe93813908115e651bf400b81181f7a36a4ffae2494f ["oaisoftwarealliance/oai-upf@sha256:6bc4565b4210fd892dc04fafe5377f1a80f639a9ab366eafc7dbef07a074ed25"]

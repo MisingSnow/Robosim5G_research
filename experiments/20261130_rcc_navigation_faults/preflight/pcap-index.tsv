@@ -1,0 +1,4 @@
+path	bytes	sha256
+rounds/downlink/ue-pilot.pcap	2587428	2fd51bf89dfb1d494270d293eeb993f822cb2fd7c05a87440030768b7cd92d1f
+rounds/downlink-rule-precheck/ue-pilot.pcap	2575992	3de7ff0756f41189ea10796be4e027f42a40489afdb1c095b2e48cacb4900d44
+rounds/uplink/ue-pilot.pcap	2588900	1363ac86d3e89d254e73fe8bc147b272c9d1f3d8d3729fe0dc5d226a5075a55c

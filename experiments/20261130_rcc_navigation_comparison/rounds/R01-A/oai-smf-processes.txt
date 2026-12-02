@@ -1,0 +1,2 @@
+PID                 COMMAND
+33036               /openair-smf/bin/oai_smf -c /openair-smf/etc/config.yaml -o

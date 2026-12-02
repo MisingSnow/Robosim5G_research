@@ -1,0 +1,20 @@
+{
+  "round": "active-cancel",
+  "last_round_uuid": "1360b5e0e6a94b699c673190b133ed91",
+  "rcc": {
+    "ended_at_mono_ns": 1516374241604,
+    "action_statuses": {
+      "350a962fa3d44c79bc91c483e1ff7272": 5,
+      "0ac98845cc3940488830dd7fd6164ef3": 4,
+      "1360b5e0e6a94b699c673190b133ed91": 5
+    }
+  },
+  "ue": {
+    "ended_at_mono_ns": 1515961759494,
+    "action_statuses": {
+      "350a962fa3d44c79bc91c483e1ff7272": 5,
+      "0ac98845cc3940488830dd7fd6164ef3": 4,
+      "1360b5e0e6a94b699c673190b133ed91": 5
+    }
+  }
+}

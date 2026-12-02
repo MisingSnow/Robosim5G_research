@@ -1,0 +1,40 @@
+{
+  "captures": {
+    "ue_tun": {
+      "container": "ue_turtlebot",
+      "interface": "oaitun_ue1",
+      "bpf": "udp and host 10.0.0.2 and host 192.168.70.151 and udp[8:4] = 0x52545053",
+      "returncode": 0
+    },
+    "gnb_n3": {
+      "container": "oai-gNB1",
+      "interface": "eth0",
+      "bpf": "udp port 2152 and host 192.168.70.160 and host 192.168.70.134",
+      "returncode": 0
+    },
+    "rcc_eth0": {
+      "container": "rcc",
+      "interface": "eth0",
+      "bpf": "udp and host 10.0.0.2 and host 192.168.70.151 and udp[8:4] = 0x52545053",
+      "returncode": 0
+    },
+    "ue_eth0": {
+      "container": "ue_turtlebot",
+      "interface": "eth0",
+      "bpf": "udp and udp[8:4] = 0x52545053",
+      "returncode": 0
+    },
+    "ue_eth1": {
+      "container": "ue_turtlebot",
+      "interface": "eth1",
+      "bpf": "udp and udp[8:4] = 0x52545053",
+      "returncode": 0
+    }
+  },
+  "observers": {
+    "ue": 0,
+    "rcc": 0
+  },
+  "all_captures_ready_wall_ns": 1795685324869112514,
+  "goal_command_status": 0
+}

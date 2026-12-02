@@ -68,9 +68,26 @@ until timeout 10 ros2 run tf2_ros tf2_echo map base_link 2>/dev/null | grep -q "
 done
 
 # 5. Wait for the Navigate to Pose action server to be available
-# This ensures the behavior tree and controller server are ready to accept goals
 echo "Localization ready. Waiting for Navigate to Pose action server..."
-until timeout 10 ros2 action list --no-daemon 2>/dev/null | grep -q "^/navigate_to_pose$"; do
+nav_action_ready() {
+  timeout 10 python3 - <<'PY'
+import rclpy
+from nav2_msgs.action import NavigateToPose
+from rclpy.action import ActionClient
+
+rclpy.init()
+node = rclpy.create_node('rcc_navigation_readiness')
+client = ActionClient(node, NavigateToPose, '/navigate_to_pose')
+try:
+    ready = client.wait_for_server(timeout_sec=7.0)
+finally:
+    client.destroy()
+    node.destroy_node()
+    rclpy.shutdown()
+raise SystemExit(0 if ready else 1)
+PY
+}
+until nav_action_ready 2>/dev/null; do
   check_deadline
   echo "Navigate to Pose action server not available yet..."
   sleep 2
@@ -81,5 +98,5 @@ done
 echo "Action server available. Allowing controller server to warm up..."
 sleep 3
 
-echo "ROBOT IS FULLY READY. Starting RViz..."
+echo "ROBOT IS FULLY READY. RViz is available."
 exec "$@"

@@ -1,0 +1,8 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-09-06-38-370109-a1236891ffe1-7
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [async_slam_toolbox_node-1]: process started with pid [47]
+[INFO] [rviz2-2]: process started with pid [49]
+[rviz2-2] RViz launch was selected; GUI is stubbed only in this isolated test.
+[async_slam_toolbox_node-1] [INFO] [1795683998.585968665] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-1] [INFO] [1795683998.628417104] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-1] [INFO] [1795683998.628671214] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.

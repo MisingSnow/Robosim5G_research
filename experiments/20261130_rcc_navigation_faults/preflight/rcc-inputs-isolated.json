@@ -1,0 +1,1056 @@
+{
+  "passed": true,
+  "method": "Installed RCC ROS gate in isolated Docker loopback. Synthetic ROS sources only, no UE, Gazebo or physical vehicle.",
+  "docker_network": "none",
+  "ros_domain_id": "222",
+  "ros_localhost_only": "1",
+  "image_id": "sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b",
+  "installed_gate": "/app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive",
+  "installed_gate_sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b",
+  "synthetic_rtf": 0.5,
+  "clock_note": "Scan, odom and clock receive timeout is a steady wall-time interval. TF expiry is measured against synthetic simulation time.",
+  "trials": [
+    {
+      "stopped_source": "scan",
+      "goal_id": "05a66f1839cc464a81f94a22f19616eb",
+      "expected_guard_log_reason": "scan has no fresh data",
+      "last_publication_mono_ns": 1139385093558,
+      "fault_window_start_mono_ns": 1139391829494,
+      "first_zero_mono_ns": 1140451171340,
+      "last_publication_to_first_zero_wall_s": 1.066077782,
+      "last_publication_to_first_zero_sim_s": 0.533038891,
+      "continued_publications_in_fault_window": {
+        "clock": 60,
+        "scan": 0,
+        "odom": 60,
+        "map_tf": 60,
+        "odom_tf": 60,
+        "raw_cmd": 60
+      },
+      "observed_nonzero_before_first_zero": [
+        {
+          "mono_ns": 1139399506064,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139449839275,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139499629531,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139550621845,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139600149156,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139652911648,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139700766404,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139748838279,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139799810646,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139851412710,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139900512023,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139950872896,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1139999092179,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140051069751,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140100555143,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140149900180,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140200850935,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140249179805,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140302968293,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1140350045112,
+          "value": [
+            0.21,
+            0.11
+          ]
+        }
+      ],
+      "observed_zero_output": [
+        {
+          "mono_ns": 1140451171340,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140452122715,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140499367240,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140549994385,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140599583803,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140648926104,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140700240015,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140752704946,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1140799303593,
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "observed_guard_log": "[WARN] [1796023048.426732101] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 05a66f1839cc464a81f94a22f19616eb: scan has no fresh data. Send a new goal to resume."
+    },
+    {
+      "stopped_source": "odom",
+      "goal_id": "c74007c6d9524e5ca1ceb35504e00b9c",
+      "expected_guard_log_reason": "odom has no fresh data",
+      "last_publication_mono_ns": 1141694976253,
+      "fault_window_start_mono_ns": 1141703068480,
+      "first_zero_mono_ns": 1142753187794,
+      "last_publication_to_first_zero_wall_s": 1.058211541,
+      "last_publication_to_first_zero_sim_s": 0.52910577,
+      "continued_publications_in_fault_window": {
+        "clock": 60,
+        "scan": 60,
+        "odom": 0,
+        "map_tf": 60,
+        "odom_tf": 60,
+        "raw_cmd": 60
+      },
+      "observed_nonzero_before_first_zero": [
+        {
+          "mono_ns": 1141750349206,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1141799585138,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1141849896207,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1141900590569,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1141953298047,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1141999945960,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142049542612,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142100359325,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142149391423,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142199338776,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142249517145,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142301611697,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142349967370,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142401676054,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142449270331,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142500245513,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142554248804,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142600608563,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142649305378,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1142700789199,
+          "value": [
+            0.21,
+            0.11
+          ]
+        }
+      ],
+      "observed_zero_output": [
+        {
+          "mono_ns": 1142753187794,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1142798851651,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1142855749841,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1142904330678,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1142949648122,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1143002040986,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1143049709463,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1143098628708,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1143150932304,
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "observed_guard_log": "[WARN] [1796023050.725791490] [stage4_isolated_rcc_gate]: Holding zero velocity for goal c74007c6d9524e5ca1ceb35504e00b9c: odom has no fresh data. Send a new goal to resume."
+    },
+    {
+      "stopped_source": "clock",
+      "goal_id": "76c48e01265c4279977b0f9677477319",
+      "expected_guard_log_reason": "clock has no fresh data",
+      "last_publication_mono_ns": 1144005287384,
+      "fault_window_start_mono_ns": 1144014065745,
+      "first_zero_mono_ns": 1145050674836,
+      "last_publication_to_first_zero_wall_s": 1.045387452,
+      "last_publication_to_first_zero_sim_s": 0.522693726,
+      "continued_publications_in_fault_window": {
+        "clock": 0,
+        "scan": 58,
+        "odom": 58,
+        "map_tf": 58,
+        "odom_tf": 58,
+        "raw_cmd": 58
+      },
+      "observed_nonzero_before_first_zero": [
+        {
+          "mono_ns": 1144050104234,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144103158535,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144151761184,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144202512253,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144249749266,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144299341720,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144351890990,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144400657657,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144449120652,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144501776122,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144553268749,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144601170696,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144650612987,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144704107008,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144750095577,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144799643177,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144850044026,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144899224654,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1144949851318,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1145005078116,
+          "value": [
+            0.21,
+            0.11
+          ]
+        }
+      ],
+      "observed_zero_output": [
+        {
+          "mono_ns": 1145050674836,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145099295518,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145148806048,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145201635105,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145251480507,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145299074293,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145349206294,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145399191199,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1145449730078,
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "observed_guard_log": "[WARN] [1796023053.025909323] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 76c48e01265c4279977b0f9677477319: clock has no fresh data. Send a new goal to resume."
+    },
+    {
+      "stopped_source": "odom_tf",
+      "goal_id": "2bf10ef3e04b48da8da18d8ed84ff519",
+      "expected_guard_log_reason": "odom to base_footprint transform is too old",
+      "last_publication_mono_ns": 1146318045619,
+      "fault_window_start_mono_ns": 1146325860183,
+      "first_zero_mono_ns": 1148350833943,
+      "last_publication_to_first_zero_wall_s": 2.032788324,
+      "last_publication_to_first_zero_sim_s": 1.016394162,
+      "continued_publications_in_fault_window": {
+        "clock": 98,
+        "scan": 98,
+        "odom": 98,
+        "map_tf": 98,
+        "odom_tf": 0,
+        "raw_cmd": 98
+      },
+      "observed_nonzero_before_first_zero": [
+        {
+          "mono_ns": 1146350785859,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146403213258,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146449566907,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146499811881,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146550252254,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146603111308,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146649848008,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146701531635,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146748830976,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146800919466,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146852712961,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146899094842,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146955896819,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1146999941664,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147051948781,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147099362808,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147149073516,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147200151661,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147250108723,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147299938856,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147351668109,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147402151533,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147449195553,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147501711369,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147552205163,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147600262232,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147651486423,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147700068353,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147751827612,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147800149301,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147849383590,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147900761741,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147950232676,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1147999747715,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148050415447,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148102534224,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148149254914,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148199763676,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148249446671,
+          "value": [
+            0.21,
+            0.11
+          ]
+        },
+        {
+          "mono_ns": 1148302248547,
+          "value": [
+            0.21,
+            0.11
+          ]
+        }
+      ],
+      "observed_zero_output": [
+        {
+          "mono_ns": 1148350833943,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148400288177,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148452054970,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148498793324,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148551186469,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148600683182,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148648814141,
+          "value": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mono_ns": 1148701599516,
+          "value": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "observed_guard_log": "[WARN] [1796023056.325741292] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 2bf10ef3e04b48da8da18d8ed84ff519: odom to base_footprint transform is too old. Send a new goal to resume."
+    }
+  ],
+  "gate_exit": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "[WARN] [1796023048.426732101] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 05a66f1839cc464a81f94a22f19616eb: scan has no fresh data. Send a new goal to resume.\n[WARN] [1796023050.725791490] [stage4_isolated_rcc_gate]: Holding zero velocity for goal c74007c6d9524e5ca1ceb35504e00b9c: odom has no fresh data. Send a new goal to resume.\n[WARN] [1796023053.025909323] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 76c48e01265c4279977b0f9677477319: clock has no fresh data. Send a new goal to resume.\n[WARN] [1796023056.325741292] [stage4_isolated_rcc_gate]: Holding zero velocity for goal 2bf10ef3e04b48da8da18d8ed84ff519: odom to base_footprint transform is too old. Send a new goal to resume.\n"
+  }
+}

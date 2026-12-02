@@ -72,6 +72,8 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
 RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node || \
     (apt-get update && apt-get install -y ros-humble-slam-toolbox && rm -rf /var/lib/apt/lists/*)
 RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
+RUN test -x /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive
+LABEL org.robosim5g.nav-location-selector="1"
 # Source the ROS setup file
 RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
 RUN echo "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp" >> ~/.bashrc

@@ -1,0 +1,64 @@
+{
+  "traffic_window_wall_ns": [
+    1796094860517025746,
+    1796094866517025746
+  ],
+  "source_pcap": "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/rounds/R02-A/captures/ue-oaitun_ue1.pcap",
+  "source_pcap_sha256": "479967fda8d9d86621668f72e4de4600925dcbbe13da623d9144bedbde776baa",
+  "down_ipv4_bytes": 8425612,
+  "packet_counts": {
+    "all": 10316,
+    "ipv4_fragments": 6382,
+    "reassembled_udp_datagrams": 3191
+  },
+  "ipv4_bytes_by_udp_port": {
+    "32852->9913": 1694060,
+    "32852->9917": 1686440,
+    "32852->9911": 1685556,
+    "32852->9919": 1678820,
+    "32852->9915": 1670868,
+    "33097->9915": 9868
+  },
+  "ipv4_bytes_by_rtps_participant_prefix": {
+    "010f6cd31c0019d000000000": 8415744,
+    "010f6cd3ec00741900000000": 9868
+  },
+  "ipv4_bytes_by_payload_class": {
+    "other_rtps": 320472,
+    "ros_graph_data": 8105140,
+    "incomplete_fragments": 0
+  },
+  "ros_graph_data": {
+    "010f6cd31c0019d00000000000000103": {
+      "ipv4_bytes": 8105140,
+      "unique_dds_sequences": 1,
+      "additional_observations_of_identical_sequence": 3190,
+      "example": {
+        "first_sequence": 168,
+        "first_wall_ns": 1796094860519811000,
+        "nodes": [
+          {
+            "namespace": "/",
+            "name": "rviz2",
+            "reader_gids": 30,
+            "writer_gids": 10
+          },
+          {
+            "namespace": "/",
+            "name": "transform_listener_impl_607592b92ac0",
+            "reader_gids": 4,
+            "writer_gids": 1
+          },
+          {
+            "namespace": "/",
+            "name": "rviz_navigation_dialog_action_client",
+            "reader_gids": 27,
+            "writer_gids": 22
+          }
+        ],
+        "payload_sha256": "fa01fece36d138ce0349ecd9a47dbb93de033f3f3384370e4ab97d00d4695643"
+      }
+    }
+  },
+  "scope": "Group A primary interface and archived measurement window. Categories use the IPv4 total length of packets carrying the observed payloads, including fragments."
+}

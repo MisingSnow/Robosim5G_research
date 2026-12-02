@@ -1,0 +1,2 @@
+PID                 COMMAND             COMMAND
+28353               rviz2               /opt/ros/humble/lib/rviz2/rviz2 -d /app/rviz_rcc/install/rviz_launch/share/rviz_launch/rviz/agv_navigation.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_hh25yu2a

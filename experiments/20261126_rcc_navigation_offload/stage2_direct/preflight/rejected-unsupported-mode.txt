@@ -1,0 +1,1 @@
+ERROR: RCC Docker/IP navigation requires ROBOT_APP=navigation, CORE_NETWORK=oai, ROBOT_MODEL=agv, NAV_LOCATION=rcc and NAV_LINK=direct.

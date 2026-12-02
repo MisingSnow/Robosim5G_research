@@ -1,0 +1,101 @@
+{
+  "ue_turtlebot": {
+    "lo": [
+      "127.0.0.1"
+    ],
+    "eth0": [
+      "192.168.70.150"
+    ],
+    "eth1": [
+      "192.168.73.150"
+    ],
+    "oaitun_ue1": [
+      "10.0.0.2"
+    ]
+  },
+  "rcc": {
+    "lo": [
+      "127.0.0.1"
+    ],
+    "eth0": [
+      "192.168.70.151"
+    ]
+  },
+  "oai-gNB1": {
+    "lo": [
+      "127.0.0.1"
+    ],
+    "eth0": [
+      "192.168.70.160"
+    ]
+  },
+  "ue_route": {
+    "dst": "192.168.70.151",
+    "from": "192.168.70.150",
+    "dev": "eth0",
+    "flags": [],
+    "uid": 0,
+    "cache": []
+  },
+  "rcc_route": {
+    "dst": "192.168.70.150",
+    "from": "192.168.70.151",
+    "dev": "eth0",
+    "flags": [],
+    "uid": 0,
+    "cache": []
+  },
+  "gnb_route": {
+    "dst": "192.168.70.134",
+    "dev": "eth0",
+    "prefsrc": "192.168.70.160",
+    "flags": [],
+    "uid": 0,
+    "cache": []
+  },
+  "containers": {
+    "ue_turtlebot": {
+      "image": "sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec",
+      "id": "b30b9863c74565f5dfed6297aff0173d6169fc9b12a9f9824e13b754cfa87fe6",
+      "pid": 8046,
+      "started": "2026-12-01T02:53:53.43636063Z"
+    },
+    "rcc": {
+      "image": "sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b",
+      "id": "0de6eef480421f3a8a95b8dec4d44902a8e5b720334ff8beed7dd3799c043806",
+      "pid": 7406,
+      "started": "2026-12-01T02:53:51.385913862Z"
+    },
+    "simulation": {
+      "image": "sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826",
+      "id": "6485e4525266809258247bfc69e6c7b67167fce1f650e83b9caed43cf4c0a6cb",
+      "pid": 7284,
+      "started": "2026-12-01T02:53:51.114561023Z"
+    },
+    "oai-gNB1": {
+      "image": "sha256:60e51408c1356d7dce3d85633451160276c521eb51044b8006f7f5769263ad4d",
+      "id": "8a481f0654acaea7e68d33fb1b40350a93feb79c10f50c9d5c4f0fd67b26010f",
+      "pid": 8183,
+      "started": "2026-12-01T02:53:53.720696536Z"
+    },
+    "oai-upf": {
+      "image": "sha256:43dd54c6d7dbc52ad318fe93813908115e651bf400b81181f7a36a4ffae2494f",
+      "id": "9dbafc8c1d5dad361ea5e54e1864416a1ea6e658eaece76cd9e730f04a7a17bb",
+      "pid": 6258,
+      "started": "2026-12-01T02:53:40.512706531Z"
+    },
+    "oai-smf": {
+      "image": "sha256:b4296ece1f39b058f0d4cc2a333257de5334d98d286b26b53999065446a27a35",
+      "id": "614edd142f7dd660dcd1ac7d1f4d61df0edccf02e2630aca5dde3227c0c7b0e2",
+      "pid": 6152,
+      "started": "2026-12-01T02:53:40.366590677Z"
+    },
+    "oai-amf": {
+      "image": "sha256:2048eb10ab133efb6c2a27159b10ecb1f98aba9aca4742b42bf2f564d86ab144",
+      "id": "062da45340319da96063684ab9b0ec82507f5fa5250eefd404cb8e19ec6cf148",
+      "pid": 6053,
+      "started": "2026-12-01T02:53:40.236983148Z"
+    }
+  },
+  "discovery_started": "2026-12-01T02:53:50.856282161Z"
+}

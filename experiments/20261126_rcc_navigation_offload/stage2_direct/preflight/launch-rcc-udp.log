@@ -1,0 +1,20 @@
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"ROS_DISCOVERY_SERVER\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"ROS_GZ_BRIDGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"EXECUTE_ROBOT_LAUNCH_FILE_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"ROBOT_LAUNCH_FILE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"GNB_NAME_FOR_BUTTON\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"UE_NAME_FOR_BUTTON\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="The \"IGN_GAZEBO_SYSTEM_PLUGIN_PATH\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:36:17+08:00" level=warning msg="networks.public_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:36:17+08:00" level=warning msg="networks.ros_gz_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:36:17+08:00" level=warning msg="Found orphan containers ([oai-gNB1 oai-pcf oai-smf oai-amf oai-ausf oai-udm oai-udr mysql oai-nrf oai-ext-dn oai-upf]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container rcc  Recreate
+ Container rcc  Recreated
+ Container rcc  Starting
+ Container rcc  Started

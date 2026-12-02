@@ -1,0 +1,78 @@
+Restarting demo application and radio session: simulation ue_turtlebot rcc oai-gNB1
+Flag --time has been deprecated, use --timeout instead
+simulation
+ue_turtlebot
+rcc
+oai-gNB1
+Resetting single-UE OAI session state: oai-upf oai-smf oai-amf
+Flag --time has been deprecated, use --timeout instead
+oai-upf
+oai-smf
+oai-amf
+oai-upf
+oai-smf
+oai-amf
+=== Starting RoboSim5G containerized demo with oai core network ===
+Starting oai core network...
+time="2026-11-26T11:34:52+08:00" level=warning msg="/home/bing6866/work/bing_work/robosim5g/core_network_setup/oai/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+time="2026-11-26T11:34:52+08:00" level=warning msg="Found orphan containers ([ue_turtlebot rcc simulation oai-gNB1 discovery-server]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container oai-nrf  Running
+ Container oai-ext-dn  Running
+ Container mysql  Running
+ Container oai-udr  Running
+ Container oai-udm  Running
+ Container oai-ausf  Running
+ Container oai-amf  Running
+ Container oai-pcf  Running
+ Container oai-smf  Running
+ Container oai-upf  Running
+Waiting for OAI core network to be ready...
+Checking mysql container health status...
+✓ MySQL container is healthy
+✓ All critical OAI services are running
+OAI core network is ready!
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROS_GZ_BRIDGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"EXECUTE_ROBOT_LAUNCH_FILE_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_LAUNCH_FILE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.public_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.ros_gz_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="Found orphan containers ([oai-gNB1 oai-pcf oai-smf oai-amf oai-ausf oai-udm oai-udr mysql oai-nrf oai-ext-dn oai-upf]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container discovery-server  Running
+non-network local connections being added to access control list
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROS_GZ_BRIDGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"EXECUTE_ROBOT_LAUNCH_FILE_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_LAUNCH_FILE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.public_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.ros_gz_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="Found orphan containers ([oai-gNB1 oai-pcf oai-smf oai-amf oai-ausf oai-udm oai-udr mysql oai-nrf oai-ext-dn oai-upf]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container simulation  Starting
+ Container simulation  Started
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_ROBOT_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROS_GZ_BRIDGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"EXECUTE_ROBOT_LAUNCH_FILE_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_PACKAGE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"ROBOT_LAUNCH_FILE_NAME_1\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="The \"IP_GNB\" variable is not set. Defaulting to a blank string."
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.public_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="networks.ros_gz_net: external.name is deprecated. Please set name and external: true"
+time="2026-11-26T11:34:53+08:00" level=warning msg="Found orphan containers ([oai-gNB1 oai-pcf oai-smf oai-amf oai-ausf oai-udm oai-udr mysql oai-nrf oai-ext-dn oai-upf]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container rcc  Recreate
+ Container rcc  Recreated
+ Container rcc  Starting
+ Container rcc  Started
+=== RoboSim5G launched with oai, agv, application=navigation ===

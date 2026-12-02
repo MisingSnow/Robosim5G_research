@@ -1,0 +1,9 @@
+baseline_confirmed {'realtime_factor': 0.35943587729510157, 'odom_origin': [9.79798689341981e-13, -2.9179828359365403e-09, 0.0]}
+accepted {'goal': 'old-goal', 'uuid': '3f7f235df301425aa8c43b6ddc861672'}
+motion_confirmed {'observation': {'event': 'odom', 'role': 'ue', 'mono_ns': 954743025585, 'wall_ns': 1796022862719567386, 'topic': '/odom', 'stamp_ns': 135120000000, 'frame': 'odom', 'child': 'base_footprint', 'position': [0.0718570899389699, 0.0001929899427102405, 0.0], 'yaw': 0.0027157463468632814, 'linear': [0.18837496123322256, 6.829750212525022e-11, 0.0], 'angular': [0.0, 0.0, 1.7165088794790506e-12]}}
+both_streams_restored {'verified': True, 'old_active': True}
+old_target_observation_end {'old_active': True}
+old_terminal {'result': {'event': 'goal_result', 'mono_ns': 963508029612, 'wall_ns': 1796022871484502494, 'uuid': '3f7f235df301425aa8c43b6ddc861672', 'status': 5}}
+accepted {'goal': 'new-goal', 'uuid': '102af2c1e0f54de190dcb5ac4201dee9'}
+new_terminal {'result': {'event': 'goal_result', 'mono_ns': 973163186407, 'wall_ns': 1796022881139660631, 'uuid': '102af2c1e0f54de190dcb5ac4201dee9', 'status': 4}}
+iptables_restored {}

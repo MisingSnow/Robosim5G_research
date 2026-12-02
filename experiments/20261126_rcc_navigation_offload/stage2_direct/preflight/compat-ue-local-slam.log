@@ -1,0 +1,9 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-10-06-29-834460-651d8b528b7f-7
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [pointcloud_to_laserscan_node-1]: process started with pid [47]
+[INFO] [async_slam_toolbox_node-2]: process started with pid [49]
+[INFO] [mapping_drive-3]: process started with pid [51]
+[async_slam_toolbox_node-2] [INFO] [1795683990.066195447] [slam_toolbox]: Node using stack size 40000000
+[pointcloud_to_laserscan_node-1] [INFO] [1795683990.119212544] [pointcloud_to_laserscan]: Got a subscriber to laserscan, starting pointcloud subscriber
+[async_slam_toolbox_node-2] [INFO] [1795683990.124240113] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-2] [INFO] [1795683990.125917920] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.

@@ -18,7 +18,9 @@ Usage: ./mapping.sh start [ue|rcc] | fast | precise | perf | teleop [--speed MPS
                      Defaults: --speed 0.20 --turn 0.35; limits: 0.20 m/s, 0.50 rad/s.
   status             Show mode, map metadata and actual lidar range health at RCC.
   save NAME          Save /map at RCC to maps/NAME.yaml and maps/NAME.pgm.
-  navigation [NAME]  Start normal navigation; use saved NAME if supplied.
+  navigation [NAME]  Start UE navigation by default; use saved NAME if supplied.
+                     NAV_LOCATION=rcc selects AGV RCC navigation. NAV_LINK=direct
+                     uses Docker/IP (default at RCC), NAV_LINK=5g uses OAI 5G.
 Optional environment: CORE_NETWORK=oai ROBOT_MODEL=agv GPU_RUNTIME=runc
 Start/navigation restart the app and radio; local OAI sessions are reset too.
 Save your map first. RESET_5G_SESSION=0 preserves the local OAI session services.
@@ -91,6 +93,7 @@ set_mapping_step() {
 restart_application() {
     check_gpu_runtime
     check_slam_location
+    check_navigation_location
     # The demo gNB can retain an old RFsim/NGAP context when only UE is recreated.
     # Stop the current app and RAN together; the existing Gazebo plugins start them
     # again with the selected mode. Saved maps and subscriber database persist.
@@ -127,6 +130,7 @@ case "${1:-help}" in
         [[ $# -le 2 ]] || { usage; exit 2; }
         export ROBOT_APP=mapping
         export SLAM_LOCATION=${2:-${SLAM_LOCATION:-ue}}
+        export NAV_LOCATION=ue NAV_LINK=5g
         unset MAP_FILE
         restart_application
         exec "$DEMO_DIR/launch.sh"

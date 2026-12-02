@@ -1,0 +1,5 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-10-06-38-200877-8546a63ac9e2-7
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [pointcloud_to_laserscan_node-1]: process started with pid [46]
+[INFO] [mapping_drive-2]: process started with pid [48]
+[pointcloud_to_laserscan_node-1] [INFO] [1795683998.893053261] [pointcloud_to_laserscan]: Got a subscriber to laserscan, starting pointcloud subscriber

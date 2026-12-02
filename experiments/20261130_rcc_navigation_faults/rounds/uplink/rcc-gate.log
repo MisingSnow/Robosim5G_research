@@ -1,0 +1,1 @@
+2026-11-30T07:14:23.787300790Z [navigation_drive-12] [WARN] [1796022863.784319847] [rcc_navigation_gate]: Holding zero velocity for goal 3f7f235df301425aa8c43b6ddc861672: scan has no fresh data. Send a new goal to resume.

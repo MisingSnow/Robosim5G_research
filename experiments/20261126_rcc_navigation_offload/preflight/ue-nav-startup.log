@@ -1,0 +1,15 @@
+2026-11-26T02:48:29.149692704Z [component_container_isolated-1] [INFO] [1795661309.145909525] [map_io]: Loading yaml file: /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map.yaml
+2026-11-26T02:48:29.158093926Z [component_container_isolated-1] [INFO] [1795661309.156364978] [map_io]: Loading image_file: /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map_rotated.png
+2026-11-26T02:48:29.179451163Z [component_container_isolated-1] [INFO] [1795661309.176697794] [map_io]: Read map /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map_rotated.png: 286 X 423 map @ 0.05 m/cell
+2026-11-26T02:48:29.351611843Z [component_container_isolated-1] [INFO] [1795661309.349764602] [map_server]: Creating bond (map_server) to lifecycle manager.
+2026-11-26T02:48:29.511344142Z [component_container_isolated-1] [INFO] [1795661309.500707528] [amcl]: Setting pose (2.011000): 0.000 0.000 0.000
+2026-11-26T02:48:29.511364961Z [component_container_isolated-1] [INFO] [1795661309.501698735] [amcl]: Creating bond (amcl) to lifecycle manager.
+2026-11-26T02:48:29.638998000Z [component_container_isolated-1] [INFO] [1795661309.633156262] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+2026-11-26T02:48:32.042044475Z [component_container_isolated-1] [INFO] [1795661312.041030234] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+2026-11-26T02:48:32.153350597Z [component_container_isolated-1] [INFO] [1795661312.152754033] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+2026-11-26T02:48:33.829330213Z [component_container_isolated-1] [INFO] [1795661313.828317525] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+2026-11-26T02:48:33.951338092Z [component_container_isolated-1] [INFO] [1795661313.949206685] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+2026-11-26T02:48:34.736450685Z [component_container_isolated-1] [INFO] [1795661314.734334247] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+2026-11-26T02:48:34.867930694Z [component_container_isolated-1] [INFO] [1795661314.866095225] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+2026-11-26T02:48:34.987795605Z [component_container_isolated-1] [INFO] [1795661314.987247542] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+2026-11-26T02:48:35.113935410Z [component_container_isolated-1] [INFO] [1795661315.112480658] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m

@@ -1,0 +1,15 @@
+7a84832c5dd1 ue_turtlebot Up 4 minutes (healthy)
+31feef1386bf rcc Up 4 minutes
+3adf088ac9e7 simulation Up 4 minutes
+8a481f0654ac oai-gNB1 Up 4 minutes (healthy)
+fefb58b2dfdc oai-pcf Up 14 minutes (healthy)
+614edd142f7d oai-smf Up 4 minutes (healthy)
+062da4534031 oai-amf Up 4 minutes (healthy)
+3c9c4558e01b oai-ausf Up 14 minutes (healthy)
+5e1971a6d946 oai-udm Up 14 minutes (healthy)
+b79693ce778e oai-udr Up 14 minutes (healthy)
+00e8da40146b mysql Up 14 minutes (healthy)
+880b236f6588 oai-nrf Up 14 minutes (healthy)
+b492148f54a0 oai-ext-dn Up 14 minutes (healthy)
+9dbafc8c1d5d oai-upf Up 4 minutes (healthy)
+8d228ef3076f discovery-server Up 14 minutes

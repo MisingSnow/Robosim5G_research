@@ -1,0 +1,64 @@
+{
+  "traffic_window_wall_ns": [
+    1796023985709866007,
+    1796023991709866007
+  ],
+  "source_pcap": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/ue-oaitun_ue1.pcap",
+  "source_pcap_sha256": "66011bffa974ccfb3cd1bb31e850aaf4edd57045619af297a0cab29126c842d9",
+  "down_ipv4_bytes": 7622004,
+  "packet_counts": {
+    "all": 9701,
+    "ipv4_fragments": 5748,
+    "reassembled_udp_datagrams": 2874
+  },
+  "ipv4_bytes_by_udp_port": {
+    "57125->9919": 1531756,
+    "57125->9917": 1529232,
+    "57125->9911": 1525332,
+    "57125->9915": 1513752,
+    "57125->9913": 1511420,
+    "47723->9915": 10512
+  },
+  "ipv4_bytes_by_rtps_participant_prefix": {
+    "010f6cd31c00acb400000000": 7611492,
+    "010f6cd3e30046c800000000": 10512
+  },
+  "ipv4_bytes_by_payload_class": {
+    "other_rtps": 321964,
+    "ros_graph_data": 7300040,
+    "incomplete_fragments": 0
+  },
+  "ros_graph_data": {
+    "010f6cd31c00acb40000000000000103": {
+      "ipv4_bytes": 7300040,
+      "unique_dds_sequences": 1,
+      "additional_observations_of_identical_sequence": 2873,
+      "example": {
+        "first_sequence": 168,
+        "first_wall_ns": 1796023985711976000,
+        "nodes": [
+          {
+            "namespace": "/",
+            "name": "rviz2",
+            "reader_gids": 30,
+            "writer_gids": 10
+          },
+          {
+            "namespace": "/",
+            "name": "transform_listener_impl_5ea219f78550",
+            "reader_gids": 4,
+            "writer_gids": 1
+          },
+          {
+            "namespace": "/",
+            "name": "rviz_navigation_dialog_action_client",
+            "reader_gids": 27,
+            "writer_gids": 22
+          }
+        ],
+        "payload_sha256": "b91a6cae851cfc5f1f28d4e8559e9d144c87078f6ce5c163dfa3851cc1fa6be4"
+      }
+    }
+  },
+  "scope": "Group A primary interface and archived measurement window. Categories use the IPv4 total length of packets carrying the observed payloads, including fragments."
+}

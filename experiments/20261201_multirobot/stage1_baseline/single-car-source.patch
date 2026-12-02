@@ -1,0 +1,1171 @@
+diff --git a/demo_containerized/check_runtime.sh b/demo_containerized/check_runtime.sh
+index 1896475..8a3aac7 100644
+--- a/demo_containerized/check_runtime.sh
++++ b/demo_containerized/check_runtime.sh
+@@ -41,3 +41,52 @@ check_slam_location() {
+         fi
+     done
+ }
++
++check_navigation_location() {
++    export NAV_LOCATION=${NAV_LOCATION:-ue}
++    case "$NAV_LOCATION" in
++        ue) export NAV_LINK=${NAV_LINK:-5g} ;;
++        rcc) export NAV_LINK=${NAV_LINK:-direct} ;;
++        *) echo "ERROR: NAV_LOCATION must be ue or rcc." >&2; return 1 ;;
++    esac
++
++    if [[ "$NAV_LOCATION" == ue && "$NAV_LINK" == 5g ]]; then
++        return 0
++    fi
++    if [[ "$NAV_LOCATION" != rcc || ( "$NAV_LINK" != direct && "$NAV_LINK" != 5g ) ||
++          "${ROBOT_APP:-navigation}" != navigation || "${CORE_NETWORK:-oai}" != oai ||
++          "${ROBOT_MODEL:-agv}" != agv ]]; then
++        echo "ERROR: RCC navigation requires ROBOT_APP=navigation, CORE_NETWORK=oai, ROBOT_MODEL=agv and NAV_LINK=direct or 5g. UE navigation uses NAV_LINK=5g." >&2
++        return 1
++    fi
++
++    local image capability
++    for image in ue_amr:latest rcc:latest; do
++        if ! capability=$(docker image inspect --format '{{index .Config.Labels "org.robosim5g.nav-location-selector"}}' "$image") ||
++           [[ "$capability" != 1 ]]; then
++            echo "ERROR: $image lacks RCC navigation support. Rebuild with python3 tools/agv/rebuild_cached_images.py --activate." >&2
++            return 1
++        fi
++    done
++
++    if [[ -n "${MAP_FILE:-}" ]]; then
++        if [[ "$MAP_FILE" != /maps/* ]]; then
++            echo "ERROR: Use a default map or a saved RCC navigation map under /maps/." >&2
++            return 1
++        fi
++        docker run --rm --network none --entrypoint python3 -v "$DEMO_DIR/maps:/maps:ro" rcc:latest -c '
++from pathlib import Path
++import sys
++
++import yaml
++
++path = Path(sys.argv[1])
++try:
++    image = path.parent / yaml.safe_load(path.read_text())["image"]
++    if not image.is_file() or not image.stat().st_size:
++        raise ValueError(f"Missing or empty occupancy image {image}")
++except (OSError, TypeError, KeyError, ValueError, yaml.YAMLError) as error:
++    raise SystemExit(f"ERROR: Cannot load navigation map {path}: {error}")
++' "$MAP_FILE"
++    fi
++}
+diff --git a/demo_containerized/images/rcc/Dockerfile b/demo_containerized/images/rcc/Dockerfile
+index b0d6e89..1c38cca 100644
+--- a/demo_containerized/images/rcc/Dockerfile
++++ b/demo_containerized/images/rcc/Dockerfile
+@@ -5,6 +5,7 @@ FROM ubuntu:22.04
+ ENV DEBIAN_FRONTEND=noninteractive
+ ENV ROS_DISTRO=humble
+ LABEL org.robosim5g.slam-location-selector="1"
++LABEL org.robosim5g.nav-location-selector="1"
+ 
+ RUN apt-get update && apt-get install -y curl gnupg2 lsb-release
+ 
+@@ -37,6 +38,9 @@ WORKDIR /app
+ # Build from demo_containerized/images so the CAD resources have one source.
+ COPY rcc/rviz_rcc rviz_rcc
+ COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
++COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml rviz_rcc/src/rviz_launch/params/agv.yaml
++COPY simulation/nav_stack/src/ign_turtlebot/maps/ rviz_rcc/src/rviz_launch/maps/
++COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
+ COPY simulation/gazebo_launch/src/robosim_agv_description rviz_rcc/src/robosim_agv_description
+ COPY rcc/dds.xml dds.xml
+ RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
+@@ -45,6 +49,10 @@ RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
+ RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && \
+     test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml && \
+     grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
++RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && \
++    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && \
++    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && \
++    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
+ 
+ COPY rcc/wait_for_nav_stack.sh wait_for_nav_stack.sh
+ RUN chmod +x /app/wait_for_nav_stack.sh
+diff --git a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt
+index ccccb17..583512d 100644
+--- a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt
++++ b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt
+@@ -3,16 +3,19 @@ project(rviz_launch)
+ 
+ find_package(ament_cmake REQUIRED)
+ 
+-install(DIRECTORY launch rviz
++install(DIRECTORY launch maps rviz
+     DESTINATION share/${PROJECT_NAME}/
+ )
+-# The image build copies the canonical UE/RCC SLAM configuration here.
+-install(FILES params/slam_mapping.yaml
++# The image build stages the navigation map, parameters and gate from the shared sources.
++install(FILES params/slam_mapping.yaml params/agv.yaml
+     DESTINATION share/${PROJECT_NAME}/params
+ )
+ install(PROGRAMS scripts/mapping_teleop.py
+     DESTINATION lib/${PROJECT_NAME} RENAME mapping_teleop
+ )
++install(PROGRAMS scripts/navigation_drive.py
++    DESTINATION lib/${PROJECT_NAME} RENAME navigation_drive
++)
+ 
+ 
+ ament_package()
+diff --git a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py
+index ed15448..623f875 100644
+--- a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py
++++ b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py
+@@ -2,13 +2,11 @@
+ import os
+ from ament_index_python.packages import get_package_share_directory
+ from launch import LaunchDescription
+-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
++from launch.actions import DeclareLaunchArgument, GroupAction, IncludeLaunchDescription
+ from launch.conditions import IfCondition
+ from launch.launch_description_sources import PythonLaunchDescriptionSource
+ from launch.substitutions import LaunchConfiguration, PathJoinSubstitution, PythonExpression
+-from launch_ros.actions import Node
+-
+-
++from launch_ros.actions import Node, SetRemap
+ 
+ 
+ def generate_launch_description():
+@@ -18,8 +16,12 @@ def generate_launch_description():
+ 
+     robot_app = LaunchConfiguration('robot_app')
+     slam_location = LaunchConfiguration('slam_location')
++    nav_location = LaunchConfiguration('nav_location')
++    rcc_navigation = IfCondition(PythonExpression([
++        "'", robot_app, "' == 'navigation' and '", nav_location, "' == 'rcc'",
++    ]))
+     rviz_config_dir = PathJoinSubstitution([
+-        get_package_share_directory('rviz_launch'),
++        package,
+         'rviz',
+         PythonExpression(["'agv_mapping.rviz' if '", robot_app,
+                           "' == 'mapping' else 'agv_navigation.rviz'"]),
+@@ -34,6 +36,11 @@ def generate_launch_description():
+                               choices=['ue', 'rcc']),
+         DeclareLaunchArgument('slam_params_file',
+                               default_value=os.path.join(package, 'params', 'slam_mapping.yaml')),
++        DeclareLaunchArgument('nav_location', default_value=os.environ.get('NAV_LOCATION', 'ue'),
++                              choices=['ue', 'rcc']),
++        DeclareLaunchArgument(
++            'map', default_value=os.environ.get('MAP_FILE') or os.path.join(package, 'maps', 'map.yaml'),
++        ),
+         IncludeLaunchDescription(
+             PythonLaunchDescriptionSource(os.path.join(slam, 'launch', 'online_async_launch.py')),
+             condition=IfCondition(PythonExpression([
+@@ -44,6 +51,35 @@ def generate_launch_description():
+                 'slam_params_file': LaunchConfiguration('slam_params_file'),
+             }.items(),
+         ),
++        GroupAction(
++            condition=rcc_navigation,
++            actions=[
++                # Humble routes controller commands to the smoother via cmd_vel_nav.
++                # Redirect its output and all recovery behavior outputs to the same gate.
++                SetRemap(src='velocity_smoother:cmd_vel_smoothed', dst='/navigation/cmd_vel_raw'),
++                SetRemap(src='behavior_server:cmd_vel', dst='/navigation/cmd_vel_raw'),
++                IncludeLaunchDescription(
++                    PythonLaunchDescriptionSource(os.path.join(
++                        get_package_share_directory('nav2_bringup'), 'launch', 'bringup_launch.py',
++                    )),
++                    launch_arguments={
++                        'map': LaunchConfiguration('map'),
++                        'use_sim_time': use_sim_time,
++                        'params_file': os.path.join(package, 'params', 'agv.yaml'),
++                        # The component load service can stall at startup with RCC's discovery profile.
++                        'use_composition': 'False',
++                    }.items(),
++                ),
++            ],
++        ),
++        Node(
++            condition=rcc_navigation,
++            package='rviz_launch',
++            executable='navigation_drive',
++            name='rcc_navigation_gate',
++            parameters=[{'role': 'rcc', 'use_sim_time': False}],
++            output='screen',
++        ),
+         Node(
+             package='rviz2',
+             executable='rviz2',
+diff --git a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml
+index 23878ab..c8da7a5 100644
+--- a/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml
++++ b/demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml
+@@ -14,10 +14,17 @@
+ 	<exec_depend>launch_ros</exec_depend>
+ 	<exec_depend>rviz2</exec_depend>
+ 	<exec_depend>rclpy</exec_depend>
++	<exec_depend>action_msgs</exec_depend>
+ 	<exec_depend>geometry_msgs</exec_depend>
++	<exec_depend>nav_msgs</exec_depend>
++	<exec_depend>nav2_bringup</exec_depend>
+ 	<exec_depend>nav2_map_server</exec_depend>
++	<exec_depend>nav2_msgs</exec_depend>
+ 	<exec_depend>nav2_rviz_plugins</exec_depend>
++	<exec_depend>rosgraph_msgs</exec_depend>
++	<exec_depend>sensor_msgs</exec_depend>
+ 	<exec_depend>slam_toolbox</exec_depend>
++	<exec_depend>tf2_msgs</exec_depend>
+ 	<exec_depend>robosim_agv_description</exec_depend>
+ 	<exec_depend>robot_state_publisher</exec_depend>
+ 	<exec_depend>xacro</exec_depend>
+diff --git a/demo_containerized/images/rcc/wait_for_nav_stack.sh b/demo_containerized/images/rcc/wait_for_nav_stack.sh
+index 876f29c..f787fff 100755
+--- a/demo_containerized/images/rcc/wait_for_nav_stack.sh
++++ b/demo_containerized/images/rcc/wait_for_nav_stack.sh
+@@ -68,9 +68,26 @@ until timeout 10 ros2 run tf2_ros tf2_echo map base_link 2>/dev/null | grep -q "
+ done
+ 
+ # 5. Wait for the Navigate to Pose action server to be available
+-# This ensures the behavior tree and controller server are ready to accept goals
+ echo "Localization ready. Waiting for Navigate to Pose action server..."
+-until timeout 10 ros2 action list --no-daemon 2>/dev/null | grep -q "^/navigate_to_pose$"; do
++nav_action_ready() {
++  timeout 10 python3 - <<'PY'
++import rclpy
++from nav2_msgs.action import NavigateToPose
++from rclpy.action import ActionClient
++
++rclpy.init()
++node = rclpy.create_node('rcc_navigation_readiness')
++client = ActionClient(node, NavigateToPose, '/navigate_to_pose')
++try:
++    ready = client.wait_for_server(timeout_sec=7.0)
++finally:
++    client.destroy()
++    node.destroy_node()
++    rclpy.shutdown()
++raise SystemExit(0 if ready else 1)
++PY
++}
++until nav_action_ready 2>/dev/null; do
+   check_deadline
+   echo "Navigate to Pose action server not available yet..."
+   sleep 2
+@@ -81,5 +98,5 @@ done
+ echo "Action server available. Allowing controller server to warm up..."
+ sleep 3
+ 
+-echo "ROBOT IS FULLY READY. Starting RViz..."
++echo "ROBOT IS FULLY READY. RViz is available."
+ exec "$@"
+diff --git a/demo_containerized/images/simulation/images/ue_amr/Dockerfile b/demo_containerized/images/simulation/images/ue_amr/Dockerfile
+index f9692b8..bba71c4 100644
+--- a/demo_containerized/images/simulation/images/ue_amr/Dockerfile
++++ b/demo_containerized/images/simulation/images/ue_amr/Dockerfile
+@@ -72,6 +72,8 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
+ RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node || \
+     (apt-get update && apt-get install -y ros-humble-slam-toolbox && rm -rf /var/lib/apt/lists/*)
+ RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
++RUN test -x /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive
++LABEL org.robosim5g.nav-location-selector="1"
+ # Source the ROS setup file
+ RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
+ RUN echo "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp" >> ~/.bashrc
+diff --git a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt
+index 132b4b4..758bd60 100644
+--- a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt
++++ b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt
+@@ -17,6 +17,9 @@ install(DIRECTORY launch  maps params
+ install(PROGRAMS scripts/mapping_drive.py
+   DESTINATION lib/${PROJECT_NAME} RENAME mapping_drive
+ )
++install(PROGRAMS scripts/navigation_drive.py
++  DESTINATION lib/${PROJECT_NAME} RENAME navigation_drive
++)
+ 
+ if(BUILD_TESTING)
+   find_package(ament_lint_auto REQUIRED)
+diff --git a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
+index f72e804..b37e70e 100644
+--- a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
++++ b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
+@@ -8,6 +8,7 @@ from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
+ from launch.conditions import IfCondition
+ from launch.launch_description_sources import PythonLaunchDescriptionSource
+ from launch.substitutions import LaunchConfiguration, PathJoinSubstitution, PythonExpression
++from launch_ros.actions import Node
+ 
+ 
+ def generate_launch_description():
+@@ -15,6 +16,7 @@ def generate_launch_description():
+     robot_model = LaunchConfiguration('robot_model')
+     params_file = LaunchConfiguration('params_file')
+     robot_app = LaunchConfiguration('robot_app')
++    nav_location = LaunchConfiguration('nav_location')
+     default_params = PathJoinSubstitution([
+         package_path, 'params',
+         PythonExpression(["'agv.yaml' if '", robot_model,
+@@ -32,6 +34,9 @@ def generate_launch_description():
+             default_value=os.environ.get('ROBOT_MODEL', 'agv'),
+             choices=['agv', 'turtlebot3'],
+         ),
++        DeclareLaunchArgument(
++            'nav_location', default_value=os.environ.get('NAV_LOCATION', 'ue'), choices=['ue', 'rcc'],
++        ),
+         DeclareLaunchArgument(
+             'map', default_value=os.environ.get('MAP_FILE') or os.path.join(package_path, 'maps', 'map.yaml'),
+             description='Full path to the occupancy map',
+@@ -50,11 +55,20 @@ def generate_launch_description():
+             PythonLaunchDescriptionSource(os.path.join(
+                 get_package_share_directory('nav2_bringup'), 'launch', 'bringup_launch.py'
+             )),
+-            condition=IfCondition(PythonExpression(["'", robot_app, "' == 'navigation'"])),
++            condition=IfCondition(PythonExpression([
++                "'", robot_app, "' == 'navigation' and '", nav_location, "' == 'ue'",
++            ])),
+             launch_arguments={
+                 'map': LaunchConfiguration('map'),
+                 'use_sim_time': LaunchConfiguration('use_sim_time'),
+                 'params_file': params_file,
+             }.items(),
+         ),
++        Node(
++            package='ign_turtlebot', executable='navigation_drive', name='ue_navigation_gate',
++            parameters=[{'role': 'ue', 'use_sim_time': False}], output='screen',
++            condition=IfCondition(PythonExpression([
++                "'", robot_app, "' == 'navigation' and '", nav_location, "' == 'rcc'",
++            ])),
++        ),
+     ])
+diff --git a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml
+index 512d74e..c08af62 100644
+--- a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml
++++ b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml
+@@ -17,7 +17,10 @@
+   <exec_depend>slam_toolbox</exec_depend>
+   <exec_depend>nav2_map_server</exec_depend>
+   <exec_depend>rclpy</exec_depend>
++  <exec_depend>action_msgs</exec_depend>
+   <exec_depend>geometry_msgs</exec_depend>
++  <exec_depend>nav_msgs</exec_depend>
++  <exec_depend>rosgraph_msgs</exec_depend>
+   <exec_depend>sensor_msgs</exec_depend>
+   <exec_depend>pointcloud_to_laserscan</exec_depend>
+   <exec_depend>ros_ign_bridge</exec_depend>
+diff --git a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt
+index 132b4b4..758bd60 100644
+--- a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt
++++ b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt
+@@ -17,6 +17,9 @@ install(DIRECTORY launch  maps params
+ install(PROGRAMS scripts/mapping_drive.py
+   DESTINATION lib/${PROJECT_NAME} RENAME mapping_drive
+ )
++install(PROGRAMS scripts/navigation_drive.py
++  DESTINATION lib/${PROJECT_NAME} RENAME navigation_drive
++)
+ 
+ if(BUILD_TESTING)
+   find_package(ament_lint_auto REQUIRED)
+diff --git a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
+index f72e804..b37e70e 100644
+--- a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
++++ b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py
+@@ -8,6 +8,7 @@ from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
+ from launch.conditions import IfCondition
+ from launch.launch_description_sources import PythonLaunchDescriptionSource
+ from launch.substitutions import LaunchConfiguration, PathJoinSubstitution, PythonExpression
++from launch_ros.actions import Node
+ 
+ 
+ def generate_launch_description():
+@@ -15,6 +16,7 @@ def generate_launch_description():
+     robot_model = LaunchConfiguration('robot_model')
+     params_file = LaunchConfiguration('params_file')
+     robot_app = LaunchConfiguration('robot_app')
++    nav_location = LaunchConfiguration('nav_location')
+     default_params = PathJoinSubstitution([
+         package_path, 'params',
+         PythonExpression(["'agv.yaml' if '", robot_model,
+@@ -32,6 +34,9 @@ def generate_launch_description():
+             default_value=os.environ.get('ROBOT_MODEL', 'agv'),
+             choices=['agv', 'turtlebot3'],
+         ),
++        DeclareLaunchArgument(
++            'nav_location', default_value=os.environ.get('NAV_LOCATION', 'ue'), choices=['ue', 'rcc'],
++        ),
+         DeclareLaunchArgument(
+             'map', default_value=os.environ.get('MAP_FILE') or os.path.join(package_path, 'maps', 'map.yaml'),
+             description='Full path to the occupancy map',
+@@ -50,11 +55,20 @@ def generate_launch_description():
+             PythonLaunchDescriptionSource(os.path.join(
+                 get_package_share_directory('nav2_bringup'), 'launch', 'bringup_launch.py'
+             )),
+-            condition=IfCondition(PythonExpression(["'", robot_app, "' == 'navigation'"])),
++            condition=IfCondition(PythonExpression([
++                "'", robot_app, "' == 'navigation' and '", nav_location, "' == 'ue'",
++            ])),
+             launch_arguments={
+                 'map': LaunchConfiguration('map'),
+                 'use_sim_time': LaunchConfiguration('use_sim_time'),
+                 'params_file': params_file,
+             }.items(),
+         ),
++        Node(
++            package='ign_turtlebot', executable='navigation_drive', name='ue_navigation_gate',
++            parameters=[{'role': 'ue', 'use_sim_time': False}], output='screen',
++            condition=IfCondition(PythonExpression([
++                "'", robot_app, "' == 'navigation' and '", nav_location, "' == 'rcc'",
++            ])),
++        ),
+     ])
+diff --git a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml
+index 512d74e..c08af62 100644
+--- a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml
++++ b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml
+@@ -17,7 +17,10 @@
+   <exec_depend>slam_toolbox</exec_depend>
+   <exec_depend>nav2_map_server</exec_depend>
+   <exec_depend>rclpy</exec_depend>
++  <exec_depend>action_msgs</exec_depend>
+   <exec_depend>geometry_msgs</exec_depend>
++  <exec_depend>nav_msgs</exec_depend>
++  <exec_depend>rosgraph_msgs</exec_depend>
+   <exec_depend>sensor_msgs</exec_depend>
+   <exec_depend>pointcloud_to_laserscan</exec_depend>
+   <exec_depend>ros_ign_bridge</exec_depend>
+diff --git a/demo_containerized/launch.sh b/demo_containerized/launch.sh
+index c743817..7e3f1be 100755
+--- a/demo_containerized/launch.sh
++++ b/demo_containerized/launch.sh
+@@ -1,6 +1,7 @@
+ #!/bin/bash
+ # Unified launch script for RoboSim5G containerized demo
+ # Usage: ROBOT_APP=navigation|mapping SLAM_LOCATION=ue|rcc ROBOT_MODEL=agv|turtlebot3 CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
++# For AGV RCC navigation, add NAV_LOCATION=rcc NAV_LINK=direct (default) or NAV_LINK=5g.
+ #
+ # When CORE_NETWORK=external the script skips launching any local core network
+ # containers. Configuration is read from external.env (in this directory) or
+@@ -33,6 +34,7 @@ if [[ ! "$ROBOT_APP" =~ ^(navigation|mapping)$ ]]; then
+     exit 1
+ fi
+ check_slam_location
++check_navigation_location
+ mkdir -p "$DEMO_DIR/maps"
+ 
+ echo "=== Starting RoboSim5G containerized demo with $CORE_NETWORK core network ==="
+diff --git a/demo_containerized/mapping.sh b/demo_containerized/mapping.sh
+index 656db53..a3ccbfa 100755
+--- a/demo_containerized/mapping.sh
++++ b/demo_containerized/mapping.sh
+@@ -18,7 +18,9 @@ Usage: ./mapping.sh start [ue|rcc] | fast | precise | perf | teleop [--speed MPS
+                      Defaults: --speed 0.20 --turn 0.35; limits: 0.20 m/s, 0.50 rad/s.
+   status             Show mode, map metadata and actual lidar range health at RCC.
+   save NAME          Save /map at RCC to maps/NAME.yaml and maps/NAME.pgm.
+-  navigation [NAME]  Start normal navigation; use saved NAME if supplied.
++  navigation [NAME]  Start UE navigation by default; use saved NAME if supplied.
++                     NAV_LOCATION=rcc selects AGV RCC navigation. NAV_LINK=direct
++                     uses Docker/IP (default at RCC), NAV_LINK=5g uses OAI 5G.
+ Optional environment: CORE_NETWORK=oai ROBOT_MODEL=agv GPU_RUNTIME=runc
+ Start/navigation restart the app and radio; local OAI sessions are reset too.
+ Save your map first. RESET_5G_SESSION=0 preserves the local OAI session services.
+@@ -91,6 +93,7 @@ set_mapping_step() {
+ restart_application() {
+     check_gpu_runtime
+     check_slam_location
++    check_navigation_location
+     # The demo gNB can retain an old RFsim/NGAP context when only UE is recreated.
+     # Stop the current app and RAN together; the existing Gazebo plugins start them
+     # again with the selected mode. Saved maps and subscriber database persist.
+@@ -127,6 +130,7 @@ case "${1:-help}" in
+         [[ $# -le 2 ]] || { usage; exit 2; }
+         export ROBOT_APP=mapping
+         export SLAM_LOCATION=${2:-${SLAM_LOCATION:-ue}}
++        export NAV_LOCATION=ue NAV_LINK=5g
+         unset MAP_FILE
+         restart_application
+         exec "$DEMO_DIR/launch.sh"
+diff --git a/demo_containerized/oai/docker-compose-ue.yml b/demo_containerized/oai/docker-compose-ue.yml
+index 584472b..863dfd1 100644
+--- a/demo_containerized/oai/docker-compose-ue.yml
++++ b/demo_containerized/oai/docker-compose-ue.yml
+@@ -18,6 +18,8 @@ services:
+             ROBOT_MODEL: ${ROBOT_MODEL:-agv}
+             ROBOT_APP: ${ROBOT_APP:-navigation}
+             SLAM_LOCATION: ${SLAM_LOCATION:-ue}
++            NAV_LOCATION: ${NAV_LOCATION:-ue}
++            NAV_LINK: ${NAV_LINK:-5g}
+             MAP_FILE: ${MAP_FILE:-}
+         networks:
+             public_net:
+@@ -36,6 +38,28 @@ services:
+                 export ROS_DISCOVERY_SERVER="${ROS_DISCOVERY_SERVER}"
+                 export IGN_IP=192.168.73.150
+                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
++                if [ "$$NAV_LINK" = direct ]; then
++                    # Keep the radio connected, but expose only the Docker IPv4 locator to DDS.
++                    # Update the container copy so diagnostics and the application use one profile.
++                    python3 - "${IP_ROBOT_1}" <<'PY' || exit 1
++                from ipaddress import IPv4Address
++                from pathlib import Path
++                import sys
++                import xml.etree.ElementTree as ET
++
++                path = Path('/app/dds.xml')
++                namespace = 'http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles.xsd'
++                ET.register_namespace('', namespace)
++                profile = ET.parse(path)
++                whitelist = profile.find(f'.//{{{namespace}}}interfaceWhiteList')
++                whitelist.clear()
++                for address in (str(IPv4Address(sys.argv[1])), '127.0.0.1'):
++                    ET.SubElement(whitelist, f'{{{namespace}}}address').text = address
++                temporary = path.with_suffix('.xml.direct')
++                profile.write(temporary, encoding='utf-8')
++                temporary.replace(path)
++                PY
++                fi
+                 /opt/oai-nr-ue/bin/nr-uesoftmodem -O /opt/oai-nr-ue/etc/nr-ue.yaml -E --rfsim -r 106 --numerology 1 -C ${UE_CARRIER_FREQ:-3619200000} --rfsimulator.serveraddr ${IP_GNB} --log_config.global_log_options level,nocolor,time &
+                 bash /app/wait_for_ue_connected.sh || exit 1
+                 (
+@@ -63,8 +87,12 @@ services:
+             - DISPLAY=${DISPLAY}
+             - QT_X11_NO_MITSHM=1
+             - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
++            - ROBOT_MODEL=${ROBOT_MODEL:-agv}
+             - ROBOT_APP=${ROBOT_APP:-navigation}
+             - SLAM_LOCATION=${SLAM_LOCATION:-ue}
++            - NAV_LOCATION=${NAV_LOCATION:-ue}
++            - NAV_LINK=${NAV_LINK:-5g}
++            - MAP_FILE=${MAP_FILE:-}
+             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
+             - DRI_PRIME=${DRI_PRIME:-1}
+             - NVIDIA_VISIBLE_DEVICES=all
+@@ -72,6 +100,7 @@ services:
+         volumes:
+             - /tmp/.X11-unix:/tmp/.X11-unix:rw
+             - ${DEMO_PROJECT_PATH}/maps:/maps
++            - ${DEMO_PROJECT_PATH}/images/rcc/dds_navigation.xml:/app/dds_navigation.xml:ro
+         stdin_open: true
+         tty: true
+         runtime: ${GPU_RUNTIME:-runc}
+@@ -92,6 +121,9 @@ services:
+                 fi
+                 export ROS_DISCOVERY_SERVER="192.168.70.159:11811"
+                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
++                if [ "$$NAV_LOCATION" = rcc ]; then
++                    export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds_navigation.xml
++                fi
+                 ip route add ${UE_ROUTE_SUBNET:-10.0.0.0/24} via ${UE_ROUTE_GW:-192.168.70.134} dev eth0
+                 # Show RViz before waiting: AMCL needs the user's initial pose.
+                 ros2 launch rviz_launch rviz_launch.launch.py &
+@@ -139,6 +171,8 @@ services:
+             - ROBOT_MODEL=${ROBOT_MODEL:-agv}
+             - ROBOT_APP=${ROBOT_APP:-navigation}
+             - SLAM_LOCATION=${SLAM_LOCATION:-ue}
++            - NAV_LOCATION=${NAV_LOCATION:-ue}
++            - NAV_LINK=${NAV_LINK:-5g}
+             - MAP_FILE=${MAP_FILE:-}
+             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
+             - DRI_PRIME=${DRI_PRIME:-1}
+diff --git a/tools/agv/rebuild_cached_images.py b/tools/agv/rebuild_cached_images.py
+index 1f92873..b52a258 100644
+--- a/tools/agv/rebuild_cached_images.py
++++ b/tools/agv/rebuild_cached_images.py
+@@ -48,6 +48,7 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
+ '''),
+         ('ue_amr', SIM / 'images/ue_amr', '''FROM ue_amr:latest
+ LABEL org.robosim5g.slam-location-selector="1"
++LABEL org.robosim5g.nav-location-selector="1"
+ COPY nav_stack /app/robot_logic
+ COPY dds.xml /app/dds.xml
+ COPY --chmod=0755 wait_for_ue_connected.sh /app/wait_for_ue_connected.sh
+@@ -55,17 +56,23 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
+ RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node
+ RUN test -x /app/robot_logic/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node
+ RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
++RUN test -x /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive
+ '''),
+         ('rcc', IMAGES, '''FROM rcc:latest
+ LABEL org.robosim5g.slam-location-selector="1"
++LABEL org.robosim5g.nav-location-selector="1"
+ COPY rcc/rviz_rcc /app/rviz_rcc
+ COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml /app/rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
++COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml /app/rviz_rcc/src/rviz_launch/params/agv.yaml
++COPY simulation/nav_stack/src/ign_turtlebot/maps/ /app/rviz_rcc/src/rviz_launch/maps/
++COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py /app/rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
+ COPY simulation/gazebo_launch/src/robosim_agv_description /app/rviz_rcc/src/robosim_agv_description
+ COPY rcc/dds.xml /app/dds.xml
+ COPY --chmod=0755 rcc/wait_for_nav_stack.sh /app/wait_for_nav_stack.sh
+ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/rviz_rcc/build /app/rviz_rcc/install /app/rviz_rcc/log && cd /app/rviz_rcc && colcon build --executor sequential"
+ RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml
+ RUN grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
++RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
+ '''),
+     ]
+     with tempfile.TemporaryDirectory(prefix='robosim-agv-build-') as temporary:
+diff --git a/demo_containerized/images/rcc/dds_navigation.xml b/demo_containerized/images/rcc/dds_navigation.xml
+new file mode 100644
+index 0000000..83ebcdb
+--- /dev/null
++++ b/demo_containerized/images/rcc/dds_navigation.xml
+@@ -0,0 +1,28 @@
++<?xml version="1.0" encoding="UTF-8" ?>
++<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles.xsd">
++    <transport_descriptors>
++        <transport_descriptor>
++            <transport_id>rcc_navigation_udp</transport_id>
++            <type>UDPv4</type>
++            <maxMessageSize>1400</maxMessageSize>
++            <sendBufferSize>1048576</sendBufferSize>
++            <receiveBufferSize>1048576</receiveBufferSize>
++            <non_blocking_send>true</non_blocking_send>
++            <interfaceWhiteList>
++                <address>192.168.70.151</address>
++                <address>127.0.0.1</address>
++            </interfaceWhiteList>
++        </transport_descriptor>
++    </transport_descriptors>
++    <participant profile_name="rcc_navigation" is_default_profile="true">
++        <rtps>
++            <userTransports>
++                <transport_id>rcc_navigation_udp</transport_id>
++            </userTransports>
++            <useBuiltinTransports>false</useBuiltinTransports>
++            <builtin>
++                <avoid_builtin_multicast>true</avoid_builtin_multicast>
++            </builtin>
++        </rtps>
++    </participant>
++</profiles>
+diff --git a/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py
+new file mode 100644
+index 0000000..d273e9e
+--- /dev/null
++++ b/demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py
+@@ -0,0 +1,260 @@
++#!/usr/bin/env python3
++"""Gate RCC navigation commands and stop the simulated AGV on the UE."""
++
++import math
++import signal
++import time
++from functools import partial
++
++import rclpy
++from action_msgs.msg import GoalStatus, GoalStatusArray
++from geometry_msgs.msg import Twist, TwistStamped
++from nav_msgs.msg import Odometry
++from rclpy.clock import Clock, ClockType
++from rclpy.node import Node
++from rclpy.qos import DurabilityPolicy, QoSProfile, qos_profile_sensor_data
++from rclpy.signals import SignalHandlerOptions
++from rclpy.time import Time
++from rosgraph_msgs.msg import Clock as ClockMessage
++from sensor_msgs.msg import LaserScan
++from tf2_ros import Buffer, TransformException, TransformListener
++
++
++NANOSECONDS = 1_000_000_000
++ACTIVE_STATUSES = (
++    GoalStatus.STATUS_ACCEPTED, GoalStatus.STATUS_EXECUTING, GoalStatus.STATUS_CANCELING,
++)
++NAVIGATION_ACTIONS = ('navigate_to_pose', 'navigate_through_poses')
++
++
++def stamp_ns(stamp):
++    return stamp.sec * NANOSECONDS + stamp.nanosec
++
++
++class NavigationDrive(Node):
++    def __init__(self):
++        super().__init__('navigation_drive')
++        self.role = self.declare_parameter('role', 'ue').value
++        if self.role not in ('rcc', 'ue'):
++            raise ValueError('role must be rcc or ue')
++        self.command_timeout = self.positive_parameter('command_timeout', 0.75)
++        self.linear_limit = self.positive_parameter('max_linear_speed', 0.35)
++        self.angular_limit = self.positive_parameter('max_angular_speed', 0.60)
++        self.goal_states = {}
++        self.goal_id = None
++        self.inhibited_goals = set()
++        self.goal_started_wall_ns = None
++        self.goal_started_at = None
++        self.command = None
++        self.command_received_at = None
++        self.command_stamp_ns = None
++
++        command_qos = QoSProfile(depth=1)
++        status_qos = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
++        for action in NAVIGATION_ACTIONS:
++            self.create_subscription(
++                GoalStatusArray, f'/{action}/_action/status',
++                partial(self.receive_status, action), status_qos,
++            )
++        if self.role == 'rcc':
++            self.state_timeout = self.positive_parameter('state_timeout', 1.0)
++            self.perception = {}
++            self.tf_buffer = Buffer()
++            self.tf_listener = TransformListener(self.tf_buffer, self)
++            self.publisher = self.create_publisher(
++                TwistStamped, '/navigation/cmd_vel', command_qos,
++            )
++            self.create_subscription(Twist, '/navigation/cmd_vel_raw', self.receive_raw, command_qos)
++            self.create_subscription(LaserScan, '/scan', self.receive_scan, qos_profile_sensor_data)
++            self.create_subscription(
++                Odometry, '/odom',
++                lambda msg: self.receive_sensor('odom', msg.header.stamp), qos_profile_sensor_data,
++            )
++            self.create_subscription(
++                ClockMessage, '/clock', lambda msg: self.receive_sensor('clock', msg.clock),
++                qos_profile_sensor_data,
++            )
++        else:
++            self.publisher = self.create_publisher(Twist, '/cmd_vel', command_qos)
++            self.create_subscription(
++                TwistStamped, '/navigation/cmd_vel', self.receive_remote, command_qos,
++            )
++        self.create_timer(0.05, self.forward, clock=Clock(clock_type=ClockType.STEADY_TIME))
++
++    def positive_parameter(self, name, default):
++        value = float(self.declare_parameter(name, default).value)
++        if not math.isfinite(value) or value <= 0:
++            raise ValueError(f'{name} must be finite and positive')
++        return value
++
++    def receive_status(self, action, message):
++        self.goal_states[action] = {
++            bytes(status.goal_info.goal_id.uuid): status.status
++            for status in message.status_list if status.status in ACTIVE_STATUSES
++        }
++        active = {
++            (name, uuid): status
++            for name, statuses in self.goal_states.items() for uuid, status in statuses.items()
++        }
++        self.inhibited_goals.intersection_update(active)
++        executing = [goal for goal, status in active.items() if status == GoalStatus.STATUS_EXECUTING]
++        goal = executing[0] if len(active) == 1 and executing else None
++        if goal == self.goal_id:
++            return
++        # An overlap or a canceled goal cannot authorize a return to the previous command stream.
++        if self.goal_id in active:
++            self.inhibited_goals.add(self.goal_id)
++        self.goal_id = goal
++        self.goal_started_wall_ns = time.time_ns()
++        self.goal_started_at = time.monotonic()
++        self.command = None
++        self.command_received_at = None
++        self.command_stamp_ns = None
++        self.publish(Twist())
++
++    def goal_can_move(self):
++        return self.goal_id is not None and self.goal_id not in self.inhibited_goals
++
++    def inhibit(self, reason):
++        if self.goal_can_move():
++            self.inhibited_goals.add(self.goal_id)
++            self.get_logger().warning(
++                f'Holding zero velocity for goal {self.goal_id[1].hex()}: {reason}. '
++                'Send a new goal to resume.'
++            )
++        self.command = None
++        self.command_received_at = None
++        self.publish(Twist())
++
++    def receive_sensor(self, name, stamp):
++        value = stamp_ns(stamp)
++        previous, _ = self.perception.get(name, (0, 0))
++        if value > previous:
++            self.perception[name] = value, time.monotonic()
++        elif name == 'clock' and value < previous:
++            self.perception.clear()
++            self.inhibit('simulation clock moved backwards')
++
++    def receive_scan(self, scan):
++        valid = sum(math.isfinite(ray) and scan.range_min <= ray <= scan.range_max for ray in scan.ranges)
++        if valid >= 10:
++            self.receive_sensor('scan', scan.header.stamp)
++
++    def perception_problem(self, now):
++        for name in ('scan', 'odom', 'clock'):
++            if name not in self.perception or now - self.perception[name][1] > self.state_timeout:
++                return f'{name} has no fresh data'
++        current_sim_ns = self.perception['clock'][0]
++        for name in ('scan', 'odom'):
++            if current_sim_ns - self.perception[name][0] > self.state_timeout * NANOSECONDS:
++                return f'{name} timestamp is too old'
++        for parent, child in (('odom', 'base_footprint'), ('map', 'odom')):
++            try:
++                transform = self.tf_buffer.lookup_transform(parent, child, Time())
++            except TransformException:
++                return f'{parent} to {child} transform is unavailable'
++            if current_sim_ns - stamp_ns(transform.header.stamp) > self.state_timeout * NANOSECONDS:
++                return f'{parent} to {child} transform is too old'
++        return None
++
++    def bounded_command(self, command):
++        if not all(math.isfinite(getattr(vector, axis))
++                   for vector in (command.linear, command.angular) for axis in ('x', 'y', 'z')):
++            return None
++        bounded = Twist()
++        bounded.linear.x = max(-self.linear_limit, min(self.linear_limit, command.linear.x))
++        bounded.angular.z = max(-self.angular_limit, min(self.angular_limit, command.angular.z))
++        return bounded
++
++    def receive_raw(self, command):
++        if self.goal_can_move():
++            self.accept_command(command, time.monotonic())
++
++    def receive_remote(self, message):
++        if not self.goal_can_move():
++            return
++        now = time.monotonic()
++        if self.remote_has_timed_out(now):
++            self.inhibit('remote command stream timed out')
++            return
++        sent_at = stamp_ns(message.header.stamp)
++        # The onboard and RCC containers share the host's system clock. Ignore commands
++        # stamped before the current GOAL_EXECUTING was observed locally or out of order.
++        if sent_at < self.goal_started_wall_ns:
++            return
++        if self.command_stamp_ns is not None and sent_at <= self.command_stamp_ns:
++            return
++        elapsed = time.time_ns() - sent_at
++        if (message.header.frame_id != 'base_footprint'
++                or not 0 <= elapsed <= self.command_timeout * NANOSECONDS):
++            return
++        self.command_stamp_ns = sent_at
++        self.accept_command(message.twist, now)
++
++    def accept_command(self, command, now):
++        bounded = self.bounded_command(command)
++        if bounded is None:
++            self.inhibit('invalid velocity')
++            return
++        self.command = bounded
++        self.command_received_at = now
++
++    def remote_has_timed_out(self, now):
++        last = self.command_received_at if self.command_received_at is not None else self.goal_started_at
++        if now - last > self.command_timeout:
++            return True
++        if self.command_stamp_ns is None:
++            return False
++        age = time.time_ns() - self.command_stamp_ns
++        return not 0 <= age <= self.command_timeout * NANOSECONDS
++
++    def forward(self):
++        now = time.monotonic()
++        if not self.goal_can_move():
++            self.publish(Twist())
++            return
++        if self.role == 'ue' and self.remote_has_timed_out(now):
++            self.inhibit('remote command stream timed out')
++            return
++        if self.role == 'rcc':
++            problem = self.perception_problem(now)
++            if problem:
++                self.inhibit(problem)
++                return
++        fresh = self.command_received_at is not None and now - self.command_received_at <= self.command_timeout
++        self.publish(self.command if fresh else Twist())
++
++    def publish(self, command):
++        if self.role == 'ue':
++            self.publisher.publish(command)
++            return
++        message = TwistStamped()
++        message.header.stamp.sec, message.header.stamp.nanosec = divmod(time.time_ns(), NANOSECONDS)
++        message.header.frame_id = 'base_footprint'
++        message.twist = command
++        self.publisher.publish(message)
++
++
++def stop(_signal, _frame):
++    raise KeyboardInterrupt
++
++
++def main():
++    # Publish the final zero before the ROS context is closed on a normal process stop.
++    rclpy.init(signal_handler_options=SignalHandlerOptions.NO)
++    signal.signal(signal.SIGTERM, stop)
++    node = NavigationDrive()
++    try:
++        rclpy.spin(node)
++    except KeyboardInterrupt:
++        pass
++    finally:
++        if rclpy.ok():
++            node.publish(Twist())
++        node.destroy_node()
++        if rclpy.ok():
++            rclpy.shutdown()
++
++
++if __name__ == '__main__':
++    main()
+diff --git a/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py
+new file mode 100644
+index 0000000..d273e9e
+--- /dev/null
++++ b/demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py
+@@ -0,0 +1,260 @@
++#!/usr/bin/env python3
++"""Gate RCC navigation commands and stop the simulated AGV on the UE."""
++
++import math
++import signal
++import time
++from functools import partial
++
++import rclpy
++from action_msgs.msg import GoalStatus, GoalStatusArray
++from geometry_msgs.msg import Twist, TwistStamped
++from nav_msgs.msg import Odometry
++from rclpy.clock import Clock, ClockType
++from rclpy.node import Node
++from rclpy.qos import DurabilityPolicy, QoSProfile, qos_profile_sensor_data
++from rclpy.signals import SignalHandlerOptions
++from rclpy.time import Time
++from rosgraph_msgs.msg import Clock as ClockMessage
++from sensor_msgs.msg import LaserScan
++from tf2_ros import Buffer, TransformException, TransformListener
++
++
++NANOSECONDS = 1_000_000_000
++ACTIVE_STATUSES = (
++    GoalStatus.STATUS_ACCEPTED, GoalStatus.STATUS_EXECUTING, GoalStatus.STATUS_CANCELING,
++)
++NAVIGATION_ACTIONS = ('navigate_to_pose', 'navigate_through_poses')
++
++
++def stamp_ns(stamp):
++    return stamp.sec * NANOSECONDS + stamp.nanosec
++
++
++class NavigationDrive(Node):
++    def __init__(self):
++        super().__init__('navigation_drive')
++        self.role = self.declare_parameter('role', 'ue').value
++        if self.role not in ('rcc', 'ue'):
++            raise ValueError('role must be rcc or ue')
++        self.command_timeout = self.positive_parameter('command_timeout', 0.75)
++        self.linear_limit = self.positive_parameter('max_linear_speed', 0.35)
++        self.angular_limit = self.positive_parameter('max_angular_speed', 0.60)
++        self.goal_states = {}
++        self.goal_id = None
++        self.inhibited_goals = set()
++        self.goal_started_wall_ns = None
++        self.goal_started_at = None
++        self.command = None
++        self.command_received_at = None
++        self.command_stamp_ns = None
++
++        command_qos = QoSProfile(depth=1)
++        status_qos = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
++        for action in NAVIGATION_ACTIONS:
++            self.create_subscription(
++                GoalStatusArray, f'/{action}/_action/status',
++                partial(self.receive_status, action), status_qos,
++            )
++        if self.role == 'rcc':
++            self.state_timeout = self.positive_parameter('state_timeout', 1.0)
++            self.perception = {}
++            self.tf_buffer = Buffer()
++            self.tf_listener = TransformListener(self.tf_buffer, self)
++            self.publisher = self.create_publisher(
++                TwistStamped, '/navigation/cmd_vel', command_qos,
++            )
++            self.create_subscription(Twist, '/navigation/cmd_vel_raw', self.receive_raw, command_qos)
++            self.create_subscription(LaserScan, '/scan', self.receive_scan, qos_profile_sensor_data)
++            self.create_subscription(
++                Odometry, '/odom',
++                lambda msg: self.receive_sensor('odom', msg.header.stamp), qos_profile_sensor_data,
++            )
++            self.create_subscription(
++                ClockMessage, '/clock', lambda msg: self.receive_sensor('clock', msg.clock),
++                qos_profile_sensor_data,
++            )
++        else:
++            self.publisher = self.create_publisher(Twist, '/cmd_vel', command_qos)
++            self.create_subscription(
++                TwistStamped, '/navigation/cmd_vel', self.receive_remote, command_qos,
++            )
++        self.create_timer(0.05, self.forward, clock=Clock(clock_type=ClockType.STEADY_TIME))
++
++    def positive_parameter(self, name, default):
++        value = float(self.declare_parameter(name, default).value)
++        if not math.isfinite(value) or value <= 0:
++            raise ValueError(f'{name} must be finite and positive')
++        return value
++
++    def receive_status(self, action, message):
++        self.goal_states[action] = {
++            bytes(status.goal_info.goal_id.uuid): status.status
++            for status in message.status_list if status.status in ACTIVE_STATUSES
++        }
++        active = {
++            (name, uuid): status
++            for name, statuses in self.goal_states.items() for uuid, status in statuses.items()
++        }
++        self.inhibited_goals.intersection_update(active)
++        executing = [goal for goal, status in active.items() if status == GoalStatus.STATUS_EXECUTING]
++        goal = executing[0] if len(active) == 1 and executing else None
++        if goal == self.goal_id:
++            return
++        # An overlap or a canceled goal cannot authorize a return to the previous command stream.
++        if self.goal_id in active:
++            self.inhibited_goals.add(self.goal_id)
++        self.goal_id = goal
++        self.goal_started_wall_ns = time.time_ns()
++        self.goal_started_at = time.monotonic()
++        self.command = None
++        self.command_received_at = None
++        self.command_stamp_ns = None
++        self.publish(Twist())
++
++    def goal_can_move(self):
++        return self.goal_id is not None and self.goal_id not in self.inhibited_goals
++
++    def inhibit(self, reason):
++        if self.goal_can_move():
++            self.inhibited_goals.add(self.goal_id)
++            self.get_logger().warning(
++                f'Holding zero velocity for goal {self.goal_id[1].hex()}: {reason}. '
++                'Send a new goal to resume.'
++            )
++        self.command = None
++        self.command_received_at = None
++        self.publish(Twist())
++
++    def receive_sensor(self, name, stamp):
++        value = stamp_ns(stamp)
++        previous, _ = self.perception.get(name, (0, 0))
++        if value > previous:
++            self.perception[name] = value, time.monotonic()
++        elif name == 'clock' and value < previous:
++            self.perception.clear()
++            self.inhibit('simulation clock moved backwards')
++
++    def receive_scan(self, scan):
++        valid = sum(math.isfinite(ray) and scan.range_min <= ray <= scan.range_max for ray in scan.ranges)
++        if valid >= 10:
++            self.receive_sensor('scan', scan.header.stamp)
++
++    def perception_problem(self, now):
++        for name in ('scan', 'odom', 'clock'):
++            if name not in self.perception or now - self.perception[name][1] > self.state_timeout:
++                return f'{name} has no fresh data'
++        current_sim_ns = self.perception['clock'][0]
++        for name in ('scan', 'odom'):
++            if current_sim_ns - self.perception[name][0] > self.state_timeout * NANOSECONDS:
++                return f'{name} timestamp is too old'
++        for parent, child in (('odom', 'base_footprint'), ('map', 'odom')):
++            try:
++                transform = self.tf_buffer.lookup_transform(parent, child, Time())
++            except TransformException:
++                return f'{parent} to {child} transform is unavailable'
++            if current_sim_ns - stamp_ns(transform.header.stamp) > self.state_timeout * NANOSECONDS:
++                return f'{parent} to {child} transform is too old'
++        return None
++
++    def bounded_command(self, command):
++        if not all(math.isfinite(getattr(vector, axis))
++                   for vector in (command.linear, command.angular) for axis in ('x', 'y', 'z')):
++            return None
++        bounded = Twist()
++        bounded.linear.x = max(-self.linear_limit, min(self.linear_limit, command.linear.x))
++        bounded.angular.z = max(-self.angular_limit, min(self.angular_limit, command.angular.z))
++        return bounded
++
++    def receive_raw(self, command):
++        if self.goal_can_move():
++            self.accept_command(command, time.monotonic())
++
++    def receive_remote(self, message):
++        if not self.goal_can_move():
++            return
++        now = time.monotonic()
++        if self.remote_has_timed_out(now):
++            self.inhibit('remote command stream timed out')
++            return
++        sent_at = stamp_ns(message.header.stamp)
++        # The onboard and RCC containers share the host's system clock. Ignore commands
++        # stamped before the current GOAL_EXECUTING was observed locally or out of order.
++        if sent_at < self.goal_started_wall_ns:
++            return
++        if self.command_stamp_ns is not None and sent_at <= self.command_stamp_ns:
++            return
++        elapsed = time.time_ns() - sent_at
++        if (message.header.frame_id != 'base_footprint'
++                or not 0 <= elapsed <= self.command_timeout * NANOSECONDS):
++            return
++        self.command_stamp_ns = sent_at
++        self.accept_command(message.twist, now)
++
++    def accept_command(self, command, now):
++        bounded = self.bounded_command(command)
++        if bounded is None:
++            self.inhibit('invalid velocity')
++            return
++        self.command = bounded
++        self.command_received_at = now
++
++    def remote_has_timed_out(self, now):
++        last = self.command_received_at if self.command_received_at is not None else self.goal_started_at
++        if now - last > self.command_timeout:
++            return True
++        if self.command_stamp_ns is None:
++            return False
++        age = time.time_ns() - self.command_stamp_ns
++        return not 0 <= age <= self.command_timeout * NANOSECONDS
++
++    def forward(self):
++        now = time.monotonic()
++        if not self.goal_can_move():
++            self.publish(Twist())
++            return
++        if self.role == 'ue' and self.remote_has_timed_out(now):
++            self.inhibit('remote command stream timed out')
++            return
++        if self.role == 'rcc':
++            problem = self.perception_problem(now)
++            if problem:
++                self.inhibit(problem)
++                return
++        fresh = self.command_received_at is not None and now - self.command_received_at <= self.command_timeout
++        self.publish(self.command if fresh else Twist())
++
++    def publish(self, command):
++        if self.role == 'ue':
++            self.publisher.publish(command)
++            return
++        message = TwistStamped()
++        message.header.stamp.sec, message.header.stamp.nanosec = divmod(time.time_ns(), NANOSECONDS)
++        message.header.frame_id = 'base_footprint'
++        message.twist = command
++        self.publisher.publish(message)
++
++
++def stop(_signal, _frame):
++    raise KeyboardInterrupt
++
++
++def main():
++    # Publish the final zero before the ROS context is closed on a normal process stop.
++    rclpy.init(signal_handler_options=SignalHandlerOptions.NO)
++    signal.signal(signal.SIGTERM, stop)
++    node = NavigationDrive()
++    try:
++        rclpy.spin(node)
++    except KeyboardInterrupt:
++        pass
++    finally:
++        if rclpy.ok():
++            node.publish(Twist())
++        node.destroy_node()
++        if rclpy.ok():
++            rclpy.shutdown()
++
++
++if __name__ == '__main__':
++    main()

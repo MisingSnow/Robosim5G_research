@@ -5,6 +5,7 @@ FROM ubuntu:22.04
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ROS_DISTRO=humble
 LABEL org.robosim5g.slam-location-selector="1"
+LABEL org.robosim5g.nav-location-selector="1"
 
 RUN apt-get update && apt-get install -y curl gnupg2 lsb-release
 
@@ -37,6 +38,9 @@ WORKDIR /app
 # Build from demo_containerized/images so the CAD resources have one source.
 COPY rcc/rviz_rcc rviz_rcc
 COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
+COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml rviz_rcc/src/rviz_launch/params/agv.yaml
+COPY simulation/nav_stack/src/ign_turtlebot/maps/ rviz_rcc/src/rviz_launch/maps/
+COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
 COPY simulation/gazebo_launch/src/robosim_agv_description rviz_rcc/src/robosim_agv_description
 COPY rcc/dds.xml dds.xml
 RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
@@ -45,6 +49,10 @@ RUN /bin/bash -c "source /opt/ros/humble/setup.bash && \
 RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && \
     test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml && \
     grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
+RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && \
+    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && \
+    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && \
+    test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
 
 COPY rcc/wait_for_nav_stack.sh wait_for_nav_stack.sh
 RUN chmod +x /app/wait_for_nav_stack.sh

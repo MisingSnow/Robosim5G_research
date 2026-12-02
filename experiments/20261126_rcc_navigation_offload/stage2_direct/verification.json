@@ -1,0 +1,139 @@
+{
+  "goals": [
+    {
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "uuid": "7458fbb5611845a08180a82e17f7a66f",
+      "status": 4,
+      "wall_time_sent": "2026-11-26T11:37:46.377+08:00",
+      "duration_wall_s": 8.076151382,
+      "position_error_m": 0.20715583740088292,
+      "yaw_error_rad": 0.04028012825171112
+    },
+    {
+      "target": {
+        "label": "C",
+        "x": 1.2,
+        "y": 0.8,
+        "yaw": 1.5707963267948966
+      },
+      "uuid": "ca8ca0aba09248a2ba9b93786b56c9c3",
+      "status": 4,
+      "wall_time_sent": "2026-11-26T11:37:56.456+08:00",
+      "duration_wall_s": 8.824346664,
+      "position_error_m": 0.20432973058065054,
+      "yaw_error_rad": 0.03340636536866115
+    }
+  ],
+  "turn_estimated_yaw_change_rad": 1.6444828204152688,
+  "cancel": {
+    "target": {
+      "label": "D_cancel",
+      "x": 1.2,
+      "y": 2.1,
+      "yaw": 1.5707963267948966
+    },
+    "uuid": "5065b1b81dbf4bb8904b3d4d233c513e",
+    "requested_wall_time": "2026-11-26T11:38:20.168+08:00",
+    "status": 5,
+    "acknowledged": true,
+    "distance_before_request_m": 0.2779991436135742,
+    "request_to_ue_zero_command_wall_s": 0.004058957,
+    "request_to_standstill_wall_s": 2.807587023,
+    "distance_from_last_pre_request_to_first_settled_m": 0.24445894948130148,
+    "standstill_count": 83,
+    "standstill_observation_wall_s": 2.831854127,
+    "standstill_net_displacement_m": 4.250063387497207e-05
+  },
+  "capture_window_wall_s": 50.952587,
+  "matched_nonzero_velocity_stamps": 395,
+  "rcc_topic_counts": {
+    "/navigation/cmd_vel": 971,
+    "/odom": 1289,
+    "/tf": 1546,
+    "/scan": 258,
+    "/local_costmap/costmap": 47,
+    "/global_costmap/costmap": 20,
+    "/navigate_to_pose/_action/status": 7,
+    "/navigation/cmd_vel_raw": 508
+  },
+  "pcap_matching": {
+    "scan": {
+      "complete_data_sequences": 0,
+      "fragmented_data_sequences": 272,
+      "unique_data_submessages": 1360,
+      "example_complete_data_sequences": [],
+      "example_fragmented_data_sequences": [
+        901,
+        902,
+        903,
+        904,
+        905
+      ]
+    },
+    "odom": {
+      "complete_data_sequences": 1357,
+      "fragmented_data_sequences": 0,
+      "unique_data_submessages": 1357,
+      "example_complete_data_sequences": [
+        4387,
+        4388,
+        4389,
+        4390,
+        4391
+      ],
+      "example_fragmented_data_sequences": []
+    },
+    "remote_velocity": {
+      "complete_data_sequences": 1025,
+      "fragmented_data_sequences": 0,
+      "unique_data_submessages": 1025,
+      "example_complete_data_sequences": [
+        1296,
+        1297,
+        1298,
+        1299,
+        1300
+      ],
+      "example_fragmented_data_sequences": []
+    },
+    "amcl_tf": {
+      "complete_data_sequences": 0,
+      "fragmented_data_sequences": 0,
+      "unique_data_submessages": 0,
+      "example_complete_data_sequences": [],
+      "example_fragmented_data_sequences": []
+    },
+    "odom_tf": {
+      "complete_data_sequences": 1357,
+      "fragmented_data_sequences": 0,
+      "unique_data_submessages": 1357,
+      "example_complete_data_sequences": [
+        4387,
+        4388,
+        4389,
+        4390,
+        4391
+      ],
+      "example_fragmented_data_sequences": []
+    }
+  },
+  "capture_manifest": {
+    "rcc_eth0.pcap": {
+      "size_bytes": 68684958,
+      "sha256": "0403f2792325fe5736a143d26da5d04ca62fe7f9e9381459a269fade34a0fafd"
+    },
+    "ue_eth0.pcap": {
+      "size_bytes": 68668452,
+      "sha256": "9fa18f74ad6696b9cd42bc4a90f71599b95b84f8f0de3ea906a66041c53034e9"
+    },
+    "ue_tun.pcap": {
+      "size_bytes": 24,
+      "sha256": "1a9822ce1040178d2ec5b6dc63494cb4e1482b40377c3178e447813451a38800"
+    }
+  }
+}

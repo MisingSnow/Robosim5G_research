@@ -1,0 +1,5 @@
+1795663833.5851760 [INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-03-30-33-584286-98dc5638fcdc-23
+1795663833.5852866 [INFO] [launch]: Default logging verbosity is set to INFO
+1795663834.1557245 [INFO] [component_container_isolated-1]: process started with pid [51]
+1795663834.1558845 [INFO] [navigation_drive-2]: process started with pid [53]
+1795663834.1559567 [INFO] [rviz2-3]: process started with pid [55]

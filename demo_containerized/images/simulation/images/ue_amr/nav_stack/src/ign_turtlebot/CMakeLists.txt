@@ -17,6 +17,9 @@ install(DIRECTORY launch  maps params
 install(PROGRAMS scripts/mapping_drive.py
   DESTINATION lib/${PROJECT_NAME} RENAME mapping_drive
 )
+install(PROGRAMS scripts/navigation_drive.py
+  DESTINATION lib/${PROJECT_NAME} RENAME navigation_drive
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

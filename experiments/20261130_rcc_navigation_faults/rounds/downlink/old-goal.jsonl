@@ -1,0 +1,5 @@
+{"event": "goal_send", "mono_ns": 1476031434160, "wall_ns": 1796023384007915577, "target": [1.2, 0.0, 0.0]}
+{"event": "goal_ack", "mono_ns": 1476455376749, "wall_ns": 1796023384431850572, "uuid": "350a962fa3d44c79bc91c483e1ff7272", "accepted": true}
+{"event": "cancel_request", "mono_ns": 1487035282936, "wall_ns": 1796023395011756549, "uuid": "350a962fa3d44c79bc91c483e1ff7272", "deadline_reached": false}
+{"event": "cancel_ack", "mono_ns": 1487037505880, "wall_ns": 1796023395013978981, "uuid": "350a962fa3d44c79bc91c483e1ff7272", "accepted": true}
+{"event": "goal_result", "mono_ns": 1487070623583, "wall_ns": 1796023395047097126, "uuid": "350a962fa3d44c79bc91c483e1ff7272", "status": 5}

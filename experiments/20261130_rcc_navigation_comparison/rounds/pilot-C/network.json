@@ -1,0 +1,681 @@
+{
+  "group": "C",
+  "status": "verified",
+  "errors": [],
+  "traffic": {
+    "up": {
+      "bytes": 5473080,
+      "packets": 41451,
+      "mbps": 7.29744
+    },
+    "down": {
+      "bytes": 38280,
+      "packets": 253,
+      "mbps": 0.05104
+    }
+  },
+  "traffic_window_wall_ns": [
+    1796093894010495253,
+    1796093900010495253
+  ],
+  "traffic_window_seconds": 6.0,
+  "audit_window_wall_ns": [
+    1796093894010495253,
+    1796093914414938061
+  ],
+  "traffic_definition": "IPv4 Total Length on primary UE interface, exact endpoint pair, fragments included",
+  "ue_ip": "10.0.0.2",
+  "rcc_ip": "192.168.70.151",
+  "matched_points": [
+    "primary",
+    "peer",
+    "n3"
+  ],
+  "captures": {
+    "primary": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 260146,
+        "received_by_filter": 260527,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796093880570955686,
+        "stopped_wall_ns": 1796093918135187132,
+        "returncode": 0
+      },
+      "bytes": 38418396,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-C/captures/ue-oaitun_ue1.pcap",
+      "linktype": 101,
+      "sha256": "6ba09fb5325ac1bb2b080a55c575f8192f30566eb582d87d4e2312f7dba42409",
+      "first_packet_wall_ns": 1796093880453907000,
+      "last_packet_wall_ns": 1796093918209865000,
+      "stats": {
+        "packets": 260146
+      },
+      "target_data_submessages": {
+        "clock": 128310,
+        "remote_velocity": 412,
+        "odom": 1832,
+        "odom_tf": 4122,
+        "scan": 2760
+      },
+      "target_complete_samples": {
+        "clock": 9165,
+        "remote_velocity": 412,
+        "odom": 458,
+        "odom_tf": 458,
+        "scan": 92
+      }
+    },
+    "peer": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 260127,
+        "received_by_filter": 260901,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796093880570955686,
+        "stopped_wall_ns": 1796093918135187132,
+        "returncode": 0
+      },
+      "bytes": 42059938,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-C/captures/rcc.pcap",
+      "linktype": 1,
+      "sha256": "9493ac7c4119edf09816bc520c1bdab92e0f0fda2bd6ae490788366935838a90",
+      "first_packet_wall_ns": 1796093880420929000,
+      "last_packet_wall_ns": 1796093918190614000,
+      "stats": {
+        "packets": 260127
+      },
+      "target_data_submessages": {
+        "odom_tf": 4129,
+        "clock": 128380,
+        "remote_velocity": 412,
+        "odom": 1832,
+        "scan": 2760
+      },
+      "target_complete_samples": {
+        "odom_tf": 459,
+        "clock": 9170,
+        "remote_velocity": 412,
+        "odom": 458,
+        "scan": 92
+      }
+    },
+    "n3": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 330483,
+        "received_by_filter": 331019,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796093880570955686,
+        "stopped_wall_ns": 1796093918135187132,
+        "returncode": 0
+      },
+      "bytes": 70573850,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-C/captures/n3.pcap",
+      "linktype": 1,
+      "sha256": "6a69cb7a5a05b06702ee635048b275201ba4cc16fddcce953d3236fbac27ddae",
+      "first_packet_wall_ns": 1796093880466167000,
+      "last_packet_wall_ns": 1796093918331974000,
+      "stats": {
+        "packets": 330483,
+        "gtpu_user_packets": 175295
+      },
+      "target_data_submessages": {
+        "clock": 128375,
+        "remote_velocity": 412,
+        "odom": 1832,
+        "odom_tf": 4122,
+        "scan": 2760
+      },
+      "target_complete_samples": {
+        "clock": 9170,
+        "remote_velocity": 412,
+        "odom": 458,
+        "odom_tf": 458,
+        "scan": 92
+      }
+    },
+    "alternate_0": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 0,
+        "received_by_filter": 10,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796093880570955686,
+        "stopped_wall_ns": 1796093918135187132,
+        "returncode": 0
+      },
+      "bytes": 24,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-C/captures/ue-eth0.pcap",
+      "linktype": 1,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_complete_samples": {}
+    },
+    "alternate_1": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 0,
+        "received_by_filter": 2,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796093880570955686,
+        "stopped_wall_ns": 1796093918135187132,
+        "returncode": 0
+      },
+      "bytes": 24,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-C/captures/ue-eth1.pcap",
+      "linktype": 1,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_complete_samples": {}
+    }
+  },
+  "evidence": {
+    "scan": {
+      "matched_complete_samples": 92,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb073f0044df0000000000001803",
+          "sequence": 237,
+          "sha256": "cf0a726e148ed47a6cc5184479df8048feea969ad9808824e02ef76d9e316590",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894110827000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894114822000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894114730000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001803",
+          "sequence": 238,
+          "sha256": "6abc4900cb140f168d10d6a1ef0607244d45eccaab8e3f2f0d862d7fbc751b78",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894338907000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894340621000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894340571000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001803",
+          "sequence": 239,
+          "sha256": "1f2de430af72fb330fd06def746c6cad067f918ba9bea2c2fe9e3b7ab4497ada",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894540364000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894542557000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894542480000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        }
+      ]
+    },
+    "odom": {
+      "matched_complete_samples": 458,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb073f0044df0000000000001403",
+          "sequence": 1119,
+          "sha256": "ab296515b80b833561e6cd3c13b31f21196c76c7b01e2ae1ef61e6be9762009f",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894039523000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894045590000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894045539000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001403",
+          "sequence": 1120,
+          "sha256": "02020dfadff3bebaff2aa50274a72f5d4a3fbfb051934739e255466be328c474",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894080150000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894088908000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894088804000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001403",
+          "sequence": 1121,
+          "sha256": "ddce81e4677e47437e50841790ac1d6b98427b81e670f1633e09c6b5e839f831",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894122924000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894130331000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894130054000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        }
+      ]
+    },
+    "odom_tf": {
+      "matched_complete_samples": 458,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb073f0044df0000000000001503",
+          "sequence": 1119,
+          "sha256": "0b168ed00d2ea76f6055c13ad1825fcf866deb92cbf93ff9b34f9acb1df144bb",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894039718000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894045685000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894045639000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001503",
+          "sequence": 1120,
+          "sha256": "97f4334bb81c6a649033fdf12f3f7680f8350dc231a2ac128ad99c6e2f412c0c",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894081241000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894089533000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894089469000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001503",
+          "sequence": 1121,
+          "sha256": "116f873dbfc7a4b5cbf47fc6e286f9989e0d407ce15b68b15b0d0e9d62180ca4",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894123082000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894130976000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894130869000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        }
+      ]
+    },
+    "remote_velocity": {
+      "matched_complete_samples": 412,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1019,
+          "sha256": "3149a289f3b6d7fe727ee860d19515fc4b8edf113c439059f92aea721119a4c9",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894016802000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894015595000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894015708000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1020,
+          "sha256": "1671bab24878a0544bd4280f032d09ff5e2ac962d13ffd2a99ff4ff21b325d28",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894026788000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894025816000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894025878000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1021,
+          "sha256": "ce06c3f093cfc30163220c9288b8d6e79ff4b97377e1bb175a10ec26579841e3",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894077571000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894076066000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894076142000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        }
+      ],
+      "matched_nonzero_samples": 354,
+      "nonzero_examples": [
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1022,
+          "sha256": "15076405f19e8b99cb7d62fb3227f0c4c41e631b0c67737cdc340af1a60cd984",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894126626000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894125443000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894125526000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1023,
+          "sha256": "d87f4368135f23f4e7ec8e3a2c74f5eaed4e37333f6b229ec4b169a6e706bd83",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894176698000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894175298000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894175370000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010f6cd33e00c9480000000000001503",
+          "sequence": 1024,
+          "sha256": "3fc7367de5ac1702261d531209a53a2df7874089a0f02ce522e153ae70d4cce8",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894227338000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796093894226248000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796093894226306000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": null
+        }
+      ]
+    },
+    "clock": {
+      "matched_complete_samples": 9164,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb073f0044df0000000000001603",
+          "sequence": 22354,
+          "sha256": "85d8e8562163557cb7d341556e7175b1742dd0df68ede0e5f5abbd7576699e5d",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894013266000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894020368000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894020159000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001603",
+          "sequence": 22355,
+          "sha256": "b01aff25415a841546a4d891123105c60f812cc61f4cca8dd3d194fcc325419d",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894015577000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894020756000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894020572000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        },
+        {
+          "guid": "010fcb073f0044df0000000000001603",
+          "sequence": 22356,
+          "sha256": "3d14ffcb230f1e78971e64065ed1ccf18a3ab438b1ce8a58bcba35835795891d",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796093894017418000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796093894020966000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796093894020783000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": null
+        }
+      ]
+    }
+  },
+  "writers": {
+    "010fcb073f0044df0000000000001803": {
+      "label": "scan",
+      "topic": "/scan",
+      "node": "ros_gz_bridge",
+      "direction": "up",
+      "identification": "ROS graph"
+    },
+    "010fcb073f0044df0000000000001403": {
+      "label": "odom",
+      "topic": "/odom",
+      "node": "ros_gz_bridge",
+      "direction": "up",
+      "identification": "ROS graph"
+    },
+    "010fcb073f0044df0000000000001503": {
+      "label": "odom_tf",
+      "topic": "/tf",
+      "node": "ros_gz_bridge",
+      "direction": "up",
+      "identification": "ROS graph"
+    },
+    "010f6cd33e00c9480000000000001503": {
+      "label": "remote_velocity",
+      "topic": "/navigation/cmd_vel",
+      "node": "rcc_navigation_gate",
+      "direction": "down",
+      "identification": "ROS graph"
+    },
+    "010fcb073f0044df0000000000001603": {
+      "label": "clock",
+      "topic": "/clock",
+      "node": "ros_gz_bridge",
+      "direction": "up",
+      "identification": "ROS graph"
+    }
+  },
+  "limits": [
+    "IPv4 fragments contribute to byte totals; they are excluded from DDS reconstruction.",
+    "DDS payload matching uses writer GUID, sequence number and complete payload SHA-256.",
+    "A goal-request identification by UUID and map PoseStamped header is supplemental to known status writers.",
+    "No-bypass evidence applies to the monitored interfaces, capture filters, audited writers and time window."
+  ]
+}

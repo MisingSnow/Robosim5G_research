@@ -1,0 +1,160 @@
+2026-11-26T09:01:53.434854622Z [map_server-1] [INFO] [1795683713.434435251] [map_io]: origin[1]: -10.5
+2026-11-26T09:01:53.434878899Z [map_server-1] [INFO] [1795683713.434438457] [map_io]: origin[2]: 0
+2026-11-26T09:01:53.434900009Z [map_server-1] [INFO] [1795683713.434441483] [map_io]: free_thresh: 0.196
+2026-11-26T09:01:53.434920849Z [map_server-1] [INFO] [1795683713.434444348] [map_io]: occupied_thresh: 0.65
+2026-11-26T09:01:53.434941168Z [map_server-1] [INFO] [1795683713.434447795] [map_io]: mode: trinary
+2026-11-26T09:01:53.434961557Z [map_server-1] [INFO] [1795683713.434451302] [map_io]: negate: 0
+2026-11-26T09:01:53.438934641Z [map_server-1] [INFO] [1795683713.438512634] [map_io]: Loading image_file: /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
+2026-11-26T09:01:53.449595878Z [map_server-1] [INFO] [1795683713.448959090] [map_io]: Read map /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png: 286 X 423 map @ 0.05 m/cell
+2026-11-26T09:01:53.453730640Z [lifecycle_manager-3] [INFO] [1795683713.453264880] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+2026-11-26T09:01:53.453938067Z [amcl-2] [INFO] [1795683713.453483578] [amcl]: Configuring
+2026-11-26T09:01:53.453972192Z [amcl-2] [INFO] [1795683713.453625469] [amcl]: initTransforms
+2026-11-26T09:01:53.462348342Z [amcl-2] [INFO] [1795683713.461854468] [amcl]: initPubSub
+2026-11-26T09:01:53.466983340Z [amcl-2] [INFO] [1795683713.465936860] [amcl]: Subscribed to map topic.
+2026-11-26T09:01:53.470260925Z [lifecycle_manager-3] [INFO] [1795683713.469742434] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+2026-11-26T09:01:53.470518587Z [map_server-1] [INFO] [1795683713.469885016] [map_server]: Activating
+2026-11-26T09:01:53.470557231Z [map_server-1] [INFO] [1795683713.470126207] [map_server]: Creating bond (map_server) to lifecycle manager.
+2026-11-26T09:01:53.505789160Z [amcl-2] [INFO] [1795683713.505217017] [amcl]: Received a 286 X 423 map @ 0.050 m/pix
+2026-11-26T09:01:53.557259947Z [rviz2-13] [INFO] [1795683713.556819335] [rviz2]: Trying to create a map of size 286 x 423 using 1 swatches
+2026-11-26T09:01:53.559060408Z [rviz2-13] [ERROR] [1795683713.558764432] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+2026-11-26T09:01:53.559079534Z [rviz2-13] active samplers with a different type refer to the same texture image unit
+2026-11-26T09:01:53.576188304Z [lifecycle_manager-3] [INFO] [1795683713.575664433] [lifecycle_manager_localization]: Server map_server connected with bond.
+2026-11-26T09:01:53.576213703Z [lifecycle_manager-3] [INFO] [1795683713.575712114] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+2026-11-26T09:01:53.576438873Z [amcl-2] [INFO] [1795683713.575928778] [amcl]: Activating
+2026-11-26T09:01:53.576451568Z [amcl-2] [INFO] [1795683713.575966751] [amcl]: initialPoseReceived
+2026-11-26T09:01:53.576480673Z [amcl-2] [INFO] [1795683713.576051032] [amcl]: Setting pose (0.000000): 0.000 0.000 0.000
+2026-11-26T09:01:53.576976210Z [amcl-2] [INFO] [1795683713.576771389] [amcl]: Creating bond (amcl) to lifecycle manager.
+2026-11-26T09:01:53.681876727Z [lifecycle_manager-3] [INFO] [1795683713.681243297] [lifecycle_manager_localization]: Server amcl connected with bond.
+2026-11-26T09:01:53.681905011Z [lifecycle_manager-3] [INFO] [1795683713.681304734] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+2026-11-26T09:01:53.681978823Z [lifecycle_manager-3] [INFO] [1795683713.681321346] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+2026-11-26T09:01:54.036817488Z [lifecycle_manager-11] [INFO] [1795683714.036122971] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+2026-11-26T09:01:54.036858065Z [lifecycle_manager-11] [INFO] [1795683714.036190540] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+2026-11-26T09:01:54.037249303Z [controller_server-4] [INFO] [1795683714.036595313] [controller_server]: Configuring controller interface
+2026-11-26T09:01:54.037448253Z [controller_server-4] [INFO] [1795683714.037095900] [controller_server]: getting goal checker plugins..
+2026-11-26T09:01:54.037670618Z [controller_server-4] [INFO] [1795683714.037358211] [controller_server]: Controller frequency set to 20.0000Hz
+2026-11-26T09:01:54.037680457Z [controller_server-4] [INFO] [1795683714.037392417] [local_costmap.local_costmap]: Configuring
+2026-11-26T09:01:54.057140401Z [controller_server-4] [INFO] [1795683714.056474569] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+2026-11-26T09:01:54.065255662Z [controller_server-4] [INFO] [1795683714.064643672] [local_costmap.local_costmap]: Subscribed to Topics: scan
+2026-11-26T09:01:54.079869494Z [controller_server-4] [INFO] [1795683714.079017856] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+2026-11-26T09:01:54.079954216Z [controller_server-4] [INFO] [1795683714.079059946] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+2026-11-26T09:01:54.081185118Z [controller_server-4] [INFO] [1795683714.080734457] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+2026-11-26T09:01:54.096970238Z [controller_server-4] [INFO] [1795683714.095780835] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+2026-11-26T09:01:54.098239184Z [controller_server-4] [INFO] [1795683714.097791368] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+2026-11-26T09:01:54.098961905Z [controller_server-4] [INFO] [1795683714.098673724] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+2026-11-26T09:01:54.104940722Z [controller_server-4] [INFO] [1795683714.103699169] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+2026-11-26T09:01:54.106835734Z [controller_server-4] [INFO] [1795683714.106381676] [controller_server]: Setting transform_tolerance to 0.200000
+2026-11-26T09:01:54.131885652Z [controller_server-4] [INFO] [1795683714.131120850] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+2026-11-26T09:01:54.133138247Z [controller_server-4] [INFO] [1795683714.132514334] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.133449852Z [controller_server-4] [INFO] [1795683714.132856718] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+2026-11-26T09:01:54.134708458Z [controller_server-4] [INFO] [1795683714.134050881] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.135275501Z [controller_server-4] [INFO] [1795683714.134424555] [controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)
+2026-11-26T09:01:54.135819190Z [controller_server-4] [INFO] [1795683714.135053978] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.136293136Z [controller_server-4] [INFO] [1795683714.135393166] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+2026-11-26T09:01:54.136678152Z [controller_server-4] [INFO] [1795683714.136337671] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.137064481Z [controller_server-4] [INFO] [1795683714.136708881] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+2026-11-26T09:01:54.137986002Z [controller_server-4] [INFO] [1795683714.137600535] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.138396667Z [controller_server-4] [INFO] [1795683714.137939072] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+2026-11-26T09:01:54.139074382Z [controller_server-4] [INFO] [1795683714.138633169] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.139766605Z [controller_server-4] [INFO] [1795683714.139376730] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+2026-11-26T09:01:54.141330985Z [controller_server-4] [INFO] [1795683714.140817223] [controller_server]: Critic plugin initialized
+2026-11-26T09:01:54.144955042Z [controller_server-4] [INFO] [1795683714.140919799] [controller_server]: Controller Server has FollowPath  controllers available.
+2026-11-26T09:01:54.159896349Z [lifecycle_manager-11] [INFO] [1795683714.159324576] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+2026-11-26T09:01:54.160276416Z [smoother_server-5] [INFO] [1795683714.159787441] [smoother_server]: Configuring smoother server
+2026-11-26T09:01:54.179091337Z [smoother_server-5] [INFO] [1795683714.178053263] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+2026-11-26T09:01:54.185104770Z [smoother_server-5] [INFO] [1795683714.184022432] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+2026-11-26T09:01:54.194257865Z [lifecycle_manager-11] [INFO] [1795683714.193584678] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+2026-11-26T09:01:54.195126545Z [planner_server-6] [INFO] [1795683714.194014379] [planner_server]: Configuring
+2026-11-26T09:01:54.195286491Z [planner_server-6] [INFO] [1795683714.194073052] [global_costmap.global_costmap]: Configuring
+2026-11-26T09:01:54.208582854Z [planner_server-6] [INFO] [1795683714.208003627] [global_costmap.global_costmap]: Using plugin "static_layer"
+2026-11-26T09:01:54.213385163Z [planner_server-6] [INFO] [1795683714.212788763] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+2026-11-26T09:01:54.215386849Z [planner_server-6] [INFO] [1795683714.214791671] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+2026-11-26T09:01:54.215416055Z [planner_server-6] [INFO] [1795683714.214830846] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+2026-11-26T09:01:54.216732210Z [planner_server-6] [INFO] [1795683714.216312678] [global_costmap.global_costmap]: Subscribed to Topics: scan
+2026-11-26T09:01:54.224909840Z [planner_server-6] [INFO] [1795683714.224057862] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+2026-11-26T09:01:54.224946881Z [planner_server-6] [INFO] [1795683714.224104070] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+2026-11-26T09:01:54.229788244Z [planner_server-6] [INFO] [1795683714.229165444] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+2026-11-26T09:01:54.253134636Z [planner_server-6] [INFO] [1795683714.252269272] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+2026-11-26T09:01:54.253173450Z [planner_server-6] [INFO] [1795683714.252327804] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+2026-11-26T09:01:54.254375127Z [planner_server-6] [INFO] [1795683714.253920478] [planner_server]: Planner Server has GridBased  planners available.
+2026-11-26T09:01:54.263129359Z [planner_server-6] [INFO] [1795683714.261292639] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 286 X 423 at 0.050000 m/pix
+2026-11-26T09:01:54.281170682Z [lifecycle_manager-11] [INFO] [1795683714.280032627] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+2026-11-26T09:01:54.281870940Z [behavior_server-7] [INFO] [1795683714.280257236] [behavior_server]: Configuring
+2026-11-26T09:01:54.299575188Z [behavior_server-7] [INFO] [1795683714.298750021] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+2026-11-26T09:01:54.303155341Z [behavior_server-7] [INFO] [1795683714.301746118] [behavior_server]: Configuring spin
+2026-11-26T09:01:54.311724600Z [behavior_server-7] [INFO] [1795683714.311023580] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+2026-11-26T09:01:54.316657979Z [behavior_server-7] [INFO] [1795683714.313214878] [behavior_server]: Configuring backup
+2026-11-26T09:01:54.329775701Z [behavior_server-7] [INFO] [1795683714.328915797] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+2026-11-26T09:01:54.333741230Z [behavior_server-7] [INFO] [1795683714.330822361] [behavior_server]: Configuring drive_on_heading
+2026-11-26T09:01:54.344100159Z [behavior_server-7] [INFO] [1795683714.342654596] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+2026-11-26T09:01:54.347970567Z [behavior_server-7] [INFO] [1795683714.347127355] [behavior_server]: Configuring assisted_teleop
+2026-11-26T09:01:54.368563817Z [behavior_server-7] [INFO] [1795683714.367832269] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+2026-11-26T09:01:54.371776808Z [behavior_server-7] [INFO] [1795683714.369695720] [behavior_server]: Configuring wait
+2026-11-26T09:01:54.387519477Z [lifecycle_manager-11] [INFO] [1795683714.385705951] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+2026-11-26T09:01:54.388714982Z [bt_navigator-8] [INFO] [1795683714.388091179] [bt_navigator]: Configuring
+2026-11-26T09:01:54.605962929Z [lifecycle_manager-11] [INFO] [1795683714.604238994] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+2026-11-26T09:01:54.606423229Z [waypoint_follower-9] [INFO] [1795683714.605593503] [waypoint_follower]: Configuring
+2026-11-26T09:01:54.631592034Z [waypoint_follower-9] [INFO] [1795683714.630576844] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+2026-11-26T09:01:54.634463152Z [lifecycle_manager-11] [INFO] [1795683714.632635829] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+2026-11-26T09:01:54.634840713Z [velocity_smoother-10] [INFO] [1795683714.633061503] [velocity_smoother]: Configuring velocity smoother
+2026-11-26T09:01:54.646214322Z [lifecycle_manager-11] [INFO] [1795683714.645602152] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+2026-11-26T09:01:54.648312793Z [controller_server-4] [INFO] [1795683714.645891615] [controller_server]: Activating
+2026-11-26T09:01:54.648364903Z [controller_server-4] [INFO] [1795683714.645940549] [local_costmap.local_costmap]: Activating
+2026-11-26T09:01:54.648370413Z [controller_server-4] [INFO] [1795683714.645957150] [local_costmap.local_costmap]: Checking transform
+2026-11-26T09:01:54.648374912Z [controller_server-4] [INFO] [1795683714.645988570] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:55.148255186Z [controller_server-4] [INFO] [1795683715.146041695] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:55.646845545Z [controller_server-4] [INFO] [1795683715.646101944] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:56.147169257Z [controller_server-4] [INFO] [1795683716.146051681] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:56.646929982Z [controller_server-4] [INFO] [1795683716.646048418] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:57.146885912Z [controller_server-4] [INFO] [1795683717.146047509] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:57.646946581Z [controller_server-4] [INFO] [1795683717.646059856] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+2026-11-26T09:01:57.979565087Z [amcl-2] [INFO] [1795683717.978617265] [amcl]: createLaserObject
+2026-11-26T09:01:58.148145605Z [controller_server-4] [INFO] [1795683718.147340597] [local_costmap.local_costmap]: start
+2026-11-26T09:01:58.351966580Z [controller_server-4] [INFO] [1795683718.351217458] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+2026-11-26T09:01:58.464853551Z [lifecycle_manager-11] [INFO] [1795683718.463818543] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+2026-11-26T09:01:58.467149039Z [lifecycle_manager-11] [INFO] [1795683718.463947580] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+2026-11-26T09:01:58.477994317Z [smoother_server-5] [INFO] [1795683718.464343967] [smoother_server]: Activating
+2026-11-26T09:01:58.478273241Z [smoother_server-5] [INFO] [1795683718.464411667] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+2026-11-26T09:01:58.581755156Z [lifecycle_manager-11] [INFO] [1795683718.581117528] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+2026-11-26T09:01:58.581794020Z [lifecycle_manager-11] [INFO] [1795683718.581183874] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+2026-11-26T09:01:58.582329474Z [planner_server-6] [INFO] [1795683718.581761618] [planner_server]: Activating
+2026-11-26T09:01:58.582396221Z [planner_server-6] [INFO] [1795683718.581826082] [global_costmap.global_costmap]: Activating
+2026-11-26T09:01:58.582873594Z [planner_server-6] [INFO] [1795683718.582059067] [global_costmap.global_costmap]: Checking transform
+2026-11-26T09:01:58.582973505Z [planner_server-6] [INFO] [1795683718.582391713] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1.600000 but the earliest data is at time 2.000000, when looking up transform from frame [base_footprint] to frame [map]
+2026-11-26T09:01:59.084787666Z [planner_server-6] [INFO] [1795683719.082535150] [global_costmap.global_costmap]: start
+2026-11-26T09:01:59.360661565Z [rviz2-13] [INFO] [1795683719.359868629] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+2026-11-26T09:02:00.089703147Z [planner_server-6] [INFO] [1795683720.087610237] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+2026-11-26T09:02:00.096161671Z [planner_server-6] [INFO] [1795683720.094724033] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+2026-11-26T09:02:00.190831414Z [rviz2-13] [INFO] [1795683720.189761118] [rviz2]: Trying to create a map of size 286 x 423 using 1 swatches
+2026-11-26T09:02:00.212644916Z [lifecycle_manager-11] [INFO] [1795683720.210854825] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+2026-11-26T09:02:00.212685173Z [lifecycle_manager-11] [INFO] [1795683720.211143216] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+2026-11-26T09:02:00.213703730Z [behavior_server-7] [INFO] [1795683720.212362196] [behavior_server]: Activating
+2026-11-26T09:02:00.213725812Z [behavior_server-7] [INFO] [1795683720.212417922] [behavior_server]: Activating spin
+2026-11-26T09:02:00.213768093Z [behavior_server-7] [INFO] [1795683720.212439914] [behavior_server]: Activating backup
+2026-11-26T09:02:00.213772331Z [behavior_server-7] [INFO] [1795683720.212452749] [behavior_server]: Activating drive_on_heading
+2026-11-26T09:02:00.213775517Z [behavior_server-7] [INFO] [1795683720.212465533] [behavior_server]: Activating assisted_teleop
+2026-11-26T09:02:00.213975680Z [behavior_server-7] [INFO] [1795683720.212476685] [behavior_server]: Activating wait
+2026-11-26T09:02:00.213984647Z [behavior_server-7] [INFO] [1795683720.212495370] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+2026-11-26T09:02:00.327464291Z [lifecycle_manager-11] [INFO] [1795683720.326089443] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+2026-11-26T09:02:00.327690774Z [lifecycle_manager-11] [INFO] [1795683720.326159227] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+2026-11-26T09:02:00.328375713Z [bt_navigator-8] [INFO] [1795683720.326387533] [bt_navigator]: Activating
+2026-11-26T09:02:00.644881533Z [bt_navigator-8] [INFO] [1795683720.642026516] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+2026-11-26T09:02:00.754039497Z [lifecycle_manager-11] [INFO] [1795683720.753410635] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+2026-11-26T09:02:00.754346844Z [lifecycle_manager-11] [INFO] [1795683720.753484797] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+2026-11-26T09:02:00.754829126Z [waypoint_follower-9] [INFO] [1795683720.754044707] [waypoint_follower]: Activating
+2026-11-26T09:02:00.755330204Z [waypoint_follower-9] [INFO] [1795683720.754610538] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+2026-11-26T09:02:00.888705956Z [lifecycle_manager-11] [INFO] [1795683720.887945573] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+2026-11-26T09:02:00.888741544Z [lifecycle_manager-11] [INFO] [1795683720.888016949] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+2026-11-26T09:02:00.889166877Z [velocity_smoother-10] [INFO] [1795683720.888729271] [velocity_smoother]: Activating
+2026-11-26T09:02:00.889546112Z [velocity_smoother-10] [INFO] [1795683720.888852777] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+2026-11-26T09:02:01.004365306Z [lifecycle_manager-11] [INFO] [1795683721.002757774] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+2026-11-26T09:02:01.004632417Z [lifecycle_manager-11] [INFO] [1795683721.002834901] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+2026-11-26T09:02:01.005587492Z [lifecycle_manager-11] [INFO] [1795683721.002852365] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+2026-11-26T09:02:01.254115566Z Nav2 Active. Waiting for Global Costmap to publish...
+2026-11-26T09:02:04.354425618Z Global Costmap detected. Waiting for Local Costmap to publish...
+2026-11-26T09:02:06.454825776Z Local Costmap detected. Waiting for Map -> Base Link transform...
+2026-11-26T09:02:10.820877899Z Localization ready. Waiting for Navigate to Pose action server...
+2026-11-26T09:02:12.733735246Z Action server available. Allowing controller server to warm up...
+2026-11-26T09:02:12.833318750Z [rviz2-13] [INFO] [1795683732.832515114] [rviz2]: Message Filter dropping message: frame 'odom' at time 1.420 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+2026-11-26T09:02:12.833597583Z [rviz2-13] [INFO] [1795683732.832645664] [rviz2]: Message Filter dropping message: frame 'odom' at time 1.440 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+2026-11-26T09:02:13.856356068Z [rviz2-13] [INFO] [1795683733.855575807] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 1.100 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+2026-11-26T09:02:15.736632172Z ROBOT IS FULLY READY. RViz is available.

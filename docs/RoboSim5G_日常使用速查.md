@@ -1,6 +1,6 @@
 # RoboSim5G 日常使用速查
 
-更新/核对：2026-11-24。以后统一更新本页；原理和实验细节看文末链接。
+更新/核对：2026-11-26。以后统一更新本页；原理和实验细节看文末链接。
 
 适用本机现有镜像：**Docker 容器化、OAI 核心网、AGV、`runc` 图形运行时**。不需要每天重新构建镜像。**下面按任务选用，不要从头到尾全部执行。**
 
@@ -14,7 +14,7 @@ export CORE_NETWORK=oai ROBOT_MODEL=agv GPU_RUNTIME=runc
 docker ps --format 'table {{.Names}}\t{{.Status}}'
 ```
 
-主要容器：`simulation`（Gazebo）、`ue_turtlebot`（机器人桥接、预处理与车端执行）、`oai-gNB1`、`oai-upf`、`rcc`（RViz、可选 SLAM）、`discovery-server`。**窗口没显示不代表容器没运行；先检查，不要反复启动。**
+主要容器：`simulation`（Gazebo）、`ue_turtlebot`（机器人桥接、预处理与车端执行）、`oai-gNB1`、`oai-upf`、`rcc`（RViz、可选 SLAM 或 Nav2）、`discovery-server`。**窗口没显示不代表容器没运行；先检查，不要反复启动。**
 
 ## 2. 启动基础环境，选择一个任务
 
@@ -23,14 +23,18 @@ docker ps --format 'table {{.Names}}\t{{.Status}}'
 | 环境未启动：基础环境＋默认地图导航 | `ROBOT_APP=navigation MAP_FILE= ./demo_containerized/launch.sh` | 总入口；只在需要启动时执行 |
 | 开始一轮新的 UE 建图 | `./demo_containerized/mapping.sh start ue`，或原命令 `./demo_containerized/mapping.sh start` | 默认 SLAM 在 UE；**会重启应用和无线会话**，原内存地图先保存 |
 | 开始一轮新的 RCC 建图 | `./demo_containerized/mapping.sh start rcc` | 单 AGV、当前 OAI 5G 环境；本机已更新镜像并验收，同样会重启 |
-| 切到默认地图导航 | `./demo_containerized/mapping.sh navigation` | 同样会重启；建图与导航二选一 |
+| 切到 UE 导航 | `NAV_LOCATION=ue NAV_LINK=5g ./demo_containerized/mapping.sh navigation` | 使用默认地图，重启应用和无线会话。常规默认入口也可省略两个变量 |
+| 切到 RCC 直连导航 | `NAV_LOCATION=rcc NAV_LINK=direct ./demo_containerized/mapping.sh navigation` | 单车 AGV，OAI 后台仍接入，导航数据走 Docker/IP。重启应用和无线会话 |
+| 切到 RCC 5G 导航 | `NAV_LOCATION=rcc NAV_LINK=5g ./demo_containerized/mapping.sh navigation` | 单车 AGV，感知上行和速度下行走 OAI RFsim 用户面。重启应用和无线会话 |
 | 用已保存的地图导航 | `./demo_containerized/mapping.sh navigation my_map_01` | 换成已有地图名；不带 `.yaml` |
 
 等待 Gazebo、RViz、UE 接入和实际数据就绪；`healthy` 或脚本打印 launched 不等于端到端通信已通。UE/gNB 由原有 Gazebo 插件流程管理，不再手动启动第二套。
 
-`mapping.sh start [ue|rcc]` 选择 SLAM 运行位置。UE 始终处理本地点云投影、手动速度命令、限速与超时停车；`rcc` 模式把 `/scan`、里程计 TF 和仿真时间送至 RCC，由 RCC 生成 `/map` 并本地显示、保存。直接启动入口可用 `SLAM_LOCATION=rcc ROBOT_APP=mapping ./demo_containerized/launch.sh`。已有导航仍按 UE 端 AMCL/Nav2 流程运行。
+`mapping.sh start [ue|rcc]` 选择 SLAM 运行位置。UE 处理本地点云投影、手动速度命令、限速和超时停车。RCC 建图模式把 `/scan`、里程计 TF 和仿真时间送至 RCC，由 RCC 生成 `/map` 并本地显示、保存。直接启动入口可用 `SLAM_LOCATION=rcc ROBOT_APP=mapping ./demo_containerized/launch.sh`。
 
-**本机 RCC 建图镜像已准备好，日常可直接启动。** 旧镜像缺少能力标记，或业务代码更新后，才在项目根目录的宿主机 Bash 执行 `python3 tools/agv/rebuild_cached_images.py --activate`。该命令复用本地 `simulation:latest`、`ue_amr:latest`、`rcc:latest` 及已安装的 ROS 软件，更新代码并保留旧镜像备份标签。UE/RCC 镜像的能力标记为 `org.robosim5g.slam-location-selector=1`，入口会在停止当前任务前检查并拒绝缺少支持的旧镜像。
+**RCC 导航**在 RCC 运行地图服务、AMCL 和 Nav2，UE 校验并执行目标速度。`NAV_LINK=direct` 走 Docker/IP，`NAV_LINK=5g` 走 OAI RFsim。冷启动可用 `NAV_LOCATION=rcc NAV_LINK=5g ROBOT_APP=navigation MAP_FILE= ./demo_containerized/launch.sh`，按需更换 `NAV_LINK`。切换前先取消当前目标并确认停车，建图时保存所需地图。若用已保存的地图，在 `mapping.sh navigation` 后附地图名，例如 `my_map_01`。用 `docker exec rcc printenv NAV_LOCATION NAV_LINK` 查当前模式，用 `docker logs --tail 35 rcc` 查就绪进度。RViz 就绪后按第 3 节发目标或取消。[直连导航验收](../experiments/20261126_rcc_navigation_offload/stage2_direct/result.md) · [5G 导航验收](../experiments/20261126_rcc_navigation_offload/stage3_5g/result.md)
+
+**本机 RCC 建图和导航镜像已准备好，日常可直接启动。** 旧镜像缺少能力标记，或业务代码更新后，才在项目根目录的宿主机 Bash 执行 `python3 tools/agv/rebuild_cached_images.py --activate`。该命令复用本地 `simulation:latest`、`ue_amr:latest`、`rcc:latest` 及已安装的 ROS 软件，更新代码并保留旧镜像备份标签。入口在停止当前任务前检查 UE/RCC 镜像能力，建图检查 `org.robosim5g.slam-location-selector=1`，RCC 导航检查 `org.robosim5g.nav-location-selector=1`。
 
 2026-11-24 已完成当前 OAI 单车 RCC 建图验收，确认 SLAM 仅在 RCC 运行、本机 RViz 显示，完成运动、地图扩展与保存重载。45 墙钟秒窗口内，279 条扫描和 1,769 条里程计 TF 在 UE TUN、gNB GTP-U 和 RCC 三处逐样本对应。详见[RCC 建图验证记录](../experiments/20261124_rcc_slam_offload/result.md)。
 
@@ -94,6 +98,7 @@ docker compose -f core_network_setup/oai/docker-compose.yml up -d --no-deps --fo
 | 静态查看已保存结果 | 打开对应 `.pgm`；本次 `my_map_01` 已提供[PNG 预览](../demo_containerized/maps/my_map_01.png)，无需启动/切换导航 |
 | 导航定位 | 导航模式的 RViz 中按需用 **2D Pose Estimate** 对齐初始位置 |
 | 发导航目标 | 用 **Nav2 Goal** 选择地图内可达位置，等当前任务结束或先取消，再发下一个 |
+| 取消导航 | 在 RViz 的 **Navigation 2** 面板点击 **Cancel**，等车辆停车后再发新目标或切换模式 |
 
 执行 `mapping.sh start` 或 `mapping.sh start rcc` 后，等待 Gazebo、RViz 和建图数据就绪，在**另一个宿主机终端**进入项目根目录，先运行 `./demo_containerized/mapping.sh status`，再运行 `./demo_containerized/mapping.sh teleop`。两种建图位置共用 `teleop/status/save`，地图均保存至 `demo_containerized/maps/`。按键在操控终端生效，只开一个操控实例。先慢速原地转一圈，再沿宽通道逐步探索，观察 RViz 中地图的已知区域扩大；当前建图由键盘手动探索，不使用 Nav2 Goal，也不自动避障。完成后空格停车、Q 退出操控，再执行保存命令；Q 仅退出键盘程序，SLAM 和仿真仍运行。不要为了继续操控再次执行 `start`。
 

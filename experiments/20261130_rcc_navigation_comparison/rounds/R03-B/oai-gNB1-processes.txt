@@ -1,0 +1,4 @@
+PID                 COMMAND
+148833              tail -f /dev/null
+148896              /opt/oai-gnb/bin/nr-softmodem -O /opt/oai-gnb/etc/gnb.yaml -E --rfsim --log_config.global_log_options level nocolor time
+148898              /opt/oai-gnb/bin/nr-softmodem -O /opt/oai-gnb/etc/gnb.yaml -E --rfsim --log_config.global_log_options level,nocolor,time

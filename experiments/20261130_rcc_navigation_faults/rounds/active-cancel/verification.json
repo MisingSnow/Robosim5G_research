@@ -1,0 +1,14 @@
+{
+  "mode": "cancel",
+  "uuid": "1360b5e0e6a94b699c673190b133ed91",
+  "terminal_status": 5,
+  "baseline_realtime_factor": 0.4471224237572106,
+  "cancel_to_local_zero_s": 0.008834295,
+  "cancel_to_result_s": 0.013418232,
+  "physical_stop_s": 1.094334943,
+  "physical_confirmation_s": 1.606317191,
+  "stop_distance_m": 0.008676998269305665,
+  "trigger_mono_ns": 1509560128973,
+  "trigger_linear_mps": 0.05300091078885452,
+  "trigger_angular_radps": 0.21310436277417466
+}

@@ -1,0 +1,27 @@
+{
+  "primary": {
+    "started_wall_ns": 1796093781535726859,
+    "stopped_wall_ns": 1796093816577854160,
+    "returncode": 0
+  },
+  "peer": {
+    "started_wall_ns": 1796093781535726859,
+    "stopped_wall_ns": 1796093816577854160,
+    "returncode": 0
+  },
+  "n3": {
+    "started_wall_ns": 1796093781535726859,
+    "stopped_wall_ns": 1796093816577854160,
+    "returncode": 0
+  },
+  "alternate_0": {
+    "started_wall_ns": 1796093781535726859,
+    "stopped_wall_ns": 1796093816577854160,
+    "returncode": 0
+  },
+  "alternate_1": {
+    "started_wall_ns": 1796093781535726859,
+    "stopped_wall_ns": 1796093816577854160,
+    "returncode": 0
+  }
+}

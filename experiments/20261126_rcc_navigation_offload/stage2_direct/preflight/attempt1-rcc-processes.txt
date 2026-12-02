@@ -1,0 +1,6 @@
+PID                 COMMAND             COMMAND
+163916              tail                tail -f /dev/null
+164084              ros2                /usr/bin/python3 /opt/ros/humble/bin/ros2 launch rviz_launch rviz_launch.launch.py
+164322              component_conta     /opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_q_b4oxg1 --params-file /tmp/launch_params_rue8964h -r velocity_smoother:cmd_vel_smoothed:=/navigation/cmd_vel_raw -r behavior_server:cmd_vel:=/navigation/cmd_vel_raw -r /tf:=tf -r /tf_static:=tf_static
+164324              python3             python3 /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive --ros-args -r __node:=rcc_navigation_gate --params-file /tmp/launch_params_ufe3vxh9
+164326              rviz2               /opt/ros/humble/lib/rviz2/rviz2 -d /app/rviz_rcc/install/rviz_launch/share/rviz_launch/rviz/agv_navigation.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_cigvz6o9

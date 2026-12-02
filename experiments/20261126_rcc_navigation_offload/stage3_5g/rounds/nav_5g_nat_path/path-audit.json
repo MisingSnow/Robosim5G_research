@@ -1,0 +1,614 @@
+{
+  "status": "verified",
+  "errors": [],
+  "scope": "Observed classic pcap IPv4 DDS user data in supplied window",
+  "limits": [
+    "IPv4 fragments are excluded and counted per interface.",
+    "DDS fragments are reassembled and compared by full serialized payload SHA-256.",
+    "RCC uplink accepts the UE PDU address or the configured UPF SNAT address, while TUN and N3 use the PDU address.",
+    "A no-bypass claim also requires tcpdump lifecycle and kernel drop evidence.",
+    "Ordinary-interface checks look at plain UDP RTPS and ignore RFsim/other encapsulation."
+  ],
+  "window_wall_ns": [
+    1795685517024288378,
+    1795685545367481765
+  ],
+  "ue_pdu_ip": "10.0.0.2",
+  "rcc_ip": "192.168.70.151",
+  "upf_snat_ip": "192.168.70.134",
+  "writers": {
+    "010fcb074200c5730000000000001803": {
+      "label": "scan",
+      "topic": "/scan",
+      "node": "ros_gz_bridge",
+      "direction": "up"
+    },
+    "010fcb074200c5730000000000001403": {
+      "label": "odom",
+      "topic": "/odom",
+      "node": "ros_gz_bridge",
+      "direction": "up"
+    },
+    "010fcb074200c5730000000000001503": {
+      "label": "odom_tf",
+      "topic": "/tf",
+      "node": "ros_gz_bridge",
+      "direction": "up"
+    },
+    "010f6cd33e002bb40000000000001503": {
+      "label": "remote_velocity",
+      "topic": "/navigation/cmd_vel",
+      "node": "rcc_navigation_gate",
+      "direction": "down"
+    },
+    "010fcb074200c5730000000000001603": {
+      "label": "clock",
+      "topic": "/clock",
+      "node": "ros_gz_bridge",
+      "direction": "up"
+    }
+  },
+  "captures": {
+    "tun": {
+      "path": "experiments/20261126_rcc_navigation_offload/stage3_5g/rounds/nav_5g_nat_path/captures/ue_tun.pcap",
+      "bytes": 47156404,
+      "sha256": "3f3142449da9f2f57f62b1397e68780d613f48c7584a7f8fbcad7bbb62f4e9df",
+      "linktype": 101,
+      "first_packet_wall_ns": 1795685505063443000,
+      "last_packet_wall_ns": 1795685551704437000,
+      "stats": {
+        "packets": 312710,
+        "packets_in_window": 184718
+      },
+      "target_data_submessages": {
+        "clock": 169725,
+        "remote_velocity": 1142,
+        "odom": 2830,
+        "odom_tf": 5660,
+        "scan": 3955
+      },
+      "target_sequences_seen": {
+        "clock": 11315,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566,
+        "scan": 113
+      },
+      "target_complete_samples": {
+        "clock": 11315,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566,
+        "scan": 113
+      },
+      "incomplete_fragmented_target_samples": 0
+    },
+    "n3": {
+      "path": "experiments/20261126_rcc_navigation_offload/stage3_5g/rounds/nav_5g_nat_path/captures/gnb_n3.pcap",
+      "bytes": 84468348,
+      "sha256": "66e80f6019afa642e98b56ce9ff8c34f6699c6506fc931d1dc9df4a1de253df3",
+      "linktype": 1,
+      "first_packet_wall_ns": 1795685505150409000,
+      "last_packet_wall_ns": 1795685551889833000,
+      "stats": {
+        "packets": 391806,
+        "packets_in_window": 230155,
+        "gtpu_user_packets": 230155
+      },
+      "target_data_submessages": {
+        "scan": 3990,
+        "clock": 169775,
+        "remote_velocity": 1142,
+        "odom": 2830,
+        "odom_tf": 5660
+      },
+      "target_sequences_seen": {
+        "scan": 114,
+        "clock": 11319,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566
+      },
+      "target_complete_samples": {
+        "scan": 114,
+        "clock": 11319,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566
+      },
+      "incomplete_fragmented_target_samples": 0
+    },
+    "rcc": {
+      "path": "experiments/20261126_rcc_navigation_offload/stage3_5g/rounds/nav_5g_nat_path/captures/rcc_eth0.pcap",
+      "bytes": 51541372,
+      "sha256": "d8bafb0d87e52640716a899b381e967511de326d4c82d3357739d366a3fcf2f8",
+      "linktype": 1,
+      "first_packet_wall_ns": 1795685505140860000,
+      "last_packet_wall_ns": 1795685551754130000,
+      "stats": {
+        "packets": 312718,
+        "packets_in_window": 184794,
+        "rcc_upf_source_udp_packets": 182936
+      },
+      "target_data_submessages": {
+        "scan": 3990,
+        "clock": 169769,
+        "remote_velocity": 1142,
+        "odom": 2830,
+        "odom_tf": 5660
+      },
+      "target_sequences_seen": {
+        "scan": 114,
+        "clock": 11318,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566
+      },
+      "target_complete_samples": {
+        "scan": 114,
+        "clock": 11318,
+        "remote_velocity": 571,
+        "odom": 566,
+        "odom_tf": 566
+      },
+      "incomplete_fragmented_target_samples": 0
+    },
+    "ue_ordinary_0": {
+      "path": "experiments/20261126_rcc_navigation_offload/stage3_5g/rounds/nav_5g_nat_path/captures/ue_eth0.pcap",
+      "bytes": 24,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "linktype": 1,
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_sequences_seen": {},
+      "target_complete_samples": {},
+      "incomplete_fragmented_target_samples": 0
+    },
+    "ue_ordinary_1": {
+      "path": "experiments/20261126_rcc_navigation_offload/stage3_5g/rounds/nav_5g_nat_path/captures/ue_eth1.pcap",
+      "bytes": 24,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "linktype": 1,
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_sequences_seen": {},
+      "target_complete_samples": {},
+      "incomplete_fragmented_target_samples": 0
+    }
+  },
+  "evidence": {
+    "scan": {
+      "matched_complete_samples": 113,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb074200c5730000000000001803",
+          "sequence": 188,
+          "sha256": "e90227fd5e8874735bcd4578e410902e9457fbde5aba1fb7060abdfb0201824f",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517232980000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517235451000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517235620000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001803",
+          "sequence": 189,
+          "sha256": "0abbfe6a3491fca765a02d4d8ea147bc5d56ab9ae6d10a74388b4c9657c1d117",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517479412000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517481706000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517481786000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001803",
+          "sequence": 190,
+          "sha256": "1d9ed447b5569a006c649d25f09125ed0c9be6c52938e9c3c927e8f9d9f0bd9a",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517713599000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517717021000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517717086000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        }
+      ]
+    },
+    "odom": {
+      "matched_complete_samples": 566,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb074200c5730000000000001403",
+          "sequence": 808,
+          "sha256": "f3673011e8e8f37007fadd98d5213cbc07c18f47b3540f844c268acda4c4dfce",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517052204000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517059265000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517059362000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001403",
+          "sequence": 809,
+          "sha256": "8ce90c9bd3ca6d2f7876ce2986e22216d591ed05ee0eed2c7cd067e268190eab",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517091034000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517101956000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517101998000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001403",
+          "sequence": 810,
+          "sha256": "bdb1e1fda6008a7ed4865b3ae92367bfccc5c075dda8bd24410a275d2a9085af",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517138885000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517141129000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517141201000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        }
+      ]
+    },
+    "odom_tf": {
+      "matched_complete_samples": 566,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb074200c5730000000000001503",
+          "sequence": 808,
+          "sha256": "dd538898d927d458126c30f7d8837c318ef0de8ecd1c16ce3a5326a184793269",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517052541000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517060007000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517060400000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001503",
+          "sequence": 809,
+          "sha256": "94c3cd39f46d56aa4a44917cd5d18377fa9ae77e39405bf5df620e0aeeb202d9",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517091185000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517102309000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517102336000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001503",
+          "sequence": 810,
+          "sha256": "afbae03bea6602fc807651358287a075eb72481fb64c02220e596a3649ebd63d",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517139056000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517144420000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517144483000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        }
+      ]
+    },
+    "remote_velocity": {
+      "matched_complete_samples": 571,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 867,
+          "sha256": "a27fed39cf9365af9d1dab6021cb7bbad98df88578a026e4140626d2fd22a010",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517035094000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517033596000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517033524000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        },
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 868,
+          "sha256": "9a0705f2941481c01e74c50a6bdb84158537fd3ed667235f83beed4e10624ec6",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517048748000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517047603000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517047502000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        },
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 869,
+          "sha256": "e6946832345737bd18ef67dc676d5f25d478257cc4e6f39104c8c258c546c33a",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517102753000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517100734000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517100608000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        }
+      ],
+      "matched_nonzero_velocity_samples": 514,
+      "nonzero_velocity_examples": [
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 869,
+          "sha256": "e6946832345737bd18ef67dc676d5f25d478257cc4e6f39104c8c258c546c33a",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517102753000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517100734000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517100608000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        },
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 870,
+          "sha256": "46f5440831b101e1e98dd1c9452a66da2b11d0bde3d0d4facc1706606a7f57f6",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517148990000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517148057000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517147985000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        },
+        {
+          "guid": "010f6cd33e002bb40000000000001503",
+          "sequence": 871,
+          "sha256": "5fff98043f6b5890fb74a94afd88b55d8f41dc455ce3ee67e6934b0b43aa76f8",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517205365000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1795685517203673000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "rcc": {
+              "wall_ns": 1795685517203546000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          }
+        }
+      ]
+    },
+    "clock": {
+      "matched_complete_samples": 11312,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb074200c5730000000000001603",
+          "sequence": 16145,
+          "sha256": "2d391a715f83dce3ab8b9aaa01d31ff69be219597a3b2eb770d3d2a29e5408cf",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517027239000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517031769000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517031856000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001603",
+          "sequence": 16146,
+          "sha256": "5a2ca3aed286dc9a077704a2e4feeec3aa97ad9e006627cb778f572ebe2c48fb",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517036051000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517040039000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517040138000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        },
+        {
+          "guid": "010fcb074200c5730000000000001603",
+          "sequence": 16147,
+          "sha256": "6eace70bc9d59f0a3b3dc5b0684389dc48a610a0ebdc4531d8d1708ba09a3f72",
+          "first_observation": {
+            "tun": {
+              "wall_ns": 1795685517036613000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1795685517042352000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "rcc": {
+              "wall_ns": 1795685517042495000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

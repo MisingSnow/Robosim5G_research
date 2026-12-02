@@ -1,0 +1,3 @@
+["simulation:agv","simulation:latest"] sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826
+["ue_amr:agv","ue_amr:latest"] sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec
+["rcc:agv","rcc:latest"] sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b

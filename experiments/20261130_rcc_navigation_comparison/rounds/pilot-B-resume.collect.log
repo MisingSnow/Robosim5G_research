@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 320, in <module>
+    main()
+    ~~~~^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 316, in main
+    collection(options, directory)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 217, in collection
+    fingerprints(directory, navigation)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 176, in fingerprints
+    package = subprocess.run(ros(navigation, 'ros2', 'pkg', 'prefix', '--share', 'ign_turtlebot'),
+              ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             text=True, capture_output=True, check=True, timeout=10).stdout.strip()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/miniconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['docker', '--host=unix:///var/run/docker.sock', 'exec', 'rcc', 'bash', '-c', '\nset -e\nsource /opt/ros/humble/setup.bash\nsource "$1"\nshift\nexport RMW_IMPLEMENTATION=rmw_fastrtps_cpp ROS_LOCALHOST_ONLY=0\nexport ROS_DISCOVERY_SERVER=192.168.70.159:11811 FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml\nexec "$@"\n', 'stage5', '/app/rviz_rcc/install/setup.bash', 'ros2', 'pkg', 'prefix', '--share', 'ign_turtlebot']' returned non-zero exit status 1.

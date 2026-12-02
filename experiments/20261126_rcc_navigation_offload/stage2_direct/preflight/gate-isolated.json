@@ -1,0 +1,76 @@
+{
+  "artifact": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+  "final_sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b",
+  "test_platform": "Local ue_amr image with ROS 2 Humble, Docker network none, ROS_LOCALHOST_ONLY=1",
+  "functional_test": {
+    "domain": 217,
+    "harness": "Synthetic action status, stamped velocity and scan/odom/clock/TF, subscribed to UE /cmd_vel via actual ROS/DDS. No acquisition attached to the live UE or RCC.",
+    "tested_before_only_signal_cleanup": true,
+    "ue": {
+      "no_active_goal_output": [
+        0,
+        0
+      ],
+      "linear_angular_input": [
+        1.0,
+        -1.0
+      ],
+      "observed_clamp": [
+        0.35,
+        -0.6
+      ],
+      "source_sample_age_exercised_s": 1.0,
+      "stale_and_timeout_output": [
+        0,
+        0
+      ],
+      "fresh_commands_for_old_goal_after_timeout_output": [
+        0,
+        0
+      ],
+      "fresh_commands_for_new_goal_output": [
+        0.2,
+        0
+      ],
+      "cancel_output": [
+        0,
+        0
+      ]
+    },
+    "rcc_and_ue": {
+      "valid_perception_and_goal_output": [
+        0.2,
+        0.3
+      ],
+      "lost_perception_output": [
+        0,
+        0
+      ],
+      "restored_perception_with_old_goal_output": [
+        0,
+        0
+      ],
+      "restored_perception_with_new_goal_output": [
+        0.2,
+        0.3
+      ],
+      "goal_succeeded_output": [
+        0,
+        0
+      ]
+    },
+    "validation_method": "Asserted at least three consecutive observed UE Twist samples exactly matched each expected linear.x and angular.z pair.",
+    "stdout": [
+      "UE test passed: no goal, clamping, stale command, timeout lock, new goal and cancel",
+      "Closed-loop test passed: fresh TF/sensors, perception timeout lock, new goal, success stop"
+    ]
+  },
+  "final_sigterm_test": {
+    "domain": 218,
+    "observed": [
+      "ue clean SIGTERM",
+      "rcc clean SIGTERM"
+    ],
+    "both_processes_exit_status_zero_and_empty_stderr": true
+  }
+}

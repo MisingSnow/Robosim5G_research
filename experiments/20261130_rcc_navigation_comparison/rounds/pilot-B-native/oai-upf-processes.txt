@@ -1,0 +1,2 @@
+PID                 COMMAND
+6258                /openair-upf/bin/oai_upf -c /openair-upf/etc/config.yaml -o

@@ -1,0 +1,8 @@
+PID                 COMMAND
+64279               tail -f /dev/null
+64478               /opt/oai-nr-ue/bin/nr-uesoftmodem -O /opt/oai-nr-ue/etc/nr-ue.yaml -E --rfsim -r 106 --numerology 1 -C 3619200000 --rfsimulator.serveraddr 192.168.70.160 --log_config.global_log_options level nocolor time
+64483               /opt/oai-nr-ue/bin/nr-uesoftmodem -O /opt/oai-nr-ue/etc/nr-ue.yaml -E --rfsim -r 106 --numerology 1 -C 3619200000 --rfsimulator.serveraddr 192.168.70.160 --log_config.global_log_options level,nocolor,time
+65507               /usr/bin/python3 /opt/ros/humble/bin/ros2 launch ign_turtlebot ros_gz_bridge.launch.py
+65508               /usr/bin/python3 /opt/ros/humble/bin/ros2 launch ign_turtlebot nav_stack.launch.py
+65540               /opt/ros/humble/lib/ros_gz_bridge/parameter_bridge /cmd_vel@geometry_msgs/msg/Twist]ignition.msgs.Twist /odom@nav_msgs/msg/Odometry[ignition.msgs.Odometry /odom/tf@tf2_msgs/msg/TFMessage[ignition.msgs.Pose_V /clock@rosgraph_msgs/msg/Clock[ignition.msgs.Clock /joint_states@sensor_msgs/msg/JointState[ignition.msgs.Model /scan@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan /scan/points@sensor_msgs/msg/PointCloud2[ignition.msgs.PointCloudPacked /imu@sensor_msgs/msg/Imu[ignition.msgs.IMU /camera/rgb/image_raw@sensor_msgs/msg/Image[ignition.msgs.Image /camera/rgb/camera_info@sensor_msgs/msg/CameraInfo[ignition.msgs.CameraInfo --ros-args --params-file /tmp/launch_params_h7klkuj2 -r /odom/tf:=tf
+65563               python3 /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive --ros-args -r __node:=ue_navigation_gate --params-file /tmp/launch_params_88q_ok7g

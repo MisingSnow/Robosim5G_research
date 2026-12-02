@@ -1,0 +1,12 @@
+baseline_confirmed {'realtime_factor': 0.48638119757683135, 'odom_origin': [9.799844244617568e-13, -2.290964196859916e-09, 0.0]}
+accepted {'goal': 'old-goal', 'uuid': 'ba6995f809994a14addaecf8f8b24198'}
+motion_confirmed {'observation': {'event': 'odom', 'role': 'ue', 'mono_ns': 1103384645441, 'wall_ns': 1796023011361169359, 'topic': '/odom', 'stamp_ns': 20880000000, 'frame': 'odom', 'child': 'base_footprint', 'position': [0.06577214038273978, 6.629858914392391e-05, 0.0], 'yaw': 0.001012479347181946, 'linear': [0.18012495840930715, -9.062144401326697e-11, 0.0], 'angular': [0.0, 0.0, 6.182359311990293e-12]}}
+both_streams_restored {'verified': True, 'old_active': True}
+old_target_observation_end {'old_active': False}
+old_terminal {'result': {'event': 'goal_result', 'mono_ns': 1110033376386, 'wall_ns': 1796023018009850630, 'uuid': 'ba6995f809994a14addaecf8f8b24198', 'status': 4}}
+iptables_restored {}
+Traceback (most recent call last):
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_faults/evidence_tools/run_fault_trial.py", line 208, in <module>
+    assert ending['status'] == 5
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

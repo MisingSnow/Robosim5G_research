@@ -1,0 +1,305 @@
+{
+  "window_wall_ns": [
+    0,
+    null
+  ],
+  "captures": {
+    "ue_direct": {
+      "pcap": "experiments/20261126_rcc_navigation_offload/stage2_direct/captures/ue_eth0.pcap",
+      "first_packet_wall_ns": 1795664255331522000,
+      "last_packet_wall_ns": 1795664306284109000,
+      "counters": {
+        "pcap_records_in_window": 410020,
+        "ipv4_udp_between_endpoints": 410020,
+        "target_rtps_submessages": 30848
+      }
+    },
+    "rcc_direct": {
+      "pcap": "experiments/20261126_rcc_navigation_offload/stage2_direct/captures/rcc_eth0.pcap",
+      "first_packet_wall_ns": 1795664255327685000,
+      "last_packet_wall_ns": 1795664306304941000,
+      "counters": {
+        "pcap_records_in_window": 410151,
+        "ipv4_udp_between_endpoints": 410151,
+        "target_rtps_submessages": 30848
+      }
+    },
+    "ue_tun": {
+      "pcap": "experiments/20261126_rcc_navigation_offload/stage2_direct/captures/ue_tun.pcap",
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "counters": {}
+    }
+  },
+  "observations": {
+    "scan": {
+      "writer": {
+        "node": "ros_gz_bridge",
+        "namespace": "/",
+        "type": "sensor_msgs/msg/LaserScan",
+        "guid": "010fcb0743005f750000000000001803",
+        "topic": "/scan",
+        "direction": "ue_to_rcc"
+      },
+      "ue_direct": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 272,
+        "unique_data_submessages": 1360,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": [
+          901,
+          902,
+          903,
+          904,
+          905
+        ]
+      },
+      "rcc_direct": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 272,
+        "unique_data_submessages": 1360,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": [
+          901,
+          902,
+          903,
+          904,
+          905
+        ]
+      },
+      "ue_tun": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "common_identical_direct_submessages": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 272,
+        "unique_data_submessages": 1360,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": [
+          901,
+          902,
+          903,
+          904,
+          905
+        ]
+      }
+    },
+    "odom": {
+      "writer": {
+        "node": "ros_gz_bridge",
+        "namespace": "/",
+        "type": "nav_msgs/msg/Odometry",
+        "guid": "010fcb0743005f750000000000001403",
+        "topic": "/odom",
+        "direction": "ue_to_rcc"
+      },
+      "ue_direct": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "rcc_direct": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "ue_tun": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "common_identical_direct_submessages": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      }
+    },
+    "remote_velocity": {
+      "writer": {
+        "node": "rcc_navigation_gate",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/TwistStamped",
+        "guid": "010f6cd343000e730000000000001503",
+        "topic": "/navigation/cmd_vel",
+        "direction": "rcc_to_ue"
+      },
+      "ue_direct": {
+        "complete_data_sequences": 1025,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1025,
+        "example_complete_data_sequences": [
+          1296,
+          1297,
+          1298,
+          1299,
+          1300
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "rcc_direct": {
+        "complete_data_sequences": 1025,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1025,
+        "example_complete_data_sequences": [
+          1296,
+          1297,
+          1298,
+          1299,
+          1300
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "ue_tun": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "common_identical_direct_submessages": {
+        "complete_data_sequences": 1025,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1025,
+        "example_complete_data_sequences": [
+          1296,
+          1297,
+          1298,
+          1299,
+          1300
+        ],
+        "example_fragmented_data_sequences": []
+      }
+    },
+    "amcl_tf": {
+      "writer": {
+        "node": "amcl",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "guid": "010f6cd32a0015330000000000002203",
+        "topic": "/tf",
+        "direction": "rcc_to_ue"
+      },
+      "ue_direct": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "rcc_direct": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "ue_tun": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "common_identical_direct_submessages": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      }
+    },
+    "odom_tf": {
+      "writer": {
+        "node": "ros_gz_bridge",
+        "namespace": "/",
+        "type": "tf2_msgs/msg/TFMessage",
+        "guid": "010fcb0743005f750000000000001503",
+        "topic": "/tf",
+        "direction": "ue_to_rcc"
+      },
+      "ue_direct": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "rcc_direct": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      },
+      "ue_tun": {
+        "complete_data_sequences": 0,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 0,
+        "example_complete_data_sequences": [],
+        "example_fragmented_data_sequences": []
+      },
+      "common_identical_direct_submessages": {
+        "complete_data_sequences": 1357,
+        "fragmented_data_sequences": 0,
+        "unique_data_submessages": 1357,
+        "example_complete_data_sequences": [
+          4387,
+          4388,
+          4389,
+          4390,
+          4391
+        ],
+        "example_fragmented_data_sequences": []
+      }
+    }
+  },
+  "interpretation": [
+    "Samples are attributed by writer GUID from the completed RCC graph.",
+    "Shared sequences require identical RTPS submessage SHA-256 at both direct capture points.",
+    "DATA_FRAG matches identify observed fragments. This tool does not reassemble fragmented samples.",
+    "The /tf topics identify writers. Transform frame content is observed separately by the ROS probe.",
+    "Capture process coverage and dropped packet checks are needed for absence claims."
+  ]
+}

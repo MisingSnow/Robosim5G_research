@@ -1,0 +1,12 @@
+/map_server yaml_filename
+String value is: /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map.yaml
+/amcl set_initial_pose
+Boolean value is: True
+/controller_server controller_frequency
+Double value is: 20.0
+/controller_server general_goal_checker.xy_goal_tolerance
+Double value is: 0.25
+/controller_server general_goal_checker.yaw_goal_tolerance
+Double value is: 0.25
+/velocity_smoother smoothing_frequency
+Double value is: 20.0

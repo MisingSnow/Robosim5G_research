@@ -1,0 +1,67 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.63kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/rcc:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 438B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 7.02kB 0.0s done
+#4 DONE 0.0s
+
+#5 [ 1/13] FROM docker.io/library/rcc:latest
+#5 DONE 0.1s
+
+#6 [ 2/13] COPY rcc/rviz_rcc /app/rviz_rcc
+#6 DONE 0.0s
+
+#7 [ 3/13] COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml /app/rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
+#7 DONE 0.0s
+
+#8 [ 4/13] COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml /app/rviz_rcc/src/rviz_launch/params/agv.yaml
+#8 DONE 0.0s
+
+#9 [ 5/13] COPY simulation/nav_stack/src/ign_turtlebot/maps/ /app/rviz_rcc/src/rviz_launch/maps/
+#9 DONE 0.0s
+
+#10 [ 6/13] COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py /app/rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
+#10 DONE 0.0s
+
+#11 [ 7/13] COPY simulation/gazebo_launch/src/robosim_agv_description /app/rviz_rcc/src/robosim_agv_description
+#11 DONE 0.1s
+
+#12 [ 8/13] COPY rcc/dds.xml /app/dds.xml
+#12 DONE 0.0s
+
+#13 [ 9/13] COPY --chmod=0755 rcc/wait_for_nav_stack.sh /app/wait_for_nav_stack.sh
+#13 DONE 0.0s
+
+#14 [10/13] RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/rviz_rcc/build /app/rviz_rcc/install /app/rviz_rcc/log && cd /app/rviz_rcc && colcon build --executor sequential"
+#14 1.227 Starting >>> robosim_agv_description
+#14 2.651 Finished <<< robosim_agv_description [1.42s]
+#14 2.652 Starting >>> rviz_launch
+#14 4.049 Finished <<< rviz_launch [1.40s]
+#14 4.070 
+#14 4.070 Summary: 2 packages finished [3.28s]
+#14 DONE 4.3s
+
+#15 [11/13] RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml
+#15 DONE 0.1s
+
+#16 [12/13] RUN grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
+#16 DONE 0.1s
+
+#17 [13/13] RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers 0.1s done
+#18 writing image sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b done
+#18 naming to docker.io/library/rcc:agv done
+#18 DONE 0.2s

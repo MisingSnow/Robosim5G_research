@@ -1,0 +1,13 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-09-04-23-007692-3dc5aefbe1de-7
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [async_slam_toolbox_node-1]: process started with pid [47]
+[INFO] [rviz2-2]: process started with pid [49]
+[rviz2-2] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[async_slam_toolbox_node-1] [INFO] [1795683863.232009388] [slam_toolbox]: Node using stack size 40000000
+[rviz2-2] Unable to open display: 
+[rviz2-2] [ERROR] [1795683863.267650927] [rviz2]: RenderingAPIException: Couldn`t open X display  in GLXGLSupport::getGLDisplay at ./.obj-x86_64-linux-gnu/ogre-v1.12.1-prefix/src/ogre-v1.12.1/RenderSystems/GLSupport/src/GLX/OgreGLXGLSupport.cpp (line 481)
+[rviz2-2] terminate called after throwing an instance of 'Ogre::RenderingAPIException'
+[rviz2-2]   what():  RenderingAPIException: Couldn`t open X display  in GLXGLSupport::getGLDisplay at ./.obj-x86_64-linux-gnu/ogre-v1.12.1-prefix/src/ogre-v1.12.1/RenderSystems/GLSupport/src/GLX/OgreGLXGLSupport.cpp (line 481)
+[async_slam_toolbox_node-1] [INFO] [1795683863.296675514] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-1] [INFO] [1795683863.296915157] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[ERROR] [rviz2-2]: process has died [pid 49, exit code -6, cmd '/opt/ros/humble/lib/rviz2/rviz2 -d /app/rviz_rcc/install/rviz_launch/share/rviz_launch/rviz/agv_mapping.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_o377spu7'].

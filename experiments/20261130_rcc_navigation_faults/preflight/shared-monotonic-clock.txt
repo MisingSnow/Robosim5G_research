@@ -1,0 +1,9 @@
+host
+monotonic           0         0
+boottime            0         0
+UE
+monotonic           0         0
+boottime            0         0
+RCC
+monotonic           0         0
+boottime            0         0

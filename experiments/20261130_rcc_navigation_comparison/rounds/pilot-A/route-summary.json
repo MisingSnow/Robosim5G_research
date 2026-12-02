@@ -1,0 +1,158 @@
+{
+  "collection_complete": true,
+  "collection_errors": [],
+  "goals": [
+    {
+      "index": 1,
+      "uuid": "654139630acf4432b399add20336e2f6",
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "accepted": true,
+      "status": 4,
+      "timed_out": false,
+      "sent_wall_ns": 1796023985709866007,
+      "sent_mono_ns": 2077733386293,
+      "terminal_wall_ns": 1796023995048856166,
+      "terminal_mono_ns": 2087072382293,
+      "duration_wall_s": 9.338996,
+      "duration_sim_s": 3.922420244,
+      "start_sim_ns": 70193067951,
+      "terminal_sim_ns": 74115488195,
+      "feedback_count": 933,
+      "recoveries": 0,
+      "start_pose_estimate": {
+        "event": "pose",
+        "mono_ns": 2077702241337,
+        "wall_ns": 1796023985678714579,
+        "role": "navigation",
+        "frame": "map",
+        "child": "base_footprint",
+        "stamp_ns": 70180000000,
+        "map_pose": {
+          "x": 4.604080642837651e-16,
+          "y": -2.267637618403663e-09,
+          "yaw": 7.707771824909216e-11
+        }
+      },
+      "terminal_pose_estimate": {
+        "event": "pose",
+        "mono_ns": 2087065310469,
+        "wall_ns": 1796023995041783921,
+        "role": "navigation",
+        "frame": "map",
+        "child": "base_footprint",
+        "stamp_ns": 74100000000,
+        "map_pose": {
+          "x": 0.9536062758726681,
+          "y": 0.011587877327110205,
+          "yaw": -0.012936394023603666
+        }
+      },
+      "position_error_m": 0.24666606209668138,
+      "heading_error_rad": 0.012936394023603666,
+      "within_nav_tolerance": true
+    },
+    {
+      "index": 2,
+      "uuid": "47052ff11fe7400caf58de3562b2537a",
+      "target": {
+        "label": "C",
+        "x": 1.2,
+        "y": 0.8,
+        "yaw": 1.5707963267948966
+      },
+      "accepted": true,
+      "status": 4,
+      "timed_out": false,
+      "sent_wall_ns": 1796023997087510878,
+      "sent_mono_ns": 2089111037597,
+      "terminal_wall_ns": 1796024008066437985,
+      "terminal_mono_ns": 2100089964292,
+      "duration_wall_s": 10.978926695,
+      "duration_sim_s": 4.237722181,
+      "start_sim_ns": 75038409462,
+      "terminal_sim_ns": 79276131643,
+      "feedback_count": 1097,
+      "recoveries": 0,
+      "start_pose_estimate": {
+        "event": "pose",
+        "mono_ns": 2089098464780,
+        "wall_ns": 1796023997074938102,
+        "role": "navigation",
+        "frame": "map",
+        "child": "base_footprint",
+        "stamp_ns": 75020000000,
+        "map_pose": {
+          "x": 0.9838539173986812,
+          "y": 0.004320600162733633,
+          "yaw": -0.014838729750878224
+        }
+      },
+      "terminal_pose_estimate": {
+        "event": "pose",
+        "mono_ns": 2100110276492,
+        "wall_ns": 1796024008086750315,
+        "role": "navigation",
+        "frame": "map",
+        "child": "base_footprint",
+        "stamp_ns": 79280000000,
+        "map_pose": {
+          "x": 1.2459687711892,
+          "y": 0.5527128161357328,
+          "yaw": 1.5936857082837557
+        }
+      },
+      "position_error_m": 0.2515235162527849,
+      "heading_error_rad": 0.022889381488859106,
+      "within_nav_tolerance": false
+    }
+  ],
+  "outcome": "succeeded",
+  "goals_planned": 2,
+  "goals_sent": 2,
+  "goals_accepted": 2,
+  "goals_succeeded": 2,
+  "goals_canceled": 0,
+  "goals_timed_out": 0,
+  "goals_aborted": 0,
+  "goals_rejected": 0,
+  "metric_gaps": [],
+  "start_wall_ns": 1796023985709866007,
+  "end_wall_ns": 1796024008066437985,
+  "start_mono_ns": 2077733386293,
+  "end_mono_ns": 2100089964292,
+  "start_sim_ns": 70193067951,
+  "end_sim_ns": 79276131643,
+  "task_wall_s": 22.356577999,
+  "task_sim_s": 9.083063692,
+  "realtime_factor": 0.40628148424174226,
+  "clock_regressions": 0,
+  "valid_scans": 91,
+  "scans": 91,
+  "scan_sim_age_ms": {
+    "count": 91,
+    "p50": 15.0,
+    "p95": 21.0,
+    "max": 23.0
+  },
+  "scan_negative_age_count": 0,
+  "odom_scan_tf_available": 91,
+  "odom_scan_tf_checked": 91,
+  "map_scan_tf_available": 0,
+  "map_scan_tf_checked": 0,
+  "vehicle_odom_count": 174,
+  "vehicle_cmd_count": 278,
+  "vehicle_cmd_observed_gap_ms": {
+    "count": 277,
+    "p50": 97.687415,
+    "p95": 101.690132,
+    "max": 121.272717
+  },
+  "last_estimated_position_error_m": 0.2515235162527849,
+  "last_estimated_heading_error_rad": 0.022889381488859106,
+  "recoveries": 0
+}

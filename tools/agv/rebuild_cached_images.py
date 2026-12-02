@@ -48,6 +48,7 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
 '''),
         ('ue_amr', SIM / 'images/ue_amr', '''FROM ue_amr:latest
 LABEL org.robosim5g.slam-location-selector="1"
+LABEL org.robosim5g.nav-location-selector="1"
 COPY nav_stack /app/robot_logic
 COPY dds.xml /app/dds.xml
 COPY --chmod=0755 wait_for_ue_connected.sh /app/wait_for_ue_connected.sh
@@ -55,17 +56,23 @@ RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/hum
 RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node
 RUN test -x /app/robot_logic/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node
 RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
+RUN test -x /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive
 '''),
         ('rcc', IMAGES, '''FROM rcc:latest
 LABEL org.robosim5g.slam-location-selector="1"
+LABEL org.robosim5g.nav-location-selector="1"
 COPY rcc/rviz_rcc /app/rviz_rcc
 COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml /app/rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
+COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml /app/rviz_rcc/src/rviz_launch/params/agv.yaml
+COPY simulation/nav_stack/src/ign_turtlebot/maps/ /app/rviz_rcc/src/rviz_launch/maps/
+COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py /app/rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
 COPY simulation/gazebo_launch/src/robosim_agv_description /app/rviz_rcc/src/robosim_agv_description
 COPY rcc/dds.xml /app/dds.xml
 COPY --chmod=0755 rcc/wait_for_nav_stack.sh /app/wait_for_nav_stack.sh
 RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/rviz_rcc/build /app/rviz_rcc/install /app/rviz_rcc/log && cd /app/rviz_rcc && colcon build --executor sequential"
 RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml
 RUN grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
+RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
 '''),
     ]
     with tempfile.TemporaryDirectory(prefix='robosim-agv-build-') as temporary:

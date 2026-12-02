@@ -1,0 +1,77 @@
+{
+  "group": "C",
+  "traffic_window_wall_ns": [
+    1796094196550954920,
+    1796094202550954920
+  ],
+  "source_pcap": "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/rounds/R01-C/captures/ue-oaitun_ue1.pcap",
+  "source_pcap_sha256": "efce11791feb0212e7551f34fa61bff4a165dd4e55d244cef946112f875d0ef1",
+  "up_ipv4_bytes": 5502148,
+  "up_ipv4_packets": 41713,
+  "exclusive_packet_categories": [
+    {
+      "labels": [
+        "clock"
+      ],
+      "ipv4_bytes": 3737664,
+      "packets": 38934
+    },
+    {
+      "labels": [
+        "scan"
+      ],
+      "ipv4_bytes": 1059264,
+      "packets": 840
+    },
+    {
+      "labels": [
+        "odom"
+      ],
+      "ipv4_bytes": 449248,
+      "packets": 556
+    },
+    {
+      "labels": [
+        "odom_tf"
+      ],
+      "ipv4_bytes": 243936,
+      "packets": 1251
+    },
+    {
+      "labels": [
+        "rtps_without_sample_data"
+      ],
+      "ipv4_bytes": 12036,
+      "packets": 132
+    }
+  ],
+  "packets_carrying_each_known_writer_label": {
+    "clock": {
+      "ipv4_bytes": 3737664,
+      "packets": 38934,
+      "unique_dds_writer_sequence_pairs": 2781
+    },
+    "odom": {
+      "ipv4_bytes": 449248,
+      "packets": 556,
+      "unique_dds_writer_sequence_pairs": 139
+    },
+    "odom_tf": {
+      "ipv4_bytes": 243936,
+      "packets": 1251,
+      "unique_dds_writer_sequence_pairs": 139
+    },
+    "scan": {
+      "ipv4_bytes": 1059264,
+      "packets": 840,
+      "unique_dds_writer_sequence_pairs": 28
+    }
+  },
+  "rtps_decode_stats": {},
+  "scope": [
+    "The audited UE to RCC endpoint pair and the archived resource window.",
+    "Categories are mutually exclusive. A packet carrying multiple labels is counted in one combined category.",
+    "Per-label counts may overlap. Packet bytes include headers, control submessages and repeated observations.",
+    "Unique writer and sequence pairs count observed DATA or DATA_FRAG. This diagnostic does not reassemble IP fragments."
+  ]
+}

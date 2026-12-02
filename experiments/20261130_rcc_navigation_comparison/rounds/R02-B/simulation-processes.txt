@@ -1,0 +1,8 @@
+PID                 COMMAND
+63618               tail -f /dev/null
+63803               /usr/bin/python3 /opt/ros/humble/bin/ros2 launch ign_turtlebot gazebo_launch.launch.py
+63844               /bin/sh -c ruby /usr/bin/ign gazebo -r -v 3 /app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/worlds/world_only_oai.sdf --force-version 6
+63848               ign gazebo -r -v 3 /app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/worlds/world_only_oai.sdf
+63851               /opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_7ldgz8oq
+63902               ign gazebo server
+63903               ign gazebo gui

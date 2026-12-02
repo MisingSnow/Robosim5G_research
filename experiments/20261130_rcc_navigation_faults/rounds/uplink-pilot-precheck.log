@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_faults/evidence_tools/run_fault_trial.py", line 124, in <module>
+    port = pilot_ports() if direction != 'cancel' else None
+           ~~~~~~~~~~~^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_faults/evidence_tools/run_fault_trial.py", line 78, in pilot_ports
+    writers = parser.graph_writers(logs)
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261126_rcc_navigation_offload/stage3_5g/evidence_tools/audit_5g_pcaps.py", line 43, in graph_writers
+    raise ValueError('publisher graph must be a JSON object or end record in JSONL')
+ValueError: publisher graph must be a JSON object or end record in JSONL

@@ -1,0 +1,194 @@
+Docker 28.5.1
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from simulation.Dockerfile
+#1 transferring dockerfile: 435B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/simulation:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 49.89kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/simulation:latest
+#5 DONE 0.1s
+
+#6 [2/6] COPY gazebo_launch /app/gazebo_launch
+#6 DONE 0.2s
+
+#7 [3/6] COPY nav_stack /app/nav_stack
+#7 DONE 0.0s
+
+#8 [4/6] COPY dds.xml /app/dds.xml
+#8 DONE 0.0s
+
+#9 [5/6] COPY images /app/images
+#9 DONE 0.0s
+
+#10 [6/6] RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/gazebo_launch/build /app/gazebo_launch/install /app/gazebo_launch/log && cd /app/gazebo_launch && colcon build --executor sequential"
+#10 1.522 Starting >>> robosim_agv_description
+#10 3.249 Finished <<< robosim_agv_description [1.73s]
+#10 3.250 Starting >>> ign_turtlebot
+#10 5.323 Finished <<< ign_turtlebot [2.07s]
+#10 5.360 
+#10 5.360 Summary: 2 packages finished [4.37s]
+#10 DONE 5.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 writing image sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826 done
+#11 naming to docker.io/library/simulation:agv done
+#11 DONE 0.2s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from ue_amr.Dockerfile
+#1 transferring dockerfile: 908B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ue_amr:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 13.74kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/9] FROM docker.io/library/ue_amr:latest
+#5 DONE 0.1s
+
+#6 [2/9] COPY nav_stack /app/robot_logic
+#6 DONE 0.0s
+
+#7 [3/9] COPY dds.xml /app/dds.xml
+#7 DONE 0.0s
+
+#8 [4/9] COPY --chmod=0755 wait_for_ue_connected.sh /app/wait_for_ue_connected.sh
+#8 DONE 0.0s
+
+#9 [5/9] RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/robot_logic/build /app/robot_logic/install /app/robot_logic/log && cd /app/robot_logic && colcon build --executor sequential"
+#9 1.531 Starting >>> pointcloud_to_laserscan
+#9 75.80 --- stderr: pointcloud_to_laserscan
+#9 75.80 In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/pointcloud_to_laserscan` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+#9 75.80 ---
+#9 75.80 Finished <<< pointcloud_to_laserscan [1min 14s]
+#9 75.80 Starting >>> ign_turtlebot
+#9 77.52 Finished <<< ign_turtlebot [1.72s]
+#9 77.56 
+#9 77.56 Summary: 2 packages finished [1min 17s]
+#9 77.56   1 package had stderr output: pointcloud_to_laserscan
+#9 DONE 77.9s
+
+#10 [6/9] RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node
+#10 DONE 0.1s
+
+#11 [7/9] RUN test -x /app/robot_logic/install/pointcloud_to_laserscan/lib/pointcloud_to_laserscan/pointcloud_to_laserscan_node
+#11 DONE 0.1s
+
+#12 [8/9] RUN grep -q SLAM_LOCATION /app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/launch/mapping.launch.py
+#12 DONE 0.1s
+
+#13 [9/9] RUN test -x /app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.2s done
+#14 writing image sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec done
+#14 naming to docker.io/library/ue_amr:agv done
+#14 DONE 0.3s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from rcc.Dockerfile
+#1 transferring dockerfile: 1.64kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/rcc:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 438B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 2.70kB done
+#4 DONE 0.0s
+
+#5 [ 1/13] FROM docker.io/library/rcc:latest
+#5 DONE 0.1s
+
+#6 [ 2/13] COPY rcc/rviz_rcc /app/rviz_rcc
+#6 DONE 0.0s
+
+#7 [ 3/13] COPY simulation/nav_stack/src/ign_turtlebot/params/slam_mapping.yaml /app/rviz_rcc/src/rviz_launch/params/slam_mapping.yaml
+#7 DONE 0.0s
+
+#8 [ 4/13] COPY simulation/nav_stack/src/ign_turtlebot/params/agv.yaml /app/rviz_rcc/src/rviz_launch/params/agv.yaml
+#8 DONE 0.0s
+
+#9 [ 5/13] COPY simulation/nav_stack/src/ign_turtlebot/maps/ /app/rviz_rcc/src/rviz_launch/maps/
+#9 DONE 0.0s
+
+#10 [ 6/13] COPY simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py /app/rviz_rcc/src/rviz_launch/scripts/navigation_drive.py
+#10 DONE 0.0s
+
+#11 [ 7/13] COPY simulation/gazebo_launch/src/robosim_agv_description /app/rviz_rcc/src/robosim_agv_description
+#11 DONE 0.1s
+
+#12 [ 8/13] COPY rcc/dds.xml /app/dds.xml
+#12 DONE 0.0s
+
+#13 [ 9/13] COPY --chmod=0755 rcc/wait_for_nav_stack.sh /app/wait_for_nav_stack.sh
+#13 DONE 0.0s
+
+#14 [10/13] RUN CMAKE_BUILD_PARALLEL_LEVEL=2 MAKEFLAGS=-j2 /bin/bash -c "source /opt/ros/humble/setup.bash && rm -rf /app/rviz_rcc/build /app/rviz_rcc/install /app/rviz_rcc/log && cd /app/rviz_rcc && colcon build --executor sequential"
+#14 1.504 Starting >>> robosim_agv_description
+#14 3.243 Finished <<< robosim_agv_description [1.74s]
+#14 3.244 Starting >>> rviz_launch
+#14 4.937 Finished <<< rviz_launch [1.69s]
+#14 4.976 
+#14 4.976 Summary: 2 packages finished [4.06s]
+#14 DONE 5.2s
+
+#15 [11/13] RUN test -x /opt/ros/humble/lib/slam_toolbox/async_slam_toolbox_node && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/slam_mapping.yaml
+#15 DONE 0.1s
+
+#16 [12/13] RUN grep -q SLAM_LOCATION /app/rviz_rcc/install/rviz_launch/share/rviz_launch/launch/rviz_launch.launch.py
+#16 DONE 0.1s
+
+#17 [13/13] RUN test -x /app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml && test -r /app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 0.2s done
+#18 writing image sha256:f5498273bbce743e0df335ffe7ac1f505cefe6675cf80d15d88bfb7ef759896e done
+#18 naming to docker.io/library/rcc:agv done
+#18 DONE 0.2s
+{
+  "built_tags": [
+    "simulation:agv",
+    "ue_amr:agv",
+    "rcc:agv"
+  ],
+  "activated": true,
+  "previous_images": {
+    "simulation": "sha256:13ebff140e7073920a2f626311cc9755f08d6a3cd22377dc4dc82a76f71e73bf",
+    "ue_amr": "sha256:6afb928916232fb83c9aafb7fe408fb40d5b3371b48675487921f7d031de7843",
+    "rcc": "sha256:fe28d24fbf893b307039cd80098c2a0885d875f62b93d1e9822cacbe6889f6b3"
+  },
+  "backup_tags": {
+    "simulation": "simulation:before-agv-20261126T032944Z",
+    "ue_amr": "ue_amr:before-agv-20261126T032944Z",
+    "rcc": "rcc:before-agv-20261126T032944Z"
+  }
+}

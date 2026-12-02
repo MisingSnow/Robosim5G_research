@@ -1,0 +1,37 @@
+[
+  {
+    "index": 1,
+    "target": {
+      "label": "D_cancel",
+      "x": 1.2,
+      "y": 2.1,
+      "yaw": 1.5707963267948966
+    },
+    "sent_wall_ns": 1795664297164439546,
+    "start_pose": {
+      "wall_ns": 1795664296584632629,
+      "stamp_ns": 111980000000,
+      "x": 1.2462153935585487,
+      "y": 0.600965389448494,
+      "yaw": 1.6042026921635577
+    },
+    "accepted": true,
+    "feedback_count": 301,
+    "result_received": true,
+    "uuid": "5065b1b81dbf4bb8904b3d4d233c513e",
+    "ack_wall_ns": 1795664297167874966,
+    "cancel_acknowledged": true,
+    "timed_out": true,
+    "status": 5,
+    "result_wall_ns": 1795664300196031962,
+    "duration_wall_s": 3.031592416,
+    "end_pose": {
+      "wall_ns": 1795664301354067970,
+      "stamp_ns": 114480000000,
+      "x": 1.242781963008585,
+      "y": 1.0165152628719172,
+      "yaw": 1.5583378840275328
+    },
+    "position_error_m": 1.0843290422876162
+  }
+]

@@ -6,7 +6,7 @@
 
 ## 建图与导航的区别
 
-导航时，UE 内的地图服务加载已有地图，AMCL 根据激光进行定位，Nav2 接收 RCC 的目标并控制车辆。RCC 的 RViz 是目标入口和可视化界面，导航计算不在 RViz 中。
+默认 UE 导航由 UE 加载已有地图、运行 AMCL 和 Nav2。RCC 的 RViz 提供目标入口和可视化。开启 RCC 导航时，地图服务、AMCL 和 Nav2 在 RCC 运行，UE 校验速度并经 Gazebo 桥接驱动车辆。RCC 导航可选择 Docker/IP 直连或 OAI 5G 链路。[导航位置选择与命令](RoboSim5G_日常使用速查.md)
 
 建图时，选定端的 SLAM 节点根据 `/scan`、对应扫描时刻的 `odom→base_footprint` 里程计变换及雷达外参，边估计位姿边生成 `/map`，并发布 `map→odom`。默认 `SLAM_LOCATION=ue` 沿用 UE 建图，`SLAM_LOCATION=rcc` 在 RCC 建图。点云投影和手动驾驶看门狗始终在 UE 运行。仅有雷达扫描还不够，需要匹配不同位置的扫描并把它们放到同一张地图里。停车只能观察当前视野，需驱动车辆逐步覆盖仓库。
 
@@ -179,7 +179,7 @@ YAML 保存分辨率、原点、图像文件名等信息，PGM 是栅格图像�
 GPU_RUNTIME=runc ./mapping.sh navigation warehouse_01
 ```
 
-该命令使用 `ROBOT_APP=navigation MAP_FILE=/maps/warehouse_01.yaml`，恢复 AMCL、地图服务和 Nav2，RViz 自动切回导航视图。按需使用 **2D Pose Estimate** 对齐实际出生点，再通过 **Nav2 Goal** 下发目标。地图覆盖范围与机器人/障碍物余量仍会影响可达性。
+该命令使用 `ROBOT_APP=navigation MAP_FILE=/maps/warehouse_01.yaml`，恢复 AMCL、地图服务和 Nav2，RViz 自动切回导航视图。需要在 RCC 运行导航时，在同一命令前加 `NAV_LOCATION=rcc NAV_LINK=5g`，使用 Docker/IP 直连时把 `NAV_LINK` 改为 `direct`。按需使用 **2D Pose Estimate** 对齐实际出生点，再通过 **Nav2 Goal** 下发目标。地图覆盖范围与机器人/障碍物余量仍会影响可达性。
 
 如果希望恢复项目自带地图：
 

@@ -1,0 +1,4 @@
+{"event": "started", "wall_ns": 1795661483492270971, "mono_ns": 2749503446408, "role": "ue", "mode": "monitor"}
+{"event": "action_status", "wall_ns": 1795661495236326679, "mono_ns": 2761247502277, "uuid": "3ed4a339897e426ba7e2fb088f945d50", "status": 2, "goal_stamp_ns": 98364000000}
+{"event": "action_status", "wall_ns": 1795661504108605449, "mono_ns": 2770119780105, "uuid": "3ed4a339897e426ba7e2fb088f945d50", "status": 4, "goal_stamp_ns": 98364000000}
+{"event": "finished", "wall_ns": 1795661506653408494, "mono_ns": 2772664582859, "error": null}

@@ -1,6 +1,7 @@
 #!/bin/bash
 # Unified launch script for RoboSim5G containerized demo
 # Usage: ROBOT_APP=navigation|mapping SLAM_LOCATION=ue|rcc ROBOT_MODEL=agv|turtlebot3 CORE_NETWORK=oai|free5gc|open5gs|external ./launch.sh
+# For AGV RCC navigation, add NAV_LOCATION=rcc NAV_LINK=direct (default) or NAV_LINK=5g.
 #
 # When CORE_NETWORK=external the script skips launching any local core network
 # containers. Configuration is read from external.env (in this directory) or
@@ -33,6 +34,7 @@ if [[ ! "$ROBOT_APP" =~ ^(navigation|mapping)$ ]]; then
     exit 1
 fi
 check_slam_location
+check_navigation_location
 mkdir -p "$DEMO_DIR/maps"
 
 echo "=== Starting RoboSim5G containerized demo with $CORE_NETWORK core network ==="

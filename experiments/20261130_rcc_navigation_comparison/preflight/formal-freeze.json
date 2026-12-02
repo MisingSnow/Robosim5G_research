@@ -1,0 +1,40 @@
+{
+  "frozen_local": "2026-12-01T10:58:57+08:00",
+  "validated_pilots": {
+    "pilot-A": {
+      "task_wall_s": 22.356577999,
+      "task_sim_s": 9.083063692,
+      "first_goal_wall_s": 9.338996,
+      "capture": "verified"
+    },
+    "pilot-B-native": {
+      "task_wall_s": 18.29630949,
+      "task_sim_s": 9.278947057,
+      "first_goal_wall_s": 7.975806749,
+      "capture": "verified"
+    },
+    "pilot-C": {
+      "task_wall_s": 19.904464369,
+      "task_sim_s": 8.933181429,
+      "first_goal_wall_s": 8.674561833,
+      "capture": "verified"
+    }
+  },
+  "route_sha256": "e92826bbff2b1f57f0a0ad2e2ec37419b29f365e7b99036f84a612264459b6bf",
+  "protocol_sha256": "e4285a9a2a0d3e62a233c8f4e314fb8cceb5738e90af2870259d54fdcf4b0e92",
+  "resource_window_s": 6.0,
+  "path_audit_window": "first goal send through final terminal + 0.5 wall second",
+  "dds_discovery_reset_every_round": true,
+  "fresh_pose_and_same_scan_tf_preflight": true,
+  "schedule": [
+    "R01-A",
+    "R01-B",
+    "R01-C",
+    "R02-B",
+    "R02-C",
+    "R02-A",
+    "R03-C",
+    "R03-A",
+    "R03-B"
+  ]
+}

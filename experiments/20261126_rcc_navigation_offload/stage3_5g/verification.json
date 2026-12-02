@@ -1,0 +1,81 @@
+{
+  "actuation": [
+    {
+      "target": {
+        "label": "A",
+        "x": 1.2,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "uuid": "e1f332701344485aa2e1a544905a0fff",
+      "status": "SUCCEEDED",
+      "sent_beijing": "2026-11-26T17:31:57.024+08:00",
+      "duration_wall_s": 11.271364085,
+      "position_error_m": 0.07588945685269166,
+      "yaw_error_rad": 0.20142084384551964
+    },
+    {
+      "target": {
+        "label": "C",
+        "x": 1.2,
+        "y": 0.8,
+        "yaw": 1.5707963267948966
+      },
+      "uuid": "89a16dda22524de1bed0a75aecee14ca",
+      "status": "SUCCEEDED",
+      "sent_beijing": "2026-11-26T17:32:10.302+08:00",
+      "duration_wall_s": 14.565039958,
+      "position_error_m": 0.2294361149817826,
+      "yaw_error_rad": 0.21776188787569617
+    }
+  ],
+  "clock_at_rcc": {
+    "first_stamp_ns": 14664000000,
+    "last_stamp_ns": 32898000000,
+    "advances": 17180,
+    "regressions": 0
+  },
+  "clock_qos_publisher": {
+    "node": "ros_gz_bridge",
+    "type": "rosgraph_msgs/msg/Clock",
+    "guid": "010fcb074200c5730000000000001603",
+    "reliability": "RELIABLE",
+    "durability": "VOLATILE",
+    "depth": 0,
+    "history": "UNKNOWN"
+  },
+  "clock_qos_subscriber_reliability": [
+    "BEST_EFFORT"
+  ],
+  "rcc_odom_scan_tf_during_route": {
+    "available": 182
+  },
+  "rcc_odom_and_map_tf_after_route": {
+    "odom->base_scan/available": 32,
+    "map->base_scan/available": 32
+  },
+  "matched_nonzero_application_commands": 514,
+  "parked_odom_count_last_2_wall_s": 46,
+  "parked_net_displacement_m": 0.0,
+  "pcap_audit_window": {
+    "beijing_start": "2026-11-26T17:31:57.024+08:00",
+    "beijing_end": "2026-11-26T17:32:25.367+08:00",
+    "wall_duration_s": 28.343193387
+  },
+  "three_point_samples": {
+    "scan": 113,
+    "odom": 566,
+    "odom_tf": 566,
+    "remote_velocity": 571,
+    "clock": 11312
+  },
+  "three_point_nonzero_velocity_samples": 514,
+  "images_match_stage2": {
+    "/simulation": "sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826",
+    "/ue_turtlebot": "sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec",
+    "/rcc": "sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b",
+    "/oai-gNB1": "sha256:60e51408c1356d7dce3d85633451160276c521eb51044b8006f7f5769263ad4d",
+    "/oai-upf": "sha256:43dd54c6d7dbc52ad318fe93813908115e651bf400b81181f7a36a4ffae2494f",
+    "/discovery-server": "sha256:bdc16eb3380c9664f6843249a8f5e0d9219c2818518a66798f9ecfc3f2549a07"
+  }
+}

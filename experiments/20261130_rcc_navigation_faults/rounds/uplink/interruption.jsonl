@@ -1,0 +1,5 @@
+{"event": "rule_start", "mono_ns": 954900643958, "wall_ns": 1796022862877121357, "chain": "OUTPUT", "spec": ["-o", "oaitun_ue1", "-s", "10.0.0.2/32", "-d", "192.168.70.151/32", "-p", "udp", "--sport", "41046", "-m", "comment", "--comment", "robosim-stage4-up-89eb0fa3", "-j", "DROP"]}
+{"event": "fault_on", "mono_ns": 954906879672, "wall_ns": 1796022862883353845}
+{"event": "fault_counter", "mono_ns": 960915782945, "wall_ns": 1796022868892256537, "rule": "52168  6793744 DROP       udp  --  *      oaitun_ue1  10.0.0.2             192.168.70.151       udp spt:41046 /* robosim-stage4-up-89eb0fa3 */"}
+{"event": "restore_start", "mono_ns": 960915850603, "wall_ns": 1796022868892323534}
+{"event": "fault_off", "mono_ns": 960939910911, "wall_ns": 1796022868916385285, "present": false}

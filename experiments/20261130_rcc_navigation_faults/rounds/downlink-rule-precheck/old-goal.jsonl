@@ -1,0 +1,3 @@
+{"event": "goal_send", "mono_ns": 1101183760366, "wall_ns": 1796023009160240912, "target": [1.2, 0.0, 0.0]}
+{"event": "goal_ack", "mono_ns": 1101656903399, "wall_ns": 1796023009633376701, "uuid": "ba6995f809994a14addaecf8f8b24198", "accepted": true}
+{"event": "goal_result", "mono_ns": 1110033376386, "wall_ns": 1796023018009850630, "uuid": "ba6995f809994a14addaecf8f8b24198", "status": 4}

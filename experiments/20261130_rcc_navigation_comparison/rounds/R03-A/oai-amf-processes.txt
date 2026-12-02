@@ -1,0 +1,2 @@
+PID                 COMMAND
+136839              /openair-amf/bin/oai_amf -c /openair-amf/etc/config.yaml -o

@@ -1,0 +1,5 @@
+PID                 COMMAND             COMMAND
+28361               robot_state_pub     /opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_aq7cesn7
+28362               ruby                ign gazebo -r -v 3 /app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/worlds/world_only_oai.sdf
+28440               ruby                ign gazebo server
+28441               ruby                ign gazebo gui

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 335, in <module>
+    main()
+    ~~~~^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 331, in main
+    collection(options, directory)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 223, in collection
+    containers = json.loads(prepare(options, directory))
+                            ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 106, in prepare
+    (directory / 'rcc-ready.log').write_text(wait_for(ready, 'RCC navigation startup', 140, interval=1.0))
+                                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/evidence_tools/collect_round.py", line 63, in wait_for
+    raise RuntimeError(f'Timed out waiting for {label}')
+RuntimeError: Timed out waiting for RCC navigation startup

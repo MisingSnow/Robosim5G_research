@@ -1,0 +1,164 @@
+[
+  {
+    "case": "ue-default-nav",
+    "required": [
+      "amcl",
+      "controller_server",
+      "map_server"
+    ],
+    "unexpected": [
+      "slam_toolbox",
+      "ue_navigation_gate"
+    ],
+    "rviz_stubbed": false,
+    "container": "3a75c9c31ddb4d556da02552f884af4424598efde3ee2413fdf36610e57d5448",
+    "present": [
+      "amcl",
+      "behavior_server",
+      "bt_navigator",
+      "bt_navigator_navigate_through_poses_rclcpp_node",
+      "bt_navigator_navigate_to_pose_rclcpp_node",
+      "controller_server",
+      "global_costmap",
+      "launch_ros_7",
+      "lifecycle_manager_localization",
+      "lifecycle_manager_navigation",
+      "local_costmap",
+      "map_server",
+      "nav2_container",
+      "nav_compatibility_graph",
+      "planner_server",
+      "smoother_server",
+      "transform_listener_impl_7058740017c0",
+      "transform_listener_impl_70587c0017c0",
+      "transform_listener_impl_7058800017f0",
+      "transform_listener_impl_705894001820",
+      "transform_listener_impl_7058b0001e00",
+      "velocity_smoother",
+      "waypoint_follower"
+    ],
+    "passed": true
+  },
+  {
+    "case": "ue-local-slam",
+    "required": [
+      "mapping_drive_watchdog",
+      "pointcloud_to_laserscan",
+      "slam_toolbox"
+    ],
+    "unexpected": [
+      "amcl",
+      "map_server",
+      "ue_navigation_gate"
+    ],
+    "rviz_stubbed": false,
+    "container": "651d8b528b7f1e47e5f9f1483f826e198cd404ddb9f3e6f5ab17ff28f1da7c40",
+    "present": [
+      "mapping_drive_watchdog",
+      "nav_compatibility_graph",
+      "pointcloud_to_laserscan",
+      "slam_toolbox",
+      "transform_listener_impl_5ad79f97b3b0",
+      "transform_listener_impl_650d5dad81f0"
+    ],
+    "passed": true
+  },
+  {
+    "case": "rcc-for-ue-slam",
+    "required": [
+      "nav_compatibility_graph"
+    ],
+    "unexpected": [
+      "map_server",
+      "rcc_navigation_gate",
+      "slam_toolbox"
+    ],
+    "rviz_stubbed": true,
+    "container": "ca008bba5f31d53c241e66c23b4f51a97d765081d7427879041b59b72f74cfca",
+    "present": [
+      "nav_compatibility_graph"
+    ],
+    "passed": true
+  },
+  {
+    "case": "ue-for-rcc-slam",
+    "required": [
+      "mapping_drive_watchdog",
+      "pointcloud_to_laserscan"
+    ],
+    "unexpected": [
+      "amcl",
+      "map_server",
+      "slam_toolbox",
+      "ue_navigation_gate"
+    ],
+    "rviz_stubbed": false,
+    "container": "8546a63ac9e256b9d94528dfd9d2c611ec753e8ce2dccb847338229d7231bef1",
+    "present": [
+      "mapping_drive_watchdog",
+      "nav_compatibility_graph",
+      "pointcloud_to_laserscan",
+      "transform_listener_impl_5b3e33094750"
+    ],
+    "passed": true
+  },
+  {
+    "case": "rcc-slam",
+    "required": [
+      "slam_toolbox"
+    ],
+    "unexpected": [
+      "amcl",
+      "map_server",
+      "rcc_navigation_gate"
+    ],
+    "rviz_stubbed": true,
+    "container": "a1236891ffe1756e0467210092049bbede04f06b7a598c7ffd656c51351364ab",
+    "present": [
+      "nav_compatibility_graph",
+      "slam_toolbox",
+      "transform_listener_impl_56c5349b9370"
+    ],
+    "passed": true
+  },
+  {
+    "case": "rcc-saved-map",
+    "required": [
+      "amcl",
+      "controller_server",
+      "map_server",
+      "rcc_navigation_gate"
+    ],
+    "unexpected": [
+      "slam_toolbox"
+    ],
+    "rviz_stubbed": true,
+    "container": "a6ae8f1c455bdcd8d2faada8f43334320c39b49f030217a9b2075ae5a3d3f503",
+    "present": [
+      "amcl",
+      "behavior_server",
+      "bt_navigator",
+      "bt_navigator_navigate_through_poses_rclcpp_node",
+      "bt_navigator_navigate_to_pose_rclcpp_node",
+      "controller_server",
+      "global_costmap",
+      "lifecycle_manager_localization",
+      "lifecycle_manager_navigation",
+      "local_costmap",
+      "map_server",
+      "nav_compatibility_graph",
+      "planner_server",
+      "rcc_navigation_gate",
+      "smoother_server",
+      "transform_listener_impl_55ab55697a80",
+      "transform_listener_impl_560bcbe379e0",
+      "transform_listener_impl_5e1aa3c80100",
+      "transform_listener_impl_5fff08bf0650",
+      "transform_listener_impl_604c7137cfe0",
+      "velocity_smoother",
+      "waypoint_follower"
+    ],
+    "map_parameter": "String value is: /maps/rcc_offload_check_20261124.yaml",
+    "passed": true
+  }
+]

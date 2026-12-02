@@ -1,0 +1,40 @@
+R01-A starting
+R01-A collector exit 0
+R01-A scorer exit 0
+R01-A accepted (succeeded)
+R01-B starting
+R01-B collector exit 0
+R01-B scorer exit 0
+R01-B accepted (succeeded)
+R01-C starting
+R01-C collector exit 0
+R01-C scorer exit 0
+R01-C accepted (succeeded)
+R02-B starting
+R02-B collector exit 0
+R02-B scorer exit 0
+R02-B accepted (succeeded)
+R02-C starting
+R02-C collector exit 1
+R02-C-retry1 starting
+R02-C-retry1 collector exit 1
+R02-C-retry2 starting
+R02-C-retry2 collector exit 0
+R02-C-retry2 scorer exit 0
+R02-C-retry2 accepted (succeeded)
+R02-A starting
+R02-A collector exit 0
+R02-A scorer exit 0
+R02-A accepted (succeeded)
+R03-C starting
+R03-C collector exit 0
+R03-C scorer exit 0
+R03-C accepted (succeeded)
+R03-A starting
+R03-A collector exit 0
+R03-A scorer exit 0
+R03-A accepted (succeeded)
+R03-B starting
+R03-B collector exit 0
+R03-B scorer exit 0
+R03-B accepted (succeeded)

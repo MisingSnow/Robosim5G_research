@@ -1,0 +1,311 @@
+{
+  "passed": true,
+  "method": "Synthetic executing UUID and recorded UE Twist output. No Gazebo, only loopback ROS nodes.",
+  "docker_network": "none",
+  "ros_domain_id": "219",
+  "ros_localhost_only": "1",
+  "image_id": "sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec",
+  "installed_gate": "/app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive",
+  "installed_gate_sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b",
+  "goal_id": "9792475c168e48e9a6ed08b8ef07c1ac",
+  "goal_status": 2,
+  "active_status_wall_ns": 1796022724489390112,
+  "preceding_valid_stamp_for_rejections_ns": 1796022725674086012,
+  "input_topic_subscribers": 2,
+  "phases": [
+    {
+      "phase": "initial_fresh",
+      "test_input": {
+        "sent_at_mono_ns": 816634961097,
+        "sent_at_wall_ns": 1796022724611434018,
+        "header_wall_ns": 1796022724611301268,
+        "value": [
+          0.11,
+          -0.04
+        ],
+        "age_at_send_s": 0.00013275
+      },
+      "observed_input": [
+        {
+          "seen_at_mono_ns": 816637689082,
+          "header_wall_ns": 1796022724611301268,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        }
+      ],
+      "expected_output": [
+        0.11,
+        -0.04
+      ],
+      "observed_output": [
+        {
+          "mono_ns": 816679918283,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 816729891399,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "phase": "expired",
+      "test_input": {
+        "sent_at_mono_ns": 817799603097,
+        "sent_at_wall_ns": 1796022725776076128,
+        "header_wall_ns": 1796022724775895778,
+        "value": [
+          0.23,
+          0.25
+        ],
+        "age_at_send_s": 1.00018035
+      },
+      "observed_input": [
+        {
+          "seen_at_mono_ns": 817800520126,
+          "header_wall_ns": 1796022724775895778,
+          "value": [
+            0.23,
+            0.25
+          ]
+        }
+      ],
+      "expected_output": [
+        0.11,
+        -0.04
+      ],
+      "observed_output": [
+        {
+          "mono_ns": 817830401711,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 817881089627,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 817931937116,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "phase": "equal_stamp",
+      "test_input": {
+        "sent_at_mono_ns": 817942781767,
+        "sent_at_wall_ns": 1796022725919258245,
+        "header_wall_ns": 1796022725674086012,
+        "value": [
+          0.27,
+          0.22
+        ],
+        "age_at_send_s": 0.245172233
+      },
+      "observed_input": [
+        {
+          "seen_at_mono_ns": 817944410437,
+          "header_wall_ns": 1796022725674086012,
+          "value": [
+            0.27,
+            0.22
+          ]
+        }
+      ],
+      "expected_output": [
+        0.11,
+        -0.04
+      ],
+      "observed_output": [
+        {
+          "mono_ns": 817980841957,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 818030374228,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 818081805201,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "phase": "decreasing_stamp",
+      "test_input": {
+        "sent_at_mono_ns": 818083815044,
+        "sent_at_wall_ns": 1796022726060289297,
+        "header_wall_ns": 1796022725673086012,
+        "value": [
+          0.33,
+          0.37
+        ],
+        "age_at_send_s": 0.387203285
+      },
+      "observed_input": [
+        {
+          "seen_at_mono_ns": 818085290072,
+          "header_wall_ns": 1796022725673086012,
+          "value": [
+            0.33,
+            0.37
+          ]
+        }
+      ],
+      "expected_output": [
+        0.11,
+        -0.04
+      ],
+      "observed_output": [
+        {
+          "mono_ns": 818130327546,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        },
+        {
+          "mono_ns": 818181314367,
+          "value": [
+            0.11,
+            -0.04
+          ]
+        }
+      ],
+      "passed": true
+    },
+    {
+      "phase": "subsequent_fresh",
+      "test_input": {
+        "sent_at_mono_ns": 818225285900,
+        "sent_at_wall_ns": 1796022726201759141,
+        "header_wall_ns": 1796022726201514718,
+        "value": [
+          0.18,
+          0.08
+        ],
+        "age_at_send_s": 0.000244423
+      },
+      "observed_input": [
+        {
+          "seen_at_mono_ns": 818226476448,
+          "header_wall_ns": 1796022726201514718,
+          "value": [
+            0.18,
+            0.08
+          ]
+        }
+      ],
+      "expected_output": [
+        0.18,
+        0.08
+      ],
+      "observed_output": [
+        {
+          "mono_ns": 818231160904,
+          "value": [
+            0.18,
+            0.08
+          ]
+        },
+        {
+          "mono_ns": 818280663089,
+          "value": [
+            0.18,
+            0.08
+          ]
+        },
+        {
+          "mono_ns": 818330149443,
+          "value": [
+            0.18,
+            0.08
+          ]
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "closeout": {
+    "synthetic_status": 5,
+    "sent_at_mono_ns": 818366514206,
+    "observed_zero": [
+      {
+        "mono_ns": 818369781754,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mono_ns": 818381037426,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mono_ns": 818433496649,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mono_ns": 818485296402,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mono_ns": 818529781499,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "mono_ns": 818580313787,
+        "value": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "gate_exit": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

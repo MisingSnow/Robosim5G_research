@@ -1,0 +1,4 @@
+PID                 COMMAND
+112038              tail -f /dev/null
+112120              /usr/bin/python3 /opt/ros/humble/bin/ros2 launch rviz_launch rviz_launch.launch.py
+112196              /opt/ros/humble/lib/rviz2/rviz2 -d /app/rviz_rcc/install/rviz_launch/share/rviz_launch/rviz/agv_navigation.rviz --ros-args -r __node:=rviz2 --params-file /tmp/launch_params_z9627y7z

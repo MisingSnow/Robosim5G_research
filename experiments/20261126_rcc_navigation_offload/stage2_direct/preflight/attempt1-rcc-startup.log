@@ -1,0 +1,55 @@
+2026-11-26T03:30:33.387229524Z Starting bounded readiness check (120s plus one probe)...
+2026-11-26T03:30:33.585390825Z [INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-03-30-33-584286-98dc5638fcdc-23
+2026-11-26T03:30:33.585412105Z [INFO] [launch]: Default logging verbosity is set to INFO
+2026-11-26T03:30:34.155892380Z [INFO] [component_container_isolated-1]: process started with pid [51]
+2026-11-26T03:30:34.155958073Z [INFO] [navigation_drive-2]: process started with pid [53]
+2026-11-26T03:30:34.156027184Z [INFO] [rviz2-3]: process started with pid [55]
+2026-11-26T03:30:34.189057418Z [rviz2-3] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+2026-11-26T03:30:34.333464822Z [rviz2-3] [INFO] [1795663834.333039430] [rviz2]: Stereo is NOT SUPPORTED
+2026-11-26T03:30:34.333878482Z [rviz2-3] [INFO] [1795663834.333656543] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+2026-11-26T03:30:34.388595434Z [rviz2-3] [INFO] [1795663834.387730063] [rviz2]: Stereo is NOT SUPPORTED
+2026-11-26T03:30:41.384979408Z [rviz2-3] [INFO] [1795663841.384122472] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 1.500 for reason 'discarding message because the queue is full'
+2026-11-26T03:30:43.666727500Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:30:44.480308183Z [rviz2-3] [INFO] [1795663844.479471105] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 4.100 for reason 'discarding message because the queue is full'
+2026-11-26T03:30:48.329490882Z [rviz2-3] [INFO] [1795663848.328750677] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 6.700 for reason 'discarding message because the queue is full'
+2026-11-26T03:30:52.176561840Z [rviz2-3] [INFO] [1795663852.174846246] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 9.200 for reason 'discarding message because the queue is full'
+2026-11-26T03:30:55.930764055Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:30:56.164925108Z [rviz2-3] [INFO] [1795663856.163750664] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 11.800 for reason 'discarding message because the queue is full'
+2026-11-26T03:30:59.942498807Z [rviz2-3] [INFO] [1795663859.940942724] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 14.300 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:03.861066925Z [rviz2-3] [INFO] [1795663863.859812560] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 16.900 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:07.612522932Z [rviz2-3] [INFO] [1795663867.611843721] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 19.400 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:08.424170089Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:31:11.495197356Z [rviz2-3] [INFO] [1795663871.493940236] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 21.900 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:15.491290468Z [rviz2-3] [INFO] [1795663875.490378529] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 24.400 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:19.306719319Z [rviz2-3] [INFO] [1795663879.304503641] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 27.000 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:20.894524402Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:31:23.003429318Z [rviz2-3] [INFO] [1795663883.002404887] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 29.500 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:26.755183057Z [rviz2-3] [INFO] [1795663886.754365625] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 32.100 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:30.420442119Z [rviz2-3] [INFO] [1795663890.419193124] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 34.600 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:33.364912248Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:31:34.117945344Z [rviz2-3] [INFO] [1795663894.115892394] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 37.100 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:37.973932202Z [rviz2-3] [INFO] [1795663897.973084494] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 39.700 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:41.704792549Z [rviz2-3] [INFO] [1795663901.701060041] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 42.200 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:45.568342035Z [rviz2-3] [INFO] [1795663905.567411621] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 44.700 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:45.639597188Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:31:49.278129631Z [rviz2-3] [INFO] [1795663909.276135271] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 47.200 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:53.038478695Z [rviz2-3] [INFO] [1795663913.037009926] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 49.800 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:56.708013138Z [rviz2-3] [INFO] [1795663916.706991722] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 52.300 for reason 'discarding message because the queue is full'
+2026-11-26T03:31:57.942794025Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:32:00.712321529Z [rviz2-3] [INFO] [1795663920.711165690] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 54.800 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:04.572169827Z [rviz2-3] [INFO] [1795663924.571476630] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 57.400 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:08.350712593Z [rviz2-3] [INFO] [1795663928.349986975] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 59.900 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:10.433340247Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:32:12.024452786Z [rviz2-3] [INFO] [1795663932.023558149] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 62.400 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:15.897365866Z [rviz2-3] [INFO] [1795663935.896643494] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 64.900 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:19.500254517Z [rviz2-3] [INFO] [1795663939.497475968] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 67.400 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:22.754663359Z Waiting for Nav2 Lifecycle Manager...
+2026-11-26T03:32:23.271846939Z [rviz2-3] [INFO] [1795663943.269516325] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 70.000 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:26.996548784Z [rviz2-3] [INFO] [1795663946.995802066] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 72.500 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:30.746472722Z [rviz2-3] [INFO] [1795663950.745433914] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 75.100 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:34.528028649Z [rviz2-3] [INFO] [1795663954.526103379] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 77.700 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:35.026516350Z [WARN] Application readiness timeout. RViz remains open for diagnostics.
+2026-11-26T03:32:38.266596837Z [rviz2-3] [INFO] [1795663958.265911976] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 80.200 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:41.930653243Z [rviz2-3] [INFO] [1795663961.929896967] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 82.700 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:45.929507010Z [rviz2-3] [INFO] [1795663965.928884566] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 85.300 for reason 'discarding message because the queue is full'
+2026-11-26T03:32:49.702160492Z [rviz2-3] [INFO] [1795663969.701146821] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 87.900 for reason 'discarding message because the queue is full'

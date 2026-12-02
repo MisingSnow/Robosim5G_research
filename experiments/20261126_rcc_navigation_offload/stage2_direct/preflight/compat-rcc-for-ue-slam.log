@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-26-09-06-29-809590-ca008bba5f31-7
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rviz2-1]: process started with pid [47]
+[rviz2-1] RViz launch was selected; GUI is stubbed only in this isolated test.

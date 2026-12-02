@@ -1,0 +1,512 @@
+{
+  "recorded_local": "2026-12-01T19:01:44+08:00",
+  "inspection_scope": "Git, file contents and checksums, Docker metadata and selected files copied to stdout from exited containers.",
+  "repository": {
+    "branch": "main",
+    "head": "a0f9211191494571257c72496613cbd3dbb4201c",
+    "head_tree": "8d14c53c122708034be3c9ee8aedece9fa6a6581",
+    "local_research_main": "8e1dcb458cfc66387589e08e9d021d7a373cf334",
+    "pre_archive_status": [
+      "## main...research/main [领先 1]",
+      " M demo_containerized/check_runtime.sh",
+      " M demo_containerized/images/rcc/Dockerfile",
+      " M demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt",
+      " M demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py",
+      " M demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml",
+      " M demo_containerized/images/rcc/wait_for_nav_stack.sh",
+      " M demo_containerized/images/simulation/images/ue_amr/Dockerfile",
+      " M demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt",
+      " M demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py",
+      " M demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml",
+      " M demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt",
+      " M demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py",
+      " M demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml",
+      " M demo_containerized/launch.sh",
+      " M demo_containerized/mapping.sh",
+      " M demo_containerized/oai/docker-compose-ue.yml",
+      " M docs/RoboSim5G_Agent协作与组会汇报工作流.md",
+      " M docs/RoboSim5G_日常使用速查.md",
+      " M docs/RoboSim5G_激光建图应用_使用与通信链路.md",
+      " M tools/agv/rebuild_cached_images.py",
+      "?? demo_containerized/images/rcc/dds_navigation.xml",
+      "?? demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+      "?? demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+      "?? docs/RoboSim5G_双车独立导航_任务工作流.md",
+      "?? docs/RoboSim5G_导航控制迁移至RCC_任务工作流.md",
+      "?? experiments/20261126_rcc_navigation_offload/",
+      "?? experiments/20261130_rcc_navigation_comparison/",
+      "?? experiments/20261130_rcc_navigation_faults/"
+    ],
+    "source_patch": {
+      "path": "single-car-source.patch",
+      "sha256": "f312ea353f298e41354f809afb981e5255cedebb7c04001b327e34118043a6ab",
+      "applies_to": "a0f9211191494571257c72496613cbd3dbb4201c",
+      "verified_by": "Applied in a temporary directory to changed tracked files extracted from HEAD. Each resulting file was byte-checked by SHA-256 against the working tree."
+    },
+    "changed_sources": [
+      {
+        "path": "demo_containerized/check_runtime.sh",
+        "state": "tracked_modified",
+        "sha256": "a3735bb1399477d7cb644d7ce078482bb77df82db93ee400bd48761f9edcd6b5"
+      },
+      {
+        "path": "demo_containerized/images/rcc/Dockerfile",
+        "state": "tracked_modified",
+        "sha256": "928e18e7f04028119c05499a200ed53bf9d80aad1f8705ad6826eb2849314fc6"
+      },
+      {
+        "path": "demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/CMakeLists.txt",
+        "state": "tracked_modified",
+        "sha256": "a6db5f0b1c72a8119b21219ed33e8994bf0048d6e76309da60b4ec9e243ce97e"
+      },
+      {
+        "path": "demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/launch/rviz_launch.launch.py",
+        "state": "tracked_modified",
+        "sha256": "1ef80d17553e267d8b4ecfc928bcc84b227a741b525b25afc7a3d7f993adea48"
+      },
+      {
+        "path": "demo_containerized/images/rcc/rviz_rcc/src/rviz_launch/package.xml",
+        "state": "tracked_modified",
+        "sha256": "14651f70bb9469a092e0d8060a939cd757910771e48094e375be0ec954d169d1"
+      },
+      {
+        "path": "demo_containerized/images/rcc/wait_for_nav_stack.sh",
+        "state": "tracked_modified",
+        "sha256": "9c803f48c6910a9fffeb844144bad45d55f6c57d4387203ea502128d3449c101"
+      },
+      {
+        "path": "demo_containerized/images/simulation/images/ue_amr/Dockerfile",
+        "state": "tracked_modified",
+        "sha256": "7e0216db971f84b7687ee71861c7d42a9238b3acf85288cd94e656eac5f36dfd"
+      },
+      {
+        "path": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/CMakeLists.txt",
+        "state": "tracked_modified",
+        "sha256": "03e6081fb4484a5a3b70ab83eb36afe6748b0ec16b97036ae98b9ce8d001d583"
+      },
+      {
+        "path": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py",
+        "state": "tracked_modified",
+        "sha256": "31f1c79cffedd149b11cf7da82f261d369acf7e5244557b6eba30cfb07820412"
+      },
+      {
+        "path": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/package.xml",
+        "state": "tracked_modified",
+        "sha256": "ba4873deb879a90f53df02ea3a4b60303132e48659be00d47a6ac6f429c2968d"
+      },
+      {
+        "path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/CMakeLists.txt",
+        "state": "tracked_modified",
+        "sha256": "03e6081fb4484a5a3b70ab83eb36afe6748b0ec16b97036ae98b9ce8d001d583"
+      },
+      {
+        "path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py",
+        "state": "tracked_modified",
+        "sha256": "31f1c79cffedd149b11cf7da82f261d369acf7e5244557b6eba30cfb07820412"
+      },
+      {
+        "path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/package.xml",
+        "state": "tracked_modified",
+        "sha256": "ba4873deb879a90f53df02ea3a4b60303132e48659be00d47a6ac6f429c2968d"
+      },
+      {
+        "path": "demo_containerized/launch.sh",
+        "state": "tracked_modified",
+        "sha256": "d494564f30bb4abed183d29ddc8a740bb3d0a9f6312e8374a7206bae25a6f66e"
+      },
+      {
+        "path": "demo_containerized/mapping.sh",
+        "state": "tracked_modified",
+        "sha256": "ee5a9dee37d398e500777b3a7158dfb423e0e528901f4c33fb38c00af18f36b1"
+      },
+      {
+        "path": "demo_containerized/oai/docker-compose-ue.yml",
+        "state": "tracked_modified",
+        "sha256": "6f10a72435c60e8cf84e5f40c308a06860ecdff81ce7aec2e52b50eed3b9fbf5"
+      },
+      {
+        "path": "tools/agv/rebuild_cached_images.py",
+        "state": "tracked_modified",
+        "sha256": "35095db206e7e76dbd8039a94b3d71d17c7492a09c1c77e43174c4170bd28ae9"
+      },
+      {
+        "path": "demo_containerized/images/rcc/dds_navigation.xml",
+        "state": "untracked",
+        "sha256": "f24637653b4ec4a55e0902b882d5bca1f0dd410b35ec432a4e43723be9485b78"
+      },
+      {
+        "path": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+        "state": "untracked",
+        "sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b"
+      },
+      {
+        "path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+        "state": "untracked",
+        "sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b"
+      }
+    ]
+  },
+  "formal_reference_files": [
+    "experiments/20261130_rcc_navigation_comparison/preflight/expected-runtime.sha256",
+    "experiments/20261130_rcc_navigation_faults/preflight/image-ids.txt"
+  ],
+  "asset_checks": [
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/maps/map.yaml",
+      "sha256": "a73d9351e9a5f5e6f95e8d37a90279b2014e3106fe0f3edcfef7afdad4ca9bbc",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/maps/map.yaml",
+      "matching_installed_paths": {
+        "ue_turtlebot": "/app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map.yaml",
+        "rcc": "/app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map.yaml"
+      },
+      "matches_formal_reference": true
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/maps/map_rotated.png",
+      "sha256": "73fe0596f70e5984145284cbe48ff7ab9d8af95c44a6676ff88e77344f8dc574",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/maps/map_rotated.png",
+      "matching_installed_paths": {
+        "ue_turtlebot": "/app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/maps/map_rotated.png",
+        "rcc": "/app/rviz_rcc/install/rviz_launch/share/rviz_launch/maps/map_rotated.png"
+      },
+      "matches_formal_reference": true
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/params/agv.yaml",
+      "sha256": "f721a50a2ff410b7c29f3b1caab25210876901fb7a4a280fd2c7ad251a02ad92",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/params/agv.yaml",
+      "matching_installed_paths": {
+        "ue_turtlebot": "/app/robot_logic/install/ign_turtlebot/share/ign_turtlebot/params/agv.yaml",
+        "rcc": "/app/rviz_rcc/install/rviz_launch/share/rviz_launch/params/agv.yaml"
+      },
+      "matches_formal_reference": true
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/worlds/world_only_oai.sdf",
+      "sha256": "3ea0193908fa2d309a90f401f47b831a899725100e659da3c3fcb8083abfb7e9",
+      "matching_installed_paths": {
+        "simulation": "/app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/worlds/world_only_oai.sdf"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/worlds/no_roof_small_warehouse.sdf",
+      "sha256": "c5de9c337baba58225665ac42862ab9fc44e146a9d556f53f558904f09f6c525",
+      "matching_installed_paths": {
+        "simulation": "/app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/worlds/no_roof_small_warehouse.sdf"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/models/agv/model.sdf",
+      "sha256": "81c4fe4ef39c9b3c91405be8d4a51a7b2912f6b7657f18310b51ebb97b0c3967",
+      "matching_installed_paths": {
+        "simulation": "/app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/models/agv/model.sdf"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/launch/gazebo_launch.launch.py",
+      "sha256": "806d558d15b517f4fe178fa674168951c527751e9959d08714e2b3cefefdd2d3",
+      "matching_installed_paths": {
+        "simulation": "/app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/launch/gazebo_launch.launch.py"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/gazebo_launch/src/ign_turtlebot/phine_plugins/libUE_plugin.so",
+      "sha256": "72d2f44615fe497b2cfdda4fed0d785bf756d25ab91c6249bf64cd2313b82713",
+      "matching_installed_paths": {
+        "simulation": "/app/gazebo_launch/install/ign_turtlebot/share/ign_turtlebot/phine_plugins/libUE_plugin.so"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+      "sha256": "dc7207df2dc69c2ff48aa8abd7163c71dbfaf1f92fd29dff238bf79489f3781b",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/scripts/navigation_drive.py",
+      "matching_installed_paths": {
+        "ue_turtlebot": "/app/robot_logic/install/ign_turtlebot/lib/ign_turtlebot/navigation_drive",
+        "rcc": "/app/rviz_rcc/install/rviz_launch/lib/rviz_launch/navigation_drive"
+      }
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/ros_gz_bridge.launch.py",
+      "sha256": "7962ab5aefd7310681d0516b48aa3c82e63a009fa787bbe20c40a51d62c9ccc9",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/ros_gz_bridge.launch.py"
+    },
+    {
+      "source_path": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py",
+      "sha256": "31f1c79cffedd149b11cf7da82f261d369acf7e5244557b6eba30cfb07820412",
+      "matching_source_copy": "demo_containerized/images/simulation/images/ue_amr/nav_stack/src/ign_turtlebot/launch/nav_stack.launch.py"
+    }
+  ],
+  "offline_route_screen": {
+    "source_map_yaml": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/maps/map.yaml",
+    "source_raster": "demo_containerized/images/simulation/nav_stack/src/ign_turtlebot/maps/map_rotated.png",
+    "historical_occupancy_grid": "experiments/20261126_rcc_navigation_offload/stage3_5g/preflight/plan/map.json.gz",
+    "matching_cells": 120978,
+    "raster_dimensions_px": [
+      286,
+      423
+    ],
+    "resolution_m_per_cell": 0.05,
+    "origin_map_x_y_yaw": [
+      -7.0,
+      -10.5,
+      0.0
+    ],
+    "free_cells": 93698,
+    "occupied_cells": 3673,
+    "unknown_cells": 23607,
+    "footprint_circumradius_m": 0.501435,
+    "centerline_separation_m": 3.5,
+    "nominal_between_footprints_clearance_m": 2.49713,
+    "method": "Decode RGB, apply trinary map YAML thresholds, flip image rows, and compare with archived OccupancyGrid. Find exact minimum distance from each axis-aligned nominal segment to every occupied or unknown cell square, then subtract footprint circumradius.",
+    "routes": [
+      {
+        "vehicle": "A",
+        "candidate_gazebo_world_x_y_z_yaw": [
+          0.0,
+          0.0,
+          0.01,
+          0.0
+        ],
+        "candidate_amcl_initial_map_x_y_yaw": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "goals_map_x_y_yaw": [
+          [
+            1.2,
+            0.0,
+            0.0
+          ],
+          [
+            1.2,
+            0.8,
+            1.5707963267948966
+          ]
+        ],
+        "segment_centerline_min_to_occupied_or_unknown_m": [
+          1.360147,
+          1.35
+        ],
+        "conservative_swept_footprint_clearance_m": 0.848565,
+        "status": "historical single-car route; double-car run pending"
+      },
+      {
+        "vehicle": "B",
+        "candidate_gazebo_world_x_y_z_yaw": [
+          0.0,
+          -3.5,
+          0.01,
+          0.0
+        ],
+        "candidate_amcl_initial_map_x_y_yaw": [
+          0.0,
+          -3.5,
+          0.0
+        ],
+        "goals_map_x_y_yaw": [
+          [
+            1.2,
+            -3.5,
+            0.0
+          ],
+          [
+            1.2,
+            -4.3,
+            -1.5707963267948966
+          ]
+        ],
+        "segment_centerline_min_to_occupied_or_unknown_m": [
+          1.4,
+          1.4
+        ],
+        "conservative_swept_footprint_clearance_m": 0.898565,
+        "status": "offline candidate; Gazebo spawn and Nav2 run pending"
+      }
+    ]
+  },
+  "docker": {
+    "running_containers": [],
+    "baseline_containers": [
+      {
+        "container": "simulation",
+        "tag": "simulation",
+        "container_image_id": "sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826",
+        "local_tag_image_id": "sha256:8eab3bebf11e95a20d1f46f1671397de4ab88a30a8c5810193bcd9617c041826",
+        "status": "exited",
+        "exit_code": 137,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:50.330157837Z",
+        "saved_container_env": {
+          "ROBOT_APP": "navigation",
+          "ROBOT_MODEL": "agv",
+          "MAP_FILE": "",
+          "NAV_LINK": "direct",
+          "ROS_DOMAIN_ID": "10",
+          "CORE_NETWORK": "oai",
+          "NAV_LOCATION": "rcc"
+        }
+      },
+      {
+        "container": "ue_turtlebot",
+        "tag": "ue_amr",
+        "container_image_id": "sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec",
+        "local_tag_image_id": "sha256:f019458a9b6d0003c7ed99de73f82c035299abe2bac8b95f36c6f6407866c9ec",
+        "status": "exited",
+        "exit_code": 137,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:50.482546771Z",
+        "nav_location_selector": "1",
+        "slam_location_selector": "1",
+        "saved_container_env": {
+          "ROBOT_APP": "navigation",
+          "ROBOT_MODEL": "agv",
+          "NAV_LOCATION": "rcc",
+          "ROS_DOMAIN_ID": "10",
+          "NAV_LINK": "direct",
+          "MAP_FILE": ""
+        }
+      },
+      {
+        "container": "rcc",
+        "tag": "rcc",
+        "container_image_id": "sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b",
+        "local_tag_image_id": "sha256:fb6bdd070785dbaa2dd986d1a68817b078db3cb40c0671922041c2ed111ccf5b",
+        "status": "exited",
+        "exit_code": 137,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:50.391342573Z",
+        "nav_location_selector": "1",
+        "slam_location_selector": "1",
+        "saved_container_env": {
+          "NAV_LINK": "direct",
+          "NAV_LOCATION": "rcc",
+          "MAP_FILE": "",
+          "ROS_DOMAIN_ID": "10",
+          "ROBOT_MODEL": "agv",
+          "ROBOT_APP": "navigation"
+        }
+      },
+      {
+        "container": "oai-gNB1",
+        "tag": "oaisoftwarealliance/oai-gnb:2026.w04",
+        "container_image_id": "sha256:60e51408c1356d7dce3d85633451160276c521eb51044b8006f7f5769263ad4d",
+        "local_tag_image_id": "sha256:60e51408c1356d7dce3d85633451160276c521eb51044b8006f7f5769263ad4d",
+        "status": "exited",
+        "exit_code": 137,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:50.397020284Z"
+      },
+      {
+        "container": "oai-upf",
+        "tag": "oaisoftwarealliance/oai-upf:develop",
+        "container_image_id": "sha256:43dd54c6d7dbc52ad318fe93813908115e651bf400b81181f7a36a4ffae2494f",
+        "local_tag_image_id": "sha256:43dd54c6d7dbc52ad318fe93813908115e651bf400b81181f7a36a4ffae2494f",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.451535403Z"
+      },
+      {
+        "container": "discovery-server",
+        "tag": "dds_discovery_server",
+        "container_image_id": "sha256:bdc16eb3380c9664f6843249a8f5e0d9219c2818518a66798f9ecfc3f2549a07",
+        "local_tag_image_id": "sha256:bdc16eb3380c9664f6843249a8f5e0d9219c2818518a66798f9ecfc3f2549a07",
+        "status": "exited",
+        "exit_code": 137,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:50.328436029Z"
+      },
+      {
+        "container": "oai-amf",
+        "tag": "oaisoftwarealliance/oai-amf:develop",
+        "container_image_id": "sha256:2048eb10ab133efb6c2a27159b10ecb1f98aba9aca4742b42bf2f564d86ab144",
+        "local_tag_image_id": "sha256:2048eb10ab133efb6c2a27159b10ecb1f98aba9aca4742b42bf2f564d86ab144",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:47.64352456Z"
+      },
+      {
+        "container": "oai-smf",
+        "tag": "oaisoftwarealliance/oai-smf:develop",
+        "container_image_id": "sha256:b4296ece1f39b058f0d4cc2a333257de5334d98d286b26b53999065446a27a35",
+        "local_tag_image_id": "sha256:b4296ece1f39b058f0d4cc2a333257de5334d98d286b26b53999065446a27a35",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.451343411Z"
+      },
+      {
+        "container": "oai-nrf",
+        "tag": "oaisoftwarealliance/oai-nrf:develop",
+        "container_image_id": "sha256:0c7959b5f9682cafe735dd7e5f94736e77490040c7ceb5c0f1249669b787e256",
+        "local_tag_image_id": "sha256:0c7959b5f9682cafe735dd7e5f94736e77490040c7ceb5c0f1249669b787e256",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.321164637Z"
+      },
+      {
+        "container": "oai-udr",
+        "tag": "oaisoftwarealliance/oai-udr:develop",
+        "container_image_id": "sha256:77c352cccd46cb3f959ab4231b95b6dd4617a696e04154a48a8057debfec3327",
+        "local_tag_image_id": "sha256:77c352cccd46cb3f959ab4231b95b6dd4617a696e04154a48a8057debfec3327",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.391572403Z"
+      },
+      {
+        "container": "oai-udm",
+        "tag": "oaisoftwarealliance/oai-udm:develop",
+        "container_image_id": "sha256:755f0a8b5c7fc13207c0b62a82c3437eadf128739ee429037555112698153fcc",
+        "local_tag_image_id": "sha256:755f0a8b5c7fc13207c0b62a82c3437eadf128739ee429037555112698153fcc",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.359278259Z"
+      },
+      {
+        "container": "oai-ausf",
+        "tag": "oaisoftwarealliance/oai-ausf:develop",
+        "container_image_id": "sha256:2beb909bae345e838ca32f6f6a75dc2471f3354a81c85fc982f586e987a19ac2",
+        "local_tag_image_id": "sha256:2beb909bae345e838ca32f6f6a75dc2471f3354a81c85fc982f586e987a19ac2",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.3893234Z"
+      },
+      {
+        "container": "oai-pcf",
+        "tag": "oaisoftwarealliance/oai-pcf:develop",
+        "container_image_id": "sha256:6625e543f49b1eededf7f759b05f54d1a8c75a1d371e4320a9adbc2225d2960e",
+        "local_tag_image_id": "sha256:6625e543f49b1eededf7f759b05f54d1a8c75a1d371e4320a9adbc2225d2960e",
+        "status": "exited",
+        "exit_code": 139,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.496051925Z"
+      },
+      {
+        "container": "oai-ext-dn",
+        "tag": "oaisoftwarealliance/trf-gen-cn5g:latest",
+        "container_image_id": "sha256:de786f8e66280d49b1f8f1da270fb4671f2701198e02487be6a3c155ff464d19",
+        "local_tag_image_id": "sha256:de786f8e66280d49b1f8f1da270fb4671f2701198e02487be6a3c155ff464d19",
+        "status": "exited",
+        "exit_code": 143,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:40.377484075Z"
+      },
+      {
+        "container": "mysql",
+        "tag": "mysql:8.0",
+        "container_image_id": "sha256:6cd09145362dfe6831b14545de3d5fd6cc75c37cfd6ef8561429c1fc73518b39",
+        "local_tag_image_id": "sha256:6cd09145362dfe6831b14545de3d5fd6cc75c37cfd6ef8561429c1fc73518b39",
+        "status": "exited",
+        "exit_code": 0,
+        "oom_killed": false,
+        "finished_at_utc": "2026-12-01T04:00:43.201302884Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+[planner_server-6] [ERROR] [1796094418.481317002] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 19.880000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094418.523434707] [rviz2]: Message Filter dropping message: frame 'odom' at time 24.271 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094419.475452478] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 20.380000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094419.747251855] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 29.500 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094420.418231861] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 20.860000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094420.774418884] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094421.447878118] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 21.380000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094422.032585793] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 31.400 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094422.423431889] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 21.900000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094423.502368061] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 22.420000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094423.954978726] [rviz2]: Message Filter dropping message: frame 'odom' at time 27.177 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094424.465394820] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 22.900000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094424.917479223] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 32.100 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094425.521832168] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 23.380000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094425.955506210] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094426.444145893] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 23.840000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+Localization not settled...
+[planner_server-6] [INFO] [1796094427.144324693] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 33.900 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094427.454039506] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 24.360000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094428.470237363] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 24.840000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094429.523244600] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 25.320000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094429.997683584] [rviz2]: Message Filter dropping message: frame 'odom' at time 29.923 for reason 'discarding message because the queue is full'
+[rviz2-13] [INFO] [1796094430.178540338] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 34.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094430.459472914] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 25.780000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094431.131175634] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094431.460966160] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 26.280000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094432.302370952] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 36.400 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094432.448168016] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 26.760000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094433.447871676] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 27.300000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094434.434638161] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 27.780000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094435.425876932] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 37.200 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094435.495105210] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 28.280000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094435.807588437] [rviz2]: Message Filter dropping message: frame 'odom' at time 32.652 for reason 'discarding message because the queue is full'
+[rviz2-13] [INFO] [1796094436.365306666] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094436.465307196] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 28.740000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094437.421358376] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 38.900 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094437.487585423] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 29.220000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094438.475775142] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 29.720000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+Localization not settled...
+[planner_server-6] [ERROR] [1796094439.529808705] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 30.220000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094440.510683665] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 30.680000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094440.765559365] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 39.800 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094441.485220198] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 31.180000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094441.595237975] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[rviz2-13] [INFO] [1796094441.595455345] [rviz2]: Message Filter dropping message: frame 'odom' at time 35.539 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094442.461220672] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 31.660000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094442.677153036] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 41.500 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094443.457198514] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 32.180000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094444.463100868] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 32.680000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094445.475627318] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 33.180000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094445.774814261] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 42.300 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094446.466808200] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 33.680000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094446.737266126] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[rviz2-13] [INFO] [1796094447.124444053] [rviz2]: Message Filter dropping message: frame 'odom' at time 38.407 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094447.479686895] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 34.160000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094447.961958194] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 44.100 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094448.450094558] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 34.640000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094449.477193677] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 35.140000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094450.535626521] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 35.620000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094450.963157692] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 44.800 for reason 'discarding message because the queue is full'
+Localization not settled...
+[planner_server-6] [ERROR] [1796094451.457825789] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 36.060000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094451.973221598] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094452.455169618] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 36.560000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094452.987045486] [rviz2]: Message Filter dropping message: frame 'odom' at time 41.214 for reason 'discarding message because the queue is full'
+[planner_server-6] [INFO] [1796094453.387865137] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 46.700 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094453.589609810] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 37.060000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094454.483184317] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 37.500000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094455.531055336] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 37.980000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094456.423651938] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 47.400 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094456.471136999] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 38.420000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094457.350213005] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094457.516973430] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 38.920000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094458.488234774] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 39.400000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094458.883521757] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 49.300 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[rviz2-13] [INFO] [1796094458.946055638] [rviz2]: Message Filter dropping message: frame 'odom' at time 44.007 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094459.507585690] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 39.880000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094460.556010413] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 40.320000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094461.479609592] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 40.780000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094461.730086179] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 49.900 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094462.453276214] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 41.260000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094462.633042344] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+Localization not settled...
+[planner_server-6] [ERROR] [1796094463.453148152] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 41.780000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094464.336739245] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 51.900 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094464.517619357] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 42.260000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094464.748308134] [rviz2]: Message Filter dropping message: frame 'odom' at time 46.812 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094465.451902452] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 42.740000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094466.429983792] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 43.200000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094466.854915870] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 52.400 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094467.435044989] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 43.720000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094467.771624280] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094468.438068022] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 44.220000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094469.354062926] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 54.400 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094469.467318694] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 44.740000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094470.114549812] [rviz2]: Message Filter dropping message: frame 'odom' at time 49.628 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094470.463225963] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 45.240000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094471.411856764] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 45.760000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094471.905548288] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 55.000 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094472.432932854] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 46.300000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094472.745246607] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094473.477369153] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 46.820000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094474.320121233] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 57.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094474.404499514] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 47.340000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094475.348828660] [rviz2]: Message Filter dropping message: frame 'odom' at time 52.389 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094475.506682954] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 47.860000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[WARN] Application readiness timeout. RViz remains open for diagnostics.
+[planner_server-6] [ERROR] [1796094476.517767875] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 48.320000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094477.069123443] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 57.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094477.490465910] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 48.800000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094477.918046845] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094478.473558493] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 49.260000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094479.505288663] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 49.760000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094479.767586931] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 59.600 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094480.570892144] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 50.240000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094481.360053815] [rviz2]: Message Filter dropping message: frame 'odom' at time 55.107 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094481.460034750] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 50.680000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094482.391066030] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 60.100 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094482.457059137] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 51.160000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094483.161960871] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094483.449244254] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 51.680000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094484.504660206] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 52.180000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094485.176386825] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 62.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094485.473619137] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 52.660000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094486.452238041] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 53.140000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094487.139984772] [rviz2]: Message Filter dropping message: frame 'odom' at time 57.801 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094487.510348326] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 53.640000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094487.619464455] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 62.700 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094488.509206482] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 54.100000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094488.533560616] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094489.466470340] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 54.580000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094490.508029802] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 55.060000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094490.563555071] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 64.800 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-6] [ERROR] [1796094491.470152916] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 55.520000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094492.530584120] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 56.020000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094492.962550459] [rviz2]: Message Filter dropping message: frame 'base_scan' at time 65.200 for reason 'discarding message because the queue is full'
+[rviz2-13] [INFO] [1796094493.140158599] [rviz2]: Message Filter dropping message: frame 'odom' at time 60.628 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094493.442070669] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 56.460000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[rviz2-13] [INFO] [1796094493.769604214] [rviz2]: Message Filter dropping message: frame 'odom' at time 7.600 for reason 'discarding message because the queue is full'
+[planner_server-6] [ERROR] [1796094494.515325565] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 56.960000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [ERROR] [1796094495.508943414] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 8.580000 but the earliest data is at time 57.440000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-6] 
+[planner_server-6] [INFO] [1796094495.851039602] [global_costmap.global_costmap]: Message Filter dropping message: frame 'base_scan' at time 67.300 for reason 'the timestamp on the message is earlier than all the data in the transform cache'

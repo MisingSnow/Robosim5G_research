@@ -18,6 +18,8 @@ services:
             ROBOT_MODEL: ${ROBOT_MODEL:-agv}
             ROBOT_APP: ${ROBOT_APP:-navigation}
             SLAM_LOCATION: ${SLAM_LOCATION:-ue}
+            NAV_LOCATION: ${NAV_LOCATION:-ue}
+            NAV_LINK: ${NAV_LINK:-5g}
             MAP_FILE: ${MAP_FILE:-}
         networks:
             public_net:
@@ -36,6 +38,28 @@ services:
                 export ROS_DISCOVERY_SERVER="${ROS_DISCOVERY_SERVER}"
                 export IGN_IP=192.168.73.150
                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
+                if [ "$$NAV_LINK" = direct ]; then
+                    # Keep the radio connected, but expose only the Docker IPv4 locator to DDS.
+                    # Update the container copy so diagnostics and the application use one profile.
+                    python3 - "${IP_ROBOT_1}" <<'PY' || exit 1
+                from ipaddress import IPv4Address
+                from pathlib import Path
+                import sys
+                import xml.etree.ElementTree as ET
+
+                path = Path('/app/dds.xml')
+                namespace = 'http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles.xsd'
+                ET.register_namespace('', namespace)
+                profile = ET.parse(path)
+                whitelist = profile.find(f'.//{{{namespace}}}interfaceWhiteList')
+                whitelist.clear()
+                for address in (str(IPv4Address(sys.argv[1])), '127.0.0.1'):
+                    ET.SubElement(whitelist, f'{{{namespace}}}address').text = address
+                temporary = path.with_suffix('.xml.direct')
+                profile.write(temporary, encoding='utf-8')
+                temporary.replace(path)
+                PY
+                fi
                 /opt/oai-nr-ue/bin/nr-uesoftmodem -O /opt/oai-nr-ue/etc/nr-ue.yaml -E --rfsim -r 106 --numerology 1 -C ${UE_CARRIER_FREQ:-3619200000} --rfsimulator.serveraddr ${IP_GNB} --log_config.global_log_options level,nocolor,time &
                 bash /app/wait_for_ue_connected.sh || exit 1
                 (
@@ -63,8 +87,12 @@ services:
             - DISPLAY=${DISPLAY}
             - QT_X11_NO_MITSHM=1
             - ROS_DOMAIN_ID=${ROS_DOMAIN_ID}
+            - ROBOT_MODEL=${ROBOT_MODEL:-agv}
             - ROBOT_APP=${ROBOT_APP:-navigation}
             - SLAM_LOCATION=${SLAM_LOCATION:-ue}
+            - NAV_LOCATION=${NAV_LOCATION:-ue}
+            - NAV_LINK=${NAV_LINK:-5g}
+            - MAP_FILE=${MAP_FILE:-}
             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
             - DRI_PRIME=${DRI_PRIME:-1}
             - NVIDIA_VISIBLE_DEVICES=all
@@ -72,6 +100,7 @@ services:
         volumes:
             - /tmp/.X11-unix:/tmp/.X11-unix:rw
             - ${DEMO_PROJECT_PATH}/maps:/maps
+            - ${DEMO_PROJECT_PATH}/images/rcc/dds_navigation.xml:/app/dds_navigation.xml:ro
         stdin_open: true
         tty: true
         runtime: ${GPU_RUNTIME:-runc}
@@ -92,6 +121,9 @@ services:
                 fi
                 export ROS_DISCOVERY_SERVER="192.168.70.159:11811"
                 export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds.xml
+                if [ "$$NAV_LOCATION" = rcc ]; then
+                    export FASTRTPS_DEFAULT_PROFILES_FILE=/app/dds_navigation.xml
+                fi
                 ip route add ${UE_ROUTE_SUBNET:-10.0.0.0/24} via ${UE_ROUTE_GW:-192.168.70.134} dev eth0
                 # Show RViz before waiting: AMCL needs the user's initial pose.
                 ros2 launch rviz_launch rviz_launch.launch.py &
@@ -139,6 +171,8 @@ services:
             - ROBOT_MODEL=${ROBOT_MODEL:-agv}
             - ROBOT_APP=${ROBOT_APP:-navigation}
             - SLAM_LOCATION=${SLAM_LOCATION:-ue}
+            - NAV_LOCATION=${NAV_LOCATION:-ue}
+            - NAV_LINK=${NAV_LINK:-5g}
             - MAP_FILE=${MAP_FILE:-}
             - GPU_RUNTIME=${GPU_RUNTIME:-runc}
             - DRI_PRIME=${DRI_PRIME:-1}

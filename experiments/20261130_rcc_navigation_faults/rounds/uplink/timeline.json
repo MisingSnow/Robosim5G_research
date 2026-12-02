@@ -1,0 +1,100 @@
+[
+  {
+    "event": "baseline_confirmed",
+    "mono_ns": 949941103712,
+    "wall_ns": 1796022857917578788,
+    "realtime_factor": 0.35943587729510157,
+    "odom_origin": [
+      9.79798689341981e-13,
+      -2.9179828359365403e-09,
+      0.0
+    ]
+  },
+  {
+    "event": "accepted",
+    "mono_ns": 952668867888,
+    "wall_ns": 1796022860645341791,
+    "goal": "old-goal",
+    "uuid": "3f7f235df301425aa8c43b6ddc861672"
+  },
+  {
+    "event": "motion_confirmed",
+    "mono_ns": 954760644761,
+    "wall_ns": 1796022862737118914,
+    "observation": {
+      "event": "odom",
+      "role": "ue",
+      "mono_ns": 954743025585,
+      "wall_ns": 1796022862719567386,
+      "topic": "/odom",
+      "stamp_ns": 135120000000,
+      "frame": "odom",
+      "child": "base_footprint",
+      "position": [
+        0.0718570899389699,
+        0.0001929899427102405,
+        0.0
+      ],
+      "yaw": 0.0027157463468632814,
+      "linear": [
+        0.18837496123322256,
+        6.829750212525022e-11,
+        0.0
+      ],
+      "angular": [
+        0.0,
+        0.0,
+        1.7165088794790506e-12
+      ]
+    }
+  },
+  {
+    "event": "both_streams_restored",
+    "mono_ns": 961115963811,
+    "wall_ns": 1796022869092438315,
+    "verified": true,
+    "old_active": true
+  },
+  {
+    "event": "old_target_observation_end",
+    "mono_ns": 963366854003,
+    "wall_ns": 1796022871343329409,
+    "old_active": true
+  },
+  {
+    "event": "old_terminal",
+    "mono_ns": 963914497555,
+    "wall_ns": 1796022871890970887,
+    "result": {
+      "event": "goal_result",
+      "mono_ns": 963508029612,
+      "wall_ns": 1796022871484502494,
+      "uuid": "3f7f235df301425aa8c43b6ddc861672",
+      "status": 5
+    }
+  },
+  {
+    "event": "accepted",
+    "mono_ns": 966365491647,
+    "wall_ns": 1796022874341964598,
+    "goal": "new-goal",
+    "uuid": "102af2c1e0f54de190dcb5ac4201dee9"
+  },
+  {
+    "event": "new_terminal",
+    "mono_ns": 973513861453,
+    "wall_ns": 1796022881490334635,
+    "result": {
+      "event": "goal_result",
+      "mono_ns": 973163186407,
+      "wall_ns": 1796022881139660631,
+      "uuid": "102af2c1e0f54de190dcb5ac4201dee9",
+      "status": 4
+    }
+  },
+  {
+    "event": "iptables_restored",
+    "mono_ns": 977079203230,
+    "wall_ns": 1796022885055676091
+  }
+]

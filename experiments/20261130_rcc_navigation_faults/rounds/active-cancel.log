@@ -1,0 +1,5 @@
+baseline_confirmed {'realtime_factor': 0.4471224237572106, 'odom_origin': [1.0089258497047695, -0.025275300609583246, 0.0]}
+accepted {'goal': 'old-goal', 'uuid': '1360b5e0e6a94b699c673190b133ed91'}
+motion_confirmed {'observation': {'event': 'odom', 'role': 'ue', 'mono_ns': 1509459683511, 'wall_ns': 1796023417436219311, 'topic': '/odom', 'stamp_ns': 113700000000, 'frame': 'odom', 'child': 'base_footprint', 'position': [1.0218687640781123, -0.02563265754823271, 0.0], 'yaw': -0.0012526449269113324, 'linear': [0.04838185350933618, -1.6421351867700278e-05, 0.0], 'angular': [0.0, 0.0, 0.2025065099587664]}}
+old_terminal {'result': {'event': 'goal_result', 'mono_ns': 1509573547205, 'wall_ns': 1796023417550019926, 'uuid': '1360b5e0e6a94b699c673190b133ed91', 'status': 5}}
+iptables_restored {}

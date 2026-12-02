@@ -1,0 +1,89 @@
+{
+  "group": "B",
+  "status": "captured",
+  "primary": "ue-eth0",
+  "discovery_reset_requested": true,
+  "rcc_probe_profile": "dds_navigation.xml",
+  "captures": {
+    "ue-eth0": {
+      "container": "ue_turtlebot",
+      "interface": "eth0",
+      "bpf": "ip and host 192.168.70.151 and host 192.168.70.150",
+      "exit": 0,
+      "dropped": 0
+    },
+    "ue-eth1": {
+      "container": "ue_turtlebot",
+      "interface": "eth1",
+      "bpf": "ip and host 192.168.70.151",
+      "exit": 0,
+      "dropped": 0
+    },
+    "ue-oaitun_ue1": {
+      "container": "ue_turtlebot",
+      "interface": "oaitun_ue1",
+      "bpf": "ip and host 192.168.70.151",
+      "exit": 0,
+      "dropped": 0
+    },
+    "rcc": {
+      "container": "rcc",
+      "interface": "eth0",
+      "bpf": "ip and host 192.168.70.151 and host 192.168.70.150",
+      "exit": 0,
+      "dropped": 0
+    },
+    "n3": {
+      "container": "oai-gNB1",
+      "interface": "eth0",
+      "bpf": "udp port 2152 and host 192.168.70.134",
+      "exit": 0,
+      "dropped": 0
+    }
+  },
+  "captures_ready": {
+    "mono_ns": 847518878509,
+    "wall_ns": 1796094088481544888
+  },
+  "readiness": [
+    {
+      "event": "ready",
+      "mono_ns": 851071034656,
+      "wall_ns": 1796094092033700384,
+      "role": "navigation",
+      "map_pose": {
+        "x": 8.596432212880585e-16,
+        "y": -2.182673707842128e-09,
+        "yaw": 7.418945893365902e-11
+      },
+      "clock_ns": 20877000000,
+      "pose_stamp_ns": 20860000000
+    },
+    {
+      "event": "ready",
+      "mono_ns": 850219281478,
+      "wall_ns": 1796094091181947486,
+      "role": "vehicle",
+      "stamp_ns": 20360000000,
+      "frame": "odom",
+      "position": [
+        9.80048011540263e-13,
+        -2.452376049269701e-09,
+        0.0
+      ],
+      "yaw": 8.335282180309242e-11,
+      "linear_speed": 1.2045660626640578e-10,
+      "angular_speed": 4.094341273625738e-12
+    }
+  ],
+  "goal_exit": 0,
+  "observer_exit": {
+    "navigation": 0,
+    "vehicle": 0
+  },
+  "captures_stopping": {
+    "mono_ns": 880316635916,
+    "wall_ns": 1796094121279302886
+  },
+  "containers_unchanged": true
+}

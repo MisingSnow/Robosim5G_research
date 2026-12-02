@@ -1,0 +1,211 @@
+{
+  "clock": {
+    "publishers": [
+      {
+        "node": "ros_gz_bridge",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010fcb074200c5730000000000001603",
+        "reliability": "RELIABLE",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      }
+    ],
+    "subscribers": [
+      {
+        "node": "map_server",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd32800cad50000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "amcl",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd32a00a6da0000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "lifecycle_manager_localization",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd32c008eb90000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "controller_server",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd32e0068ee0000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "local_costmap",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd32e0068ee0000000000002c04",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "smoother_server",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33000cb650000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "planner_server",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3320014fc0000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "global_costmap",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3320014fc0000000000002c04",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "behavior_server",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd334009f230000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "bt_navigator",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33600fc620000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "bt_navigator_navigate_to_pose_rclcpp_node",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33600fc620000000000002f04",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "bt_navigator_navigate_through_poses_rclcpp_node",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33600fc620000000000005004",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "waypoint_follower",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3380080520000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "velocity_smoother",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33a0018500000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "lifecycle_manager_navigation",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33c0033190000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "rcc_navigation_gate",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd33e002bb40000000000001904",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "rviz2",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3400035a30000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "transform_listener_impl_5828a5d9d7d0",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3400035a30000000000004704",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "rviz_navigation_dialog_action_client",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f6cd3400035a30000000000006904",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "robot_state_publisher",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010f89df210071a30000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      },
+      {
+        "node": "ros_gz_bridge",
+        "type": "rosgraph_msgs/msg/Clock",
+        "guid": "010fcb074200c5730000000000001104",
+        "reliability": "BEST_EFFORT",
+        "durability": "VOLATILE",
+        "depth": 0,
+        "history": "UNKNOWN"
+      }
+    ]
+  },
+  "tf_at_scan_stamp": {
+    "odom->base_scan/available": 32,
+    "map->base_scan/available": 32
+  },
+  "retry_wall_s": 0.75
+}

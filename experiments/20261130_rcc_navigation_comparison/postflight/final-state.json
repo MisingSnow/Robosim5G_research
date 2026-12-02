@@ -1,0 +1,27 @@
+{
+  "last_run": "R03-B",
+  "mode": {
+    "ue_turtlebot": [
+      "rcc",
+      "direct"
+    ],
+    "rcc": [
+      "rcc",
+      "direct"
+    ]
+  },
+  "goal_statuses": {
+    "158e6625234d4603977d5a2983c57bfe": 4,
+    "00c23856df054ab488ca3f5f981eb714": 4
+  },
+  "ue_odom_linear_mps_xyz": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "ue_odom_angular_radps_xyz": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

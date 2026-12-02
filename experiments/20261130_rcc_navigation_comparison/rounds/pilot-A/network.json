@@ -1,0 +1,393 @@
+{
+  "group": "A",
+  "status": "verified",
+  "errors": [],
+  "traffic": {
+    "up": {
+      "bytes": 1618484,
+      "packets": 7912,
+      "mbps": 2.1579786666666667
+    },
+    "down": {
+      "bytes": 7622004,
+      "packets": 9701,
+      "mbps": 10.162672
+    }
+  },
+  "traffic_window_wall_ns": [
+    1796023985709866007,
+    1796023991709866007
+  ],
+  "traffic_window_seconds": 6.0,
+  "audit_window_wall_ns": [
+    1796023985709866007,
+    1796024008566437985
+  ],
+  "traffic_definition": "IPv4 Total Length on primary UE interface, exact endpoint pair, fragments included",
+  "ue_ip": "10.0.0.2",
+  "rcc_ip": "192.168.70.151",
+  "matched_points": [
+    "primary",
+    "peer",
+    "n3"
+  ],
+  "captures": {
+    "primary": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 110298,
+        "received_by_filter": 110750,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796023972512054124,
+        "stopped_wall_ns": 1796024011395913149,
+        "returncode": 0
+      },
+      "bytes": 60995184,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/ue-oaitun_ue1.pcap",
+      "linktype": 101,
+      "sha256": "66011bffa974ccfb3cd1bb31e850aaf4edd57045619af297a0cab29126c842d9",
+      "first_packet_wall_ns": 1796023972359803000,
+      "last_packet_wall_ns": 1796024012136722000,
+      "stats": {
+        "packets": 110298,
+        "ipv4_fragment_packets_not_reassembled": 21792
+      },
+      "target_data_submessages": {
+        "action_goal": 2,
+        "action_status": 8
+      },
+      "target_complete_samples": {
+        "action_goal": 2,
+        "action_status": 4
+      }
+    },
+    "peer": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 110724,
+        "received_by_filter": 110860,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796023972512054124,
+        "stopped_wall_ns": 1796024011395913149,
+        "returncode": 0
+      },
+      "bytes": 62750612,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/rcc.pcap",
+      "linktype": 1,
+      "sha256": "e8cab2c13817ec2d792d4e78e8c02ebf614d2ca900fbe4d8e7db2c611764e039",
+      "first_packet_wall_ns": 1796023972359156000,
+      "last_packet_wall_ns": 1796024012360890000,
+      "stats": {
+        "packets": 110724,
+        "ipv4_fragment_packets_not_reassembled": 21796
+      },
+      "target_data_submessages": {
+        "action_goal": 2,
+        "action_status": 8
+      },
+      "target_complete_samples": {
+        "action_goal": 2,
+        "action_status": 4
+      }
+    },
+    "n3": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 184110,
+        "received_by_filter": 184340,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796023972512054124,
+        "stopped_wall_ns": 1796024011395913149,
+        "returncode": 0
+      },
+      "bytes": 84703052,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/n3.pcap",
+      "linktype": 1,
+      "sha256": "c07ba83a146142500b81f11b68de92db9bce973cc2adf1d9dde58637d5d175e4",
+      "first_packet_wall_ns": 1796023972378668000,
+      "last_packet_wall_ns": 1796024012415391000,
+      "stats": {
+        "packets": 184110,
+        "gtpu_user_packets": 93759,
+        "ipv4_fragment_packets_not_reassembled": 21796
+      },
+      "target_data_submessages": {
+        "action_goal": 2,
+        "action_status": 8
+      },
+      "target_complete_samples": {
+        "action_goal": 2,
+        "action_status": 4
+      }
+    },
+    "alternate_0": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 0,
+        "received_by_filter": 27,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796023972512054124,
+        "stopped_wall_ns": 1796024011395913149,
+        "returncode": 0
+      },
+      "bytes": 24,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/ue-eth0.pcap",
+      "linktype": 1,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_complete_samples": {}
+    },
+    "alternate_1": {
+      "coverage": "verified",
+      "tcpdump_stats": {
+        "captured": 0,
+        "received_by_filter": 0,
+        "dropped_by_kernel": 0
+      },
+      "lifecycle": {
+        "started_wall_ns": 1796023972512054124,
+        "stopped_wall_ns": 1796024011395913149,
+        "returncode": 0
+      },
+      "bytes": 24,
+      "path": "experiments/20261130_rcc_navigation_comparison/rounds/pilot-A/captures/ue-eth1.pcap",
+      "linktype": 1,
+      "sha256": "704e5e5b3234433c01fcfd1b20a306e77e985038120492dc53965c3edd38a4ea",
+      "first_packet_wall_ns": null,
+      "last_packet_wall_ns": null,
+      "stats": {},
+      "target_data_submessages": {},
+      "target_complete_samples": {}
+    }
+  },
+  "evidence": {
+    "action_status": {
+      "matched_complete_samples": 4,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010fcb0769008d660000000000024603",
+          "sequence": 1,
+          "sha256": "9671b9e7f7d8fb0b6041c91b818572a36cf1e67268de179f3706f008fd97a8fd",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023985712848000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796023985719468000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796023985719340000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": {
+            "654139630acf4432b399add20336e2f6": 2
+          }
+        },
+        {
+          "guid": "010fcb0769008d660000000000024603",
+          "sequence": 2,
+          "sha256": "012126843ee505b4cb35adc5e779ee743a0c337f7cbcb594303e3109a50301e0",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023995044134000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796023995046945000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796023995046907000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": {
+            "654139630acf4432b399add20336e2f6": 4
+          }
+        },
+        {
+          "guid": "010fcb0769008d660000000000024603",
+          "sequence": 3,
+          "sha256": "2afd3cfdcdcac63be98b20879e08a1a3479458ada74785abce8387f07e9947c0",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023997089969000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            },
+            "peer": {
+              "wall_ns": 1796023997093366000,
+              "src": "192.168.70.134",
+              "dst": "192.168.70.151"
+            },
+            "n3": {
+              "wall_ns": 1796023997093254000,
+              "src": "10.0.0.2",
+              "dst": "192.168.70.151"
+            }
+          },
+          "observed_action": {
+            "654139630acf4432b399add20336e2f6": 4,
+            "47052ff11fe7400caf58de3562b2537a": 2
+          }
+        }
+      ],
+      "matched_goal_statuses": {
+        "654139630acf4432b399add20336e2f6": [
+          2,
+          4
+        ],
+        "47052ff11fe7400caf58de3562b2537a": [
+          2,
+          4
+        ]
+      }
+    },
+    "action_goal": {
+      "matched_complete_samples": 2,
+      "cross_point_payload_conflicts": 0,
+      "examples": [
+        {
+          "guid": "010f6cd3e30046c80000000000001203",
+          "sequence": 1,
+          "sha256": "c61248316770f9ead462ebd24d200e79f2bc072cd3be1f5c21309e3b62316939",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023985711767000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796023985710603000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796023985710674000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": "654139630acf4432b399add20336e2f6"
+        },
+        {
+          "guid": "010f6cd3e30046c80000000000001203",
+          "sequence": 2,
+          "sha256": "3e94ed581fd48c89c3a523e1a30d66cfad1cc60337f2c7e3a61f0e1685f2f0bb",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023997089114000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796023997087892000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796023997087925000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": "47052ff11fe7400caf58de3562b2537a"
+        }
+      ],
+      "matched_goal_uuids": [
+        "47052ff11fe7400caf58de3562b2537a",
+        "654139630acf4432b399add20336e2f6"
+      ],
+      "uuid_examples": {
+        "654139630acf4432b399add20336e2f6": {
+          "guid": "010f6cd3e30046c80000000000001203",
+          "sequence": 1,
+          "sha256": "c61248316770f9ead462ebd24d200e79f2bc072cd3be1f5c21309e3b62316939",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023985711767000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796023985710603000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796023985710674000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": "654139630acf4432b399add20336e2f6"
+        },
+        "47052ff11fe7400caf58de3562b2537a": {
+          "guid": "010f6cd3e30046c80000000000001203",
+          "sequence": 2,
+          "sha256": "3e94ed581fd48c89c3a523e1a30d66cfad1cc60337f2c7e3a61f0e1685f2f0bb",
+          "first_observation": {
+            "primary": {
+              "wall_ns": 1796023997089114000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "peer": {
+              "wall_ns": 1796023997087892000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            },
+            "n3": {
+              "wall_ns": 1796023997087925000,
+              "src": "192.168.70.151",
+              "dst": "10.0.0.2"
+            }
+          },
+          "observed_action": "47052ff11fe7400caf58de3562b2537a"
+        }
+      }
+    }
+  },
+  "writers": {
+    "010fcb0769008d660000000000024603": {
+      "label": "action_status",
+      "topic": "/navigate_to_pose/_action/status",
+      "node": "bt_navigator",
+      "direction": "up",
+      "identification": "ROS graph"
+    },
+    "010f6cd3e30046c80000000000001203": {
+      "label": "action_goal",
+      "topic": "/navigate_to_pose/_action/send_goal",
+      "direction": "down",
+      "identification": "known action UUID followed by serialized map pose header"
+    }
+  },
+  "limits": [
+    "IPv4 fragments contribute to byte totals; they are excluded from DDS reconstruction.",
+    "DDS payload matching uses writer GUID, sequence number and complete payload SHA-256.",
+    "A goal-request identification by UUID and map PoseStamped header is supplemental to known status writers.",
+    "No-bypass evidence applies to the monitored interfaces, capture filters, audited writers and time window."
+  ]
+}

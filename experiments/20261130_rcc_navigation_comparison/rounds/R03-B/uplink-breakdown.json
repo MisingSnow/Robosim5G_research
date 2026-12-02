@@ -1,0 +1,77 @@
+{
+  "group": "B",
+  "traffic_window_wall_ns": [
+    1796095277115855821,
+    1796095283115855821
+  ],
+  "source_pcap": "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/rounds/R03-B/captures/ue-eth1.pcap",
+  "source_pcap_sha256": "4520f3f7847a7d4e952adcaed19f32940c8f1aca7ff943530d49d852deec61cf",
+  "up_ipv4_bytes": 7077744,
+  "up_ipv4_packets": 53658,
+  "exclusive_packet_categories": [
+    {
+      "labels": [
+        "clock"
+      ],
+      "ipv4_bytes": 4810464,
+      "packets": 50109
+    },
+    {
+      "labels": [
+        "scan"
+      ],
+      "ipv4_bytes": 1361856,
+      "packets": 1080
+    },
+    {
+      "labels": [
+        "odom"
+      ],
+      "ipv4_bytes": 578656,
+      "packets": 716
+    },
+    {
+      "labels": [
+        "odom_tf"
+      ],
+      "ipv4_bytes": 313920,
+      "packets": 1611
+    },
+    {
+      "labels": [
+        "rtps_without_sample_data"
+      ],
+      "ipv4_bytes": 12848,
+      "packets": 142
+    }
+  ],
+  "packets_carrying_each_known_writer_label": {
+    "clock": {
+      "ipv4_bytes": 4810464,
+      "packets": 50109,
+      "unique_dds_writer_sequence_pairs": 3580
+    },
+    "odom": {
+      "ipv4_bytes": 578656,
+      "packets": 716,
+      "unique_dds_writer_sequence_pairs": 179
+    },
+    "odom_tf": {
+      "ipv4_bytes": 313920,
+      "packets": 1611,
+      "unique_dds_writer_sequence_pairs": 179
+    },
+    "scan": {
+      "ipv4_bytes": 1361856,
+      "packets": 1080,
+      "unique_dds_writer_sequence_pairs": 36
+    }
+  },
+  "rtps_decode_stats": {},
+  "scope": [
+    "The audited UE to RCC endpoint pair and the archived resource window.",
+    "Categories are mutually exclusive. A packet carrying multiple labels is counted in one combined category.",
+    "Per-label counts may overlap. Packet bytes include headers, control submessages and repeated observations.",
+    "Unique writer and sequence pairs count observed DATA or DATA_FRAG. This diagnostic does not reassemble IP fragments."
+  ]
+}

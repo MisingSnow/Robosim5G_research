@@ -1,0 +1,64 @@
+{
+  "traffic_window_wall_ns": [
+    1796094005152720500,
+    1796094011152720500
+  ],
+  "source_pcap": "/home/bing6866/work/bing_work/robosim5g/experiments/20261130_rcc_navigation_comparison/rounds/R01-A/captures/ue-oaitun_ue1.pcap",
+  "source_pcap_sha256": "4c95bcefb993ab8db492571632901571f0e87c528e587dbb2512b47df2fe1399",
+  "down_ipv4_bytes": 8019408,
+  "packet_counts": {
+    "all": 10088,
+    "ipv4_fragments": 6056,
+    "reassembled_udp_datagrams": 3028
+  },
+  "ipv4_bytes_by_udp_port": {
+    "45241->9911": 1615588,
+    "45241->9917": 1604156,
+    "45241->9915": 1601560,
+    "45241->9913": 1593980,
+    "45241->9919": 1593980,
+    "45883->9915": 10144
+  },
+  "ipv4_bytes_by_rtps_participant_prefix": {
+    "010f6cd31c00719b00000000": 8009264,
+    "010f6cd3dc000c8500000000": 10144
+  },
+  "ipv4_bytes_by_payload_class": {
+    "other_rtps": 328272,
+    "ros_graph_data": 7691136,
+    "incomplete_fragments": 0
+  },
+  "ros_graph_data": {
+    "010f6cd31c00719b0000000000000103": {
+      "ipv4_bytes": 7691136,
+      "unique_dds_sequences": 1,
+      "additional_observations_of_identical_sequence": 3027,
+      "example": {
+        "first_sequence": 168,
+        "first_wall_ns": 1796094005155729000,
+        "nodes": [
+          {
+            "namespace": "/",
+            "name": "rviz2",
+            "reader_gids": 30,
+            "writer_gids": 10
+          },
+          {
+            "namespace": "/",
+            "name": "transform_listener_impl_556f3d02e950",
+            "reader_gids": 4,
+            "writer_gids": 1
+          },
+          {
+            "namespace": "/",
+            "name": "rviz_navigation_dialog_action_client",
+            "reader_gids": 27,
+            "writer_gids": 22
+          }
+        ],
+        "payload_sha256": "615e01ebd4a2d8d77cd0eaae4e80abd3a5837611862dfe08466092f3e3227d14"
+      }
+    }
+  },
+  "scope": "Group A primary interface and archived measurement window. Categories use the IPv4 total length of packets carrying the observed payloads, including fragments."
+}
